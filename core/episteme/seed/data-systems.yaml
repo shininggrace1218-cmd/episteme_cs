@@ -1,0 +1,216 @@
+domain: data-systems
+concepts:
+- slug: database
+  title: 데이터베이스
+  en: Database
+  aliases: [DB]
+  desc: 여러 사용자가 함께 쓰도록 구조화해 모아 둔 데이터
+  definition: 목적에 맞게 구조를 정해 모아 둔 **데이터의 집합**이다. 이를 관리하는 소프트웨어인 DBMS와 구분하지만, 일상에서는 둘을 합쳐 DB라고 부르기도 한다.
+  why: 파일을 각자 관리하면 중복되고 서로 어긋나며, 동시에 고치기 어렵다. 한 곳에서 규칙에 따라 관리하면 이 문제를 줄일 수 있다.
+  mechanism: 데이터의 형태와 규칙(스키마)을 정하고, 쓰기는 규칙을 지키는 경우에만 받아들인다. 읽기는 원하는 조건을 표현한 질의로 한다.
+  example: 주문 정보를 엑셀 파일로 메일에 돌리면 최신본이 무엇인지 알 수 없다. 데이터베이스에 두면 모두가 같은 원본을 조회한다.
+  limits: 운영과 설계 비용이 든다. 한 사람이 작은 데이터를 가끔 분석하는 정도라면 파일과 내장형 엔진으로 충분할 수 있다.
+  checks: [{t: 설명, q: "데이터베이스와 DBMS를 구분하면?", a: "데이터베이스는 모아 둔 데이터, DBMS는 그 데이터를 저장·조회·보호하는 소프트웨어다."}]
+- slug: dbms
+  title: DBMS
+  en: Database Management System
+  aliases: [데이터베이스 관리 시스템]
+  desc: 데이터베이스의 저장, 조회, 동시성, 복구를 맡는 소프트웨어
+  definition: 데이터를 정의하고 저장·조회·수정하며, 동시 접근과 장애 복구, 권한까지 책임지는 소프트웨어다.
+  why: 저장 방법, 동시 수정, 갑작스러운 종료를 프로그램마다 따로 해결하면 어렵고 틀리기 쉽다. 이 공통 문제를 한 번에 맡기기 위해서다.
+  mechanism: 질의를 받아 실행 계획을 세우는 부분과 데이터를 읽고 쓰는 저장 엔진으로 나뉜다. 변경 내용을 로그에 먼저 적어 두어 중간에 멈춰도 복구할 수 있게 한다. 여러 변경을 하나로 묶는 단위가 트랜잭션이다.
+  example: 이체 도중 전원이 나가도 출금만 되고 입금은 안 되는 상태가 남지 않는다. 두 변경이 한 트랜잭션이기 때문이다.
+  limits: 짧은 거래를 많이 처리하는 구조(OLTP)와 큰 집계를 하는 구조(OLAP)는 설계가 다르다. 한 DBMS가 모든 일에 가장 좋지는 않다.
+  checks: [{t: 설명, q: "DBMS가 변경 내용을 로그에 먼저 적는 이유는?", a: "데이터를 고치던 중에 멈춰도 로그를 보고 완료된 변경은 다시 적용하고 미완료 변경은 되돌릴 수 있기 때문이다."}]
+- slug: storage
+  title: 저장장치
+  en: Storage
+  aliases: [스토리지, 디스크, disk, SSD]
+  desc: 전원이 꺼져도 데이터가 남는 보관 공간
+  definition: 전원이 꺼져도 내용이 남는 보관 공간이다. SSD, HDD 같은 장치와 그 위에 만든 파일·블록·객체 저장 방식을 함께 가리킨다.
+  why: RAM은 빠르지만 휘발성이고 비싸다. 데이터를 오래, 많이 보관할 곳이 따로 필요하다.
+  mechanism: 데이터를 블록 단위로 읽고 쓴다. 한 바이트가 필요해도 블록 전체를 읽으므로, 필요한 데이터가 가까이 모여 있을수록 유리하다.
+  example: 큰 파일에서 열 하나만 필요할 때 행 단위로 저장되어 있으면 거의 전부를 읽어야 하지만, 열 단위로 저장되어 있으면 일부만 읽는다.
+  limits: 저장했다고 안전한 것은 아니다. 장치 고장과 실수에 대비해 별도의 백업이 필요하다.
+  checks: [{t: 설명, q: "필요한 데이터가 흩어져 있으면 읽기가 느려지는 이유는?", a: "블록 단위로 읽기 때문에, 흩어져 있으면 쓸모없는 데이터가 섞인 블록까지 많이 읽어야 하기 때문이다."}]
+- slug: object-storage
+  title: 오브젝트 스토리지
+  en: Object Storage
+  aliases: [객체 저장소, blob storage]
+  desc: 데이터를 키로 찾는 객체 단위로 저장하는 방식
+  definition: 데이터를 **객체**(내용 + 메타데이터)로 저장하고 고유한 키로 찾는 방식이다. 보통 HTTP API로 접근한다.
+  why: 파일 시스템은 한 컴퓨터를 기준으로 만들어져 매우 많은 파일과 여러 지역의 접근을 다루기 어렵다. 구조를 단순하게 해서 크게 확장하려는 것이다.
+  mechanism: 폴더처럼 보이는 것은 대부분 키 이름의 앞부분(prefix)이다. 객체는 통째로 올리고 교체하는 것이 기본이며, 읽을 때는 일부 바이트 범위만 요청할 수도 있다.
+  example: "`logs/2026/01/data.parquet`라는 키에서 `logs/2026/`은 실제 폴더가 아니라 키의 일부다."
+  limits: 파일 중간만 고치는 작업이나 아주 짧은 지연이 필요한 작업에는 맞지 않는다. 작은 객체가 너무 많으면 요청 횟수가 병목이 된다.
+  checks: [{t: 설명, q: "오브젝트 스토리지의 '폴더'가 실제 폴더가 아니라는 말의 뜻은?", a: "저장 구조는 키와 객체의 평평한 대응이고, 화면이 키에 들어 있는 / 를 기준으로 묶어 보여 줄 뿐이라는 뜻이다."}, {t: 적용, q: "몇 KB짜리 파일 수만 개로 분석 데이터를 쌓으면 왜 느려지는가?", a: "파일마다 요청과 메타데이터 처리가 필요해 실제 데이터를 읽는 시간보다 요청 비용이 커지기 때문이다. 적당한 크기로 묶는 편이 좋다."}]
+- slug: sql
+  title: SQL
+  en: Structured Query Language
+  aliases: [에스큐엘, 질의어]
+  desc: 원하는 결과를 선언해 관계형 데이터를 다루는 언어
+  definition: 관계형 데이터를 정의하고 조회·수정하는 표준 언어다. **어떻게** 찾을지가 아니라 **무엇을** 원하는지를 적는 선언형 언어다.
+  why: 저장 방식이 바뀔 때마다 조회 프로그램을 고치지 않기 위해서다. 사용자는 결과를 표현하고 방법은 엔진이 고른다.
+  mechanism: 논리적으로는 FROM → WHERE → GROUP BY → HAVING → SELECT → ORDER BY 순으로 해석한다. 실제 실행 순서는 결과가 같은 범위에서 엔진이 바꿀 수 있다.
+  example: "`SELECT line, SUM(qty) FROM output WHERE day = '2026-01-01' GROUP BY line`은 읽는 방법을 전혀 말하지 않는다."
+  limits: 제품마다 문법과 함수가 조금씩 다르다. 복잡한 절차나 재귀적 처리는 다른 언어가 더 읽기 쉬울 수 있다.
+  checks: [{t: 설명, q: "SELECT에서 만든 별칭을 WHERE에서 쓸 수 없는 경우가 많은 이유는?", a: "논리적 처리 순서에서 WHERE가 SELECT보다 먼저라 그때는 별칭이 아직 없기 때문이다."}, {t: 적용, q: "WHERE와 HAVING은 언제 각각 쓰는가?", a: "WHERE는 묶기 전의 행을, HAVING은 묶은 뒤의 그룹을 거른다. 미리 거를 수 있는 조건은 WHERE에 두는 편이 읽는 양을 줄인다."}]
+- slug: query-engine
+  title: 쿼리 엔진
+  en: Query Engine
+  aliases: [질의 엔진]
+  desc: 질의를 해석해 실행 계획으로 바꾸고 결과를 만드는 소프트웨어
+  definition: 질의를 해석하고, 가장 저렴해 보이는 실행 계획을 골라, 데이터를 읽어 결과를 만드는 소프트웨어다.
+  why: SQL은 방법을 말하지 않으므로 방법을 정하고 실행할 주체가 필요하다. 저장소와 분리하면 같은 데이터를 여러 엔진으로 읽을 수도 있다.
+  mechanism: "구문 분석 → 논리 계획 → 최적화 → 물리 계획 → 실행의 단계를 거친다. 최적화기는 데이터 통계를 이용해 조인 순서나 읽기 방법을 고른다."
+  example: DuckDB는 데이터를 자기 안에 넣지 않고도 바깥의 Parquet 파일을 바로 읽어 질의할 수 있다.
+  limits: 통계가 낡거나 부족하면 나쁜 계획을 고를 수 있다. 느린 질의는 실행 계획을 직접 확인해야 한다.
+  checks: [{t: 설명, q: "쿼리 엔진과 DBMS는 어떤 관계인가?", a: "쿼리 엔진은 질의를 계획하고 실행하는 부분이다. DBMS는 여기에 저장, 트랜잭션, 복구, 권한까지 포함한 전체 시스템이다."}]
+- slug: query-execution
+  title: 쿼리 실행
+  en: Query Execution
+  aliases: [실행 계획, query plan, execution plan]
+  desc: 실행 계획의 연산자들이 데이터를 처리해 결과를 만드는 과정
+  definition: 엔진이 고른 계획에 따라 스캔, 필터, 조인, 집계 같은 연산자를 차례로 적용해 결과를 만드는 과정이다.
+  why: 같은 결과라도 실행 방법에 따라 걸리는 시간이 크게 다르다. 과정을 알면 왜 느린지 설명하고 고칠 수 있다.
+  mechanism: 연산자들이 나무 모양으로 이어져 아래에서 위로 데이터를 넘긴다. 필터를 가능한 한 일찍 적용하고(predicate pushdown) 필요한 열만 읽으면(projection pushdown) 넘기는 양이 준다.
+  example: "`EXPLAIN`을 앞에 붙이면 엔진이 고른 계획을 볼 수 있다. 전체 스캔인지 인덱스를 쓰는지 확인하는 첫 단계다."
+  limits: 계획의 예상 행 수는 추정치다. 실제 행 수와 크게 다르면 통계를 갱신하거나 질의를 다시 써야 한다.
+  checks: [{t: 설명, q: "필터를 일찍 적용하면 좋은 이유는?", a: "이후 연산(조인, 집계, 정렬)이 처리할 행이 줄어 읽기와 메모리, CPU 사용이 함께 줄기 때문이다."}]
+- slug: indexing
+  title: 인덱싱
+  en: Indexing
+  aliases: [인덱스, index, 색인]
+  desc: 원하는 행의 위치를 빨리 찾기 위해 따로 유지하는 자료구조
+  definition: 전체를 훑지 않고 원하는 행을 찾기 위해, 값과 위치의 대응을 따로 유지하는 자료구조다.
+  why: 데이터가 커질수록 처음부터 끝까지 읽는 비용이 커진다. 찾는 범위를 빠르게 좁히는 길이 필요하다.
+  mechanism: 흔한 B-tree 인덱스는 값을 정렬된 나무로 유지해 몇 단계만에 위치를 찾는다. 데이터가 바뀌면 인덱스도 함께 고쳐야 한다.
+  example: 책 뒤의 찾아보기와 같다. 낱말로 쪽수를 찾은 뒤 그 쪽만 펼친다.
+  limits: 쓰기가 느려지고 저장 공간을 더 쓴다. 조건에 맞는 행이 전체의 큰 비율이면 전체 스캔이 오히려 빠르다.
+  checks: [{t: 설명, q: "인덱스를 모든 열에 만들지 않는 이유는?", a: "쓸 때마다 모든 인덱스를 고쳐야 하고 공간도 차지하며, 거의 쓰이지 않는 인덱스는 비용만 남기 때문이다."}, {t: 적용, q: "성별처럼 값의 종류가 적은 열의 인덱스는 왜 효과가 작은가?", a: "한 값에 해당하는 행이 너무 많아 위치를 하나씩 찾아가는 것보다 전체를 이어 읽는 편이 싸기 때문이다."}]
+- slug: partition
+  title: 파티션
+  en: Partition
+  aliases: [파티셔닝, partitioning]
+  desc: 큰 데이터를 기준에 따라 나누어 필요한 조각만 읽게 하는 방법
+  definition: 큰 테이블이나 데이터셋을 날짜 같은 기준으로 물리적으로 나누어 두는 방법이다.
+  why: 한 달 치만 필요할 때 몇 년 치를 읽지 않기 위해서다. 오래된 조각을 통째로 옮기거나 지우기도 쉬워진다.
+  mechanism: 질의 조건에 파티션 기준이 있으면 엔진이 관계없는 조각을 건너뛴다(partition pruning). 파일 기반에서는 `month=2026-01/` 같은 경로로 표현하기도 한다.
+  example: 날짜로 나눈 로그에서 `WHERE day = '2026-01-05'`를 쓰면 그날 조각만 읽는다.
+  limits: 너무 잘게 나누면 작은 파일이 많아져 느려진다. 자주 쓰는 조건과 나누는 기준이 다르면 이득이 없다.
+  checks: [{t: 설명, q: "파티션과 인덱스의 차이는?", a: "파티션은 데이터 자체를 덩어리로 나누어 큰 단위를 건너뛰게 하고, 인덱스는 별도 구조로 개별 행의 위치를 찾게 한다."}, {t: 적용, q: "사용자 ID별로 파티션을 나누면 어떤 문제가 생길 수 있는가?", a: "값의 종류가 너무 많아 아주 작은 파일이 대량으로 생기고, 목록 조회와 파일 열기 비용이 커진다."}]
+- slug: relational-model
+  title: 관계형 모델
+  en: Relational Model
+  aliases: [관계형 데이터베이스, RDB, relational database]
+  desc: 데이터를 행과 열의 관계로 표현하고 키로 연결하는 모델
+  definition: 데이터를 행과 열을 가진 **관계**(테이블)로 표현하고, 값(키)으로 서로 연결하는 모델이다.
+  why: 이전 방식은 저장 구조를 따라 길을 찾아야 해서 구조가 바뀌면 프로그램도 깨졌다. 논리적 표현과 물리적 저장을 분리하려는 것이 핵심 동기다.
+  mechanism: 기본 키로 행을 구분하고 외래 키로 다른 테이블을 가리킨다. 중복을 줄이도록 나누고(정규화), 조회할 때 조인으로 합친다.
+  example: 제품 이름을 주문마다 적지 않고 제품 ID만 적으면, 이름이 바뀌어도 한 곳만 고치면 된다.
+  limits: 분석용으로는 조인을 줄이려고 일부러 중복을 두기도 한다. 모양이 자주 바뀌는 중첩 데이터는 다른 모델이 편할 수 있다.
+  checks: [{t: 설명, q: "정규화를 하면 좋은 점과 비용은?", a: "중복과 갱신 오류가 줄지만, 조회할 때 조인이 늘어날 수 있다."}]
+  sources: ["Codd, A Relational Model of Data for Large Shared Data Banks (1970) | https://doi.org/10.1145/362384.362685"]
+- slug: columnar-storage
+  title: 컬럼형 저장
+  en: Columnar Storage
+  aliases: [열 지향 저장, column store, 컬럼 스토어]
+  desc: 같은 열의 값을 이어서 저장해 분석 읽기를 줄이는 방식
+  definition: 행 단위가 아니라 **열 단위**로 값을 모아 저장하는 방식이다.
+  why: 분석 질의는 많은 행에서 몇 개 열만 쓰는 경우가 많다. 행 단위로 저장하면 쓰지 않는 열까지 읽게 된다.
+  mechanism: 같은 종류의 값이 이어지므로 압축이 잘 된다. 필요한 열만 읽고, 값 묶음마다 최소·최대 같은 통계를 두어 조건에 맞지 않는 묶음을 건너뛴다.
+  example: 열이 100개인 표에서 열 2개의 합계를 구하면, 컬럼형은 대략 그 2개 열만 읽는다.
+  limits: 행 하나를 통째로 읽거나 자주 고치는 작업에는 불리하다. 그래서 거래 처리에는 보통 행 기반 저장을 쓴다.
+  checks: [{t: 설명, q: "컬럼형 저장이 압축에 유리한 이유는?", a: "같은 자료형의 비슷한 값이 이어져 반복과 패턴이 많기 때문이다."}, {t: 전이, q: "주문 한 건을 등록하고 수정하는 시스템에 컬럼형 저장이 맞지 않는 이유는?", a: "한 행의 변경이 여러 열 영역에 흩어져 쓰기 비용이 크고, 행 단위 조회도 여러 곳을 모아야 하기 때문이다."}]
+- slug: json
+  title: JSON
+  en: JavaScript Object Notation
+  aliases: [제이슨]
+  desc: 이름과 값의 쌍과 목록으로 중첩 구조를 표현하는 텍스트 형식
+  definition: 객체(이름-값 쌍)와 배열로 데이터를 표현하는 텍스트 형식이다. 문자열, 숫자, 불리언, null을 값으로 쓴다.
+  why: 서로 다른 언어의 프로그램이 데이터를 주고받으려면 공통 표현이 필요하다. 사람도 읽을 수 있고 규칙이 단순하다.
+  mechanism: 텍스트를 읽어(parse) 메모리의 객체로 만들고, 보낼 때는 다시 텍스트로 바꾼다(serialize). 필드 이름이 매번 함께 저장되어 스스로 설명되는 대신 크기가 커진다.
+  example: "`{\"id\": 1, \"tags\": [\"db\", \"sql\"]}`처럼 목록이나 객체를 안에 넣을 수 있다."
+  limits: 날짜형이 없고 주석을 쓸 수 없다. 큰 분석 데이터에는 크고 느리므로 컬럼형 형식이 낫다.
+  checks: [{t: 적용, q: "같은 데이터를 JSON과 CSV로 저장할 때 각각 유리한 경우는?", a: "중첩되거나 항목마다 필드가 다르면 JSON, 모양이 일정한 단순한 표면 CSV가 유리하다."}]
+  sources: ["RFC 8259 | https://www.rfc-editor.org/rfc/rfc8259"]
+- slug: csv
+  title: CSV
+  en: Comma-Separated Values
+  aliases: []
+  desc: 쉼표로 값을 구분해 표를 적는 단순한 텍스트 형식
+  definition: 한 줄에 한 행, 쉼표로 열을 구분하는 텍스트 형식이다.
+  why: 거의 모든 도구가 읽고 쓸 수 있어 서로 다른 프로그램 사이에서 표를 옮기기 쉽다.
+  mechanism: 자료형 정보가 없어서 읽는 쪽이 숫자인지 글자인지 추측한다. 값에 쉼표나 줄바꿈이 있으면 큰따옴표로 감싼다.
+  example: "`00123`이라는 코드가 숫자로 추측되면 `123`이 된다. 자료형을 지정해서 읽어야 하는 이유다."
+  limits: 인코딩과 구분자가 파일마다 다를 수 있고, 일부 열만 읽어도 전체를 훑어야 한다.
+  checks: [{t: 적용, q: "CSV를 읽을 때 앞자리 0이 사라지는 문제를 막는 방법은?", a: "읽을 때 그 열을 문자열로 지정한다. 형식 자체에 자료형 정보가 없어서 추측에 맡기면 숫자로 바뀔 수 있다."}]
+  sources: ["RFC 4180 | https://www.rfc-editor.org/rfc/rfc4180"]
+- slug: parquet
+  title: Parquet
+  en: Apache Parquet
+  aliases: [파케이, 파켓]
+  desc: 압축과 통계를 갖춘 컬럼형 파일 형식
+  definition: 분석용 데이터를 저장하는 공개 **컬럼형 파일 형식**이다. 자료형(스키마)과 통계가 파일 안에 함께 들어 있다.
+  why: CSV는 크고 자료형이 없고 필요한 열만 골라 읽을 수 없다. 여러 도구가 함께 쓰는 효율적인 분석용 형식이 필요했다.
+  mechanism: 행을 묶음(row group)으로 나누고 그 안에서 열별로 압축해 저장한다. 파일 끝(footer)에 위치와 통계가 있어, 먼저 읽고 필요한 부분만 골라 읽는다.
+  example: 엔진은 파일 끝을 읽어 날짜 범위를 확인한 뒤, 조건에 맞지 않는 묶음은 아예 읽지 않는다.
+  limits: 행 하나만 고치는 용도가 아니다. 사람이 메모장으로 열어 볼 수 없고, 아주 작은 데이터에는 이점이 적다.
+  checks: [{t: 설명, q: "Parquet에서 일부만 읽을 수 있는 까닭은?", a: "열별로 나뉘어 있고, 파일 끝의 메타데이터에 각 부분의 위치와 최소·최대 통계가 있어 필요한 바이트 범위만 고를 수 있기 때문이다."}, {t: 적용, q: "오브젝트 스토리지와 Parquet이 잘 맞는 이유는?", a: "오브젝트 스토리지는 바이트 범위 요청을 지원하고 Parquet은 필요한 범위를 메타데이터로 알려 주므로, 전체를 내려받지 않고 질의할 수 있다."}]
+  sources: ["Apache Parquet 문서 | https://parquet.apache.org/docs/"]
+- slug: arrow
+  title: Arrow
+  en: Apache Arrow
+  aliases: [애로우]
+  desc: 메모리 안에서 컬럼형 데이터를 표현하는 공통 규격
+  definition: 메모리에 올린 컬럼형 데이터의 배치를 정한 공통 규격과 라이브러리다.
+  why: 도구마다 메모리 표현이 다르면 데이터를 넘길 때마다 변환하고 복사해야 한다. 같은 배치를 쓰면 그 비용을 줄일 수 있다.
+  mechanism: 값은 이어진 버퍼에, 빈 값 여부는 별도의 비트맵에 둔다. 같은 규격을 이해하는 프로그램은 복사 없이 같은 메모리를 읽을 수 있다.
+  example: 질의 엔진의 결과를 Arrow로 받으면 데이터프레임 도구가 변환을 최소화해 바로 쓸 수 있다.
+  limits: 주 목적은 보관이 아니라 처리와 교환이다. 오래 저장할 파일은 보통 압축이 좋은 Parquet을 쓴다.
+  checks: [{t: 설명, q: "Arrow와 Parquet은 둘 다 컬럼형인데 무엇이 다른가?", a: "Arrow는 메모리에서 바로 계산하고 넘기기 위한 배치이고, Parquet은 디스크에 작게 저장하기 위해 인코딩·압축한 파일 형식이다."}]
+  sources: ["Apache Arrow | https://arrow.apache.org/"]
+- slug: duckdb
+  title: DuckDB
+  en: DuckDB
+  aliases: [덕디비]
+  desc: 프로그램 안에서 실행되는 분석용 관계형 데이터베이스
+  definition: 별도 서버 없이 프로그램 안에 포함되어 실행되는 **분석용** 관계형 DBMS다.
+  why: 개인 컴퓨터의 데이터를 분석하려고 서버를 설치하고 데이터를 옮기는 일은 부담이 크다. SQLite의 간편함을 분석 작업에 가져온 것으로 이해할 수 있다.
+  mechanism: 컬럼 단위로 값을 묶음(vector)으로 처리하고 여러 코어를 쓴다. CSV·Parquet 같은 바깥 파일을 테이블처럼 바로 질의할 수 있다.
+  example: "`SELECT count(*) FROM 'data/*.parquet'`처럼 파일 이름을 그대로 쓴다."
+  limits: 여러 사용자가 동시에 자주 쓰는 거래 시스템을 대신하지는 않는다. 한 데이터베이스 파일에 여러 프로세스가 동시에 쓰는 데도 제약이 있다.
+  checks: [{t: 설명, q: "DuckDB가 '서버 없이' 동작한다는 말의 뜻은?", a: "따로 켜 둔 DB 프로세스에 접속하는 것이 아니라, 내 프로그램 안의 라이브러리로 같은 프로세스에서 질의를 처리한다는 뜻이다."}]
+  sources: ["DuckDB 문서 | https://duckdb.org/docs/"]
+edges:
+- [storage, prerequisite_of, database, 데이터가 어디에 놓이는지 알아야 한다]
+- [database, prerequisite_of, dbms, 관리 대상이 데이터베이스다]
+- [relational-model, prerequisite_of, sql, SQL은 관계를 대상으로 한다]
+- [database, prerequisite_of, relational-model, 데이터를 표현하는 모델 중 하나다]
+- [sql, prerequisite_of, query-engine, 엔진은 질의를 해석한다]
+- [query-engine, prerequisite_of, query-execution, 엔진이 고른 계획을 실행한다]
+- [storage, prerequisite_of, indexing, 읽기 비용을 알아야 인덱스의 이유가 보인다]
+- [query-execution, prerequisite_of, indexing, 스캔과 비교해야 효과를 이해한다]
+- [storage, prerequisite_of, columnar-storage, 배치 방식의 차이다]
+- [columnar-storage, prerequisite_of, parquet, 컬럼형 저장을 구현한 파일 형식이다]
+- [columnar-storage, prerequisite_of, arrow, 컬럼형 배치를 메모리에 적용했다]
+- [query-engine, prerequisite_of, duckdb, 분석용 쿼리 엔진을 포함한다]
+- [storage, prerequisite_of, object-storage, 저장 방식의 한 갈래다]
+- [query-execution, prerequisite_of, partition, 읽을 조각을 고르는 과정이다]
+- [query-engine, part_of, dbms, 질의를 맡는 구성 요소]
+- [query-execution, part_of, query-engine, 계획을 결과로 바꾸는 단계]
+- [duckdb, is_a, dbms, 내장형 분석 DBMS]
+- [object-storage, is_a, storage, 객체 단위 저장 방식]
+- [parquet, uses, columnar-storage, 열 단위로 저장한다]
+- [arrow, uses, columnar-storage, 메모리에서 열 단위로 배치한다]
+- [duckdb, uses, sql, 질의 언어로 SQL을 쓴다]
+- [duckdb, uses, parquet, 파일을 바로 읽어 질의한다]
+- [duckdb, uses, arrow, 결과를 Arrow로 주고받을 수 있다]
+- [object-storage, stores, parquet, 분석 파일을 두는 흔한 장소]
+- [storage, stores, database, 데이터를 영구 보관한다]
+- [sql, applies_to, relational-model, 관계형 데이터를 다룬다]
+- [indexing, contrasts_with, partition, 행 위치를 찾기와 조각을 건너뛰기]
+- [parquet, contrasts_with, csv, 자료형과 통계가 있는 이진 형식과 단순 텍스트]
+- [json, contrasts_with, csv, 중첩 구조와 평평한 표]
+- [arrow, contrasts_with, parquet, 메모리 처리용과 파일 보관용]
+- [csv, prerequisite_of, parquet, 단순 형식의 한계를 알면 이유가 보인다]

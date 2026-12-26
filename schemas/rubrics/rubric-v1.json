@@ -1,0 +1,29 @@
+{
+  "version": "v1",
+  "title": "EPISTEME Rubric v1",
+  "dimensions": [
+    {"key": "recognition", "label_ko": "인지·정의", "label_en": "Recognition / Definition", "weight": 10},
+    {"key": "mechanism", "label_ko": "작동 원리·추론", "label_en": "Mechanism / Reasoning", "weight": 25},
+    {"key": "integration", "label_ko": "개념 연결", "label_en": "Conceptual Integration", "weight": 20},
+    {"key": "application", "label_ko": "적용", "label_en": "Application", "weight": 20},
+    {"key": "transfer", "label_ko": "전이", "label_en": "Transfer", "weight": 15},
+    {"key": "limits", "label_ko": "한계·트레이드오프", "label_en": "Limits / Tradeoffs", "weight": 10}
+  ],
+  "anchors": {
+    "0": "해당 지식이 부재하거나 틀렸음이 실제로 관찰됨",
+    "25": "부분 인지",
+    "50": "핵심을 설명하지만 중요한 누락이 있음",
+    "75": "대부분 정확하며 적용 가능",
+    "100": "독립적이고 일관된 검증이 이루어짐"
+  },
+  "min_coverage": 0.35,
+  "firm_coverage": 0.6,
+  "assisted_cap": 50,
+  "confidence": {
+    "weights": {"quality": 0.35, "independence": 0.30, "repetition": 0.20, "recency": 0.15},
+    "quality": {"test_result": 1.0, "external_certification": 1.0, "project_artifact": 0.9, "quiz_answer": 0.8, "user_explanation": 0.75, "user_statement": 0.5, "ai_observation": 0.35, "self_report": 0.2},
+    "independence": {"none": 1.0, "hint": 0.7, "guided": 0.4, "substantial": 0.15, "full": 0.0, "unknown": 0.3},
+    "repetition": {"1": 0.35, "2": 0.7, "3": 1.0},
+    "recency_half_life_days": 180
+  }
+}

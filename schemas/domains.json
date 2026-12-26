@@ -1,0 +1,16 @@
+{
+  "version": "1.0",
+  "domains": {
+    "computer-systems": {"ko": "컴퓨터 시스템", "en": "Computer Systems"},
+    "data-systems": {"ko": "데이터 시스템", "en": "Data Systems"},
+    "web-networking": {"ko": "웹과 네트워크", "en": "Web & Networking"},
+    "software-engineering": {"ko": "배포와 소프트웨어 공학", "en": "Deployment & Software Engineering"},
+    "mathematics": {"ko": "수학", "en": "Mathematics"},
+    "probability-statistics": {"ko": "확률과 통계", "en": "Probability & Statistics"},
+    "operations-research": {"ko": "운영 과학", "en": "Operations Research"},
+    "manufacturing-systems": {"ko": "생산 시스템", "en": "Manufacturing Systems"},
+    "artificial-intelligence": {"ko": "인공지능", "en": "Artificial Intelligence"},
+    "chemistry": {"ko": "화학", "en": "Chemistry"},
+    "general": {"ko": "기타", "en": "General"}
+  }
+}

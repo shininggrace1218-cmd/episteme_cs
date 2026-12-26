@@ -1,0 +1,21 @@
+# 로컬 환경
+.venv/
+__pycache__/
+*.egg-info/
+.pytest_cache/
+.env
+.local/
+# 빌드 산출물
+dist/
+build/
+# 비공개 작업공간이 실수로 이 안에 놓인 경우의 2차 방어 (1차 경계는 별도 경로 분리)
+vault/
+ledger/
+evidence/
+inbox/
+approvals/
+backups/
+.episteme/
+episteme.workspace.json
+.DS_Store
+Thumbs.db

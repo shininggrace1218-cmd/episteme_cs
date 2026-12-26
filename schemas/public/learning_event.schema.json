@@ -1,0 +1,96 @@
+{
+ "$schema": "https://json-schema.org/draft/2020-12/schema",
+ "title": "학습 사건 한 줄",
+ "type": "object",
+ "required": [
+  "event_id",
+  "event_type",
+  "occurred_at",
+  "recorded_at"
+ ],
+ "additionalProperties": false,
+ "properties": {
+  "event_id": {
+   "type": "string"
+  },
+  "event_type": {
+   "type": "string"
+  },
+  "occurred_at": {
+   "type": "string",
+   "description": "실제 발생 시각"
+  },
+  "recorded_at": {
+   "type": "string",
+   "description": "기록 시각"
+  },
+  "concept_ids": {
+   "type": "array",
+   "items": {
+    "type": "string"
+   }
+  },
+  "summary": {
+   "type": [
+    "string",
+    "null"
+   ]
+  },
+  "ai_assistance": {
+   "enum": [
+    "none",
+    "hint",
+    "guided",
+    "substantial",
+    "full",
+    "unknown"
+   ],
+   "description": "AI 도움 수준"
+  },
+  "outcome": {
+   "enum": [
+    "pass",
+    "partial",
+    "fail",
+    null
+   ]
+  },
+  "evidence_ids": {
+   "type": "array",
+   "items": {
+    "type": "string"
+   }
+  },
+  "competency_ids": {
+   "type": "array",
+   "items": {
+    "type": "string"
+   }
+  },
+  "corrects_event_id": {
+   "type": [
+    "string",
+    "null"
+   ]
+  },
+  "assessor": {
+   "type": "object",
+   "required": [
+    "type",
+    "model"
+   ],
+   "additionalProperties": false,
+   "properties": {
+    "type": {
+     "type": "string"
+    },
+    "model": {
+     "type": [
+      "string",
+      "null"
+     ]
+    }
+   }
+  }
+ }
+}

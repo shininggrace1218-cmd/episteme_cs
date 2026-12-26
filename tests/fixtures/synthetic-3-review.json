@@ -1,0 +1,85 @@
+{
+  "schema_version": "1.0",
+  "package_id": "pkg-synthetic-3-review",
+  "source_session": {
+    "platform": "ChatGPT",
+    "title": "[가상 시나리오] 인덱스 학습",
+    "ref": null,
+    "model": null
+  },
+  "observed_period": {
+    "start": "2026-01-20",
+    "end": "2026-01-20"
+  },
+  "created_at": "2026-01-20T22:00:00+09:00",
+  "base_revision": "unknown",
+  "evidence": [
+    {
+      "ref": "e2",
+      "kind": "quiz_answer",
+      "demonstrates": [
+        "explanation"
+      ],
+      "polarity": "negative",
+      "occurred_at": "2026-01-20T21:10:00+09:00",
+      "content": "가상 발언 원문: 인덱스는 많을수록 무조건 빠르니까 모든 열에 만들면 됩니다.",
+      "content_type": "quote",
+      "ai_assistance": "none",
+      "concept_refs": [
+        "c-indexing"
+      ],
+      "public_summary": "인덱스가 많을수록 항상 빠르다고 답함"
+    }
+  ],
+  "learning_events": [
+    {
+      "ref": "rv",
+      "event_type": "review",
+      "occurred_at": "2026-01-20T21:10:00+09:00",
+      "concept_refs": [
+        "c-indexing"
+      ],
+      "observed_behavior": "가상 사용자가 복습 질문에서 쓰기 비용을 빠뜨렸다.",
+      "evidence_refs": [
+        "e2"
+      ],
+      "ai_assistance": "none",
+      "outcome": "fail",
+      "public_summary": "복습에서 쓰기 비용을 설명하지 못함"
+    },
+    {
+      "ref": "m1",
+      "event_type": "misconception_detected",
+      "occurred_at": "2026-01-20T21:11:00+09:00",
+      "concept_refs": [
+        "c-indexing"
+      ],
+      "observed_behavior": "인덱스가 많을수록 항상 빠르다는 오개념이 관찰되었다.",
+      "evidence_refs": [
+        "e2"
+      ],
+      "ai_assistance": "none",
+      "public_summary": "인덱스는 많을수록 좋다는 오개념을 발견함"
+    }
+  ],
+  "assessments": [
+    {
+      "concept_ref": "c-indexing",
+      "assessed_at": "2026-01-20T21:20:00+09:00",
+      "evidence_refs": [
+        "e2"
+      ],
+      "dimensions": {
+        "mechanism": {
+          "score": 45,
+          "rationale": "갱신 비용을 놓침"
+        },
+        "limits": {
+          "score": 0,
+          "rationale": "한계를 반대로 이해함"
+        }
+      },
+      "change_explanation": "복습에서 오개념이 드러나 낮춤"
+    }
+  ]
+}

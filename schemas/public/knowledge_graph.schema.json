@@ -1,0 +1,259 @@
+{
+ "$schema": "https://json-schema.org/draft/2020-12/schema",
+ "title": "지식 그래프",
+ "type": "object",
+ "required": [
+  "schema_version",
+  "data_revision",
+  "generated_at",
+  "assessment_note",
+  "nodes",
+  "edges",
+  "relation_types"
+ ],
+ "additionalProperties": false,
+ "properties": {
+  "schema_version": {
+   "type": "string"
+  },
+  "data_revision": {
+   "type": "string"
+  },
+  "generated_at": {
+   "type": "string"
+  },
+  "assessment_note": {
+   "type": "string"
+  },
+  "nodes": {
+   "type": "array",
+   "items": {
+    "type": "object",
+    "required": [
+     "id",
+     "slug",
+     "title",
+     "domain",
+     "assessment"
+    ],
+    "additionalProperties": false,
+    "properties": {
+     "id": {
+      "type": "string"
+     },
+     "slug": {
+      "type": "string"
+     },
+     "title": {
+      "type": "string"
+     },
+     "title_en": {
+      "type": [
+       "string",
+       "null"
+      ]
+     },
+     "domain": {
+      "type": "string"
+     },
+     "assessment": {
+      "type": "object",
+      "required": [
+       "level",
+       "score",
+       "coverage",
+       "confidence",
+       "last_verified"
+      ],
+      "additionalProperties": false,
+      "properties": {
+       "level": {
+        "enum": [
+         "U",
+         "L0",
+         "L1",
+         "L2",
+         "L3",
+         "L4",
+         "L5"
+        ],
+        "description": "U 미확인, L0 미습득·오개념, L1 인지, L2 설명, L3 적용, L4 전이, L5 숙달"
+       },
+       "score": {
+        "type": [
+         "number",
+         "null"
+        ],
+        "minimum": 0,
+        "maximum": 100,
+        "description": "AI 추정 이해도. null은 미확인 또는 확인 범위 부족이며 0점이 아니다"
+       },
+       "provisional": {
+        "type": [
+         "number",
+         "null"
+        ],
+        "minimum": 0,
+        "maximum": 100,
+        "description": "coverage가 최소 기준 미만일 때의 잠정치"
+       },
+       "coverage": {
+        "type": [
+         "number",
+         "null"
+        ],
+        "minimum": 0,
+        "maximum": 1,
+        "description": "확인된 평가 항목의 가중치 비율"
+       },
+       "confidence": {
+        "type": [
+         "number",
+         "null"
+        ],
+        "minimum": 0,
+        "maximum": 1,
+        "description": "근거 품질·독립성·반복·최근성으로 계산한 신뢰도(마지막 평가 시점 기준)"
+       },
+       "status": {
+        "enum": [
+         "none",
+         "insufficient",
+         "provisional",
+         "estimated"
+        ]
+       },
+       "last_verified": {
+        "type": [
+         "string",
+         "null"
+        ]
+       },
+       "review_due": {
+        "type": [
+         "string",
+         "null"
+        ]
+       },
+       "human_reviewed": {
+        "type": "boolean"
+       }
+      }
+     },
+     "evidence_ids": {
+      "type": "array",
+      "items": {
+       "type": "string"
+      }
+     },
+     "peak": {
+      "anyOf": [
+       {
+        "type": "null"
+       },
+       {
+        "type": "object",
+        "required": [
+         "score",
+         "at"
+        ],
+        "additionalProperties": false,
+        "properties": {
+         "score": {
+          "type": [
+           "number",
+           "null"
+          ],
+          "minimum": 0,
+          "maximum": 100,
+          "description": "AI 추정 이해도. null은 미확인 또는 확인 범위 부족이며 0점이 아니다"
+         },
+         "at": {
+          "type": "string"
+         }
+        }
+       }
+      ]
+     },
+     "active_misconception": {
+      "type": "boolean"
+     },
+     "independent_evidence": {
+      "type": "integer"
+     },
+     "total_evidence": {
+      "type": "integer"
+     },
+     "implementation_experience": {
+      "type": "boolean"
+     },
+     "independent_application": {
+      "type": "boolean"
+     }
+    }
+   }
+  },
+  "edges": {
+   "type": "array",
+   "items": {
+    "type": "object",
+    "required": [
+     "edge_id",
+     "source_id",
+     "target_id",
+     "relation_type"
+    ],
+    "additionalProperties": false,
+    "properties": {
+     "edge_id": {
+      "type": "string"
+     },
+     "source_id": {
+      "type": "string"
+     },
+     "target_id": {
+      "type": "string"
+     },
+     "relation_type": {
+      "type": "string"
+     },
+     "direction": {
+      "enum": [
+       "source_to_target",
+       "none"
+      ]
+     },
+     "rationale": {
+      "type": [
+       "string",
+       "null"
+      ]
+     },
+     "evidence_ids": {
+      "type": "array",
+      "items": {
+       "type": "string"
+      }
+     },
+     "confidence": {
+      "type": [
+       "number",
+       "null"
+      ],
+      "minimum": 0,
+      "maximum": 1
+     },
+     "created_at": {
+      "type": [
+       "string",
+       "null"
+      ]
+     }
+    }
+   }
+  },
+  "relation_types": {
+   "type": "object"
+  }
+ }
+}

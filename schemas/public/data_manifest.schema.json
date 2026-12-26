@@ -1,0 +1,63 @@
+{
+ "$schema": "https://json-schema.org/draft/2020-12/schema",
+ "title": "공개 데이터 목록",
+ "type": "object",
+ "required": [
+  "schema_version",
+  "revision",
+  "generated_at",
+  "license",
+  "files"
+ ],
+ "additionalProperties": false,
+ "properties": {
+  "schema_version": {
+   "type": "string"
+  },
+  "revision": {
+   "type": "string"
+  },
+  "generated_at": {
+   "type": "string"
+  },
+  "license": {
+   "type": "string"
+  },
+  "limitations": {
+   "type": "string"
+  },
+  "site_url": {
+   "type": "string"
+  },
+  "files": {
+   "type": "array",
+   "items": {
+    "type": "object",
+    "required": [
+     "path",
+     "sha256",
+     "bytes"
+    ],
+    "additionalProperties": false,
+    "properties": {
+     "path": {
+      "type": "string"
+     },
+     "sha256": {
+      "type": "string",
+      "pattern": "^[0-9a-f]{64}$"
+     },
+     "bytes": {
+      "type": "integer"
+     },
+     "media_type": {
+      "type": "string"
+     },
+     "url": {
+      "type": "string"
+     }
+    }
+   }
+  }
+ }
+}

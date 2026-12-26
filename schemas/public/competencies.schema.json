@@ -1,0 +1,96 @@
+{
+ "$schema": "https://json-schema.org/draft/2020-12/schema",
+ "title": "역량",
+ "type": "object",
+ "required": [
+  "schema_version",
+  "data_revision",
+  "generated_at",
+  "assessment_note",
+  "competencies"
+ ],
+ "additionalProperties": false,
+ "properties": {
+  "schema_version": {
+   "type": "string"
+  },
+  "data_revision": {
+   "type": "string"
+  },
+  "generated_at": {
+   "type": "string"
+  },
+  "assessment_note": {
+   "type": "string"
+  },
+  "competencies": {
+   "type": "array",
+   "items": {
+    "type": "object",
+    "required": [
+     "competency_id",
+     "name",
+     "basis"
+    ],
+    "additionalProperties": false,
+    "properties": {
+     "competency_id": {
+      "type": "string"
+     },
+     "name": {
+      "type": "string"
+     },
+     "name_en": {
+      "type": [
+       "string",
+       "null"
+      ]
+     },
+     "description": {
+      "type": [
+       "string",
+       "null"
+      ]
+     },
+     "concept_ids": {
+      "type": "array",
+      "items": {
+       "type": "string"
+      }
+     },
+     "evidence_ids": {
+      "type": "array",
+      "items": {
+       "type": "string"
+      }
+     },
+     "independence": {
+      "enum": [
+       "none",
+       "hint",
+       "guided",
+       "substantial",
+       "full",
+       "unknown"
+      ],
+      "description": "AI 도움 수준"
+     },
+     "last_verified_at": {
+      "type": [
+       "string",
+       "null"
+      ]
+     },
+     "basis": {
+      "enum": [
+       "ai_assessment",
+       "self_report",
+       "external_certification"
+      ],
+      "description": "AI 평가, 본인 보고, 외부 인증을 구분한다"
+     }
+    }
+   }
+  }
+ }
+}

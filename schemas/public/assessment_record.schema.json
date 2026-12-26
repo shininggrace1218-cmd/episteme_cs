@@ -1,0 +1,185 @@
+{
+ "$schema": "https://json-schema.org/draft/2020-12/schema",
+ "title": "평가 또는 정정 한 줄",
+ "oneOf": [
+  {
+   "type": "object",
+   "required": [
+    "record",
+    "assessment_id",
+    "concept_id",
+    "assessed_at",
+    "recorded_at",
+    "rubric_version",
+    "score",
+    "coverage",
+    "level"
+   ],
+   "additionalProperties": false,
+   "properties": {
+    "record": {
+     "const": "assessment"
+    },
+    "assessment_id": {
+     "type": "string"
+    },
+    "concept_id": {
+     "type": "string"
+    },
+    "assessed_at": {
+     "type": "string"
+    },
+    "recorded_at": {
+     "type": "string"
+    },
+    "rubric_version": {
+     "type": "string"
+    },
+    "score": {
+     "type": [
+      "number",
+      "null"
+     ],
+     "minimum": 0,
+     "maximum": 100,
+     "description": "AI 추정 이해도. null은 미확인 또는 확인 범위 부족이며 0점이 아니다"
+    },
+    "provisional": {
+     "type": [
+      "number",
+      "null"
+     ],
+     "minimum": 0,
+     "maximum": 100,
+     "description": "AI 추정 이해도. null은 미확인 또는 확인 범위 부족이며 0점이 아니다"
+    },
+    "coverage": {
+     "type": [
+      "number",
+      "null"
+     ],
+     "minimum": 0,
+     "maximum": 1
+    },
+    "confidence": {
+     "type": [
+      "number",
+      "null"
+     ],
+     "minimum": 0,
+     "maximum": 1
+    },
+    "status": {
+     "type": "string"
+    },
+    "level": {
+     "enum": [
+      "U",
+      "L0",
+      "L1",
+      "L2",
+      "L3",
+      "L4",
+      "L5"
+     ],
+     "description": "U 미확인, L0 미습득·오개념, L1 인지, L2 설명, L3 적용, L4 전이, L5 숙달"
+    },
+    "dimensions": {
+     "type": "object",
+     "additionalProperties": {
+      "type": [
+       "number",
+       "null"
+      ],
+      "minimum": 0,
+      "maximum": 100,
+      "description": "AI 추정 이해도. null은 미확인 또는 확인 범위 부족이며 0점이 아니다"
+     }
+    },
+    "delta": {
+     "type": [
+      "number",
+      "null"
+     ]
+    },
+    "comparable_with_previous": {
+     "type": "boolean"
+    },
+    "capped": {
+     "type": "array",
+     "items": {
+      "type": "string"
+     }
+    },
+    "assessor": {
+     "type": "object",
+     "required": [
+      "type",
+      "model"
+     ],
+     "additionalProperties": false,
+     "properties": {
+      "type": {
+       "type": "string"
+      },
+      "model": {
+       "type": [
+        "string",
+        "null"
+       ]
+      }
+     }
+    },
+    "human_reviewed": {
+     "type": "boolean"
+    },
+    "evidence_ids": {
+     "type": "array",
+     "items": {
+      "type": "string"
+     }
+    },
+    "explanation": {
+     "type": [
+      "string",
+      "null"
+     ]
+    }
+   }
+  },
+  {
+   "type": "object",
+   "required": [
+    "record",
+    "assessment_id",
+    "concept_id",
+    "action",
+    "recorded_at"
+   ],
+   "additionalProperties": false,
+   "properties": {
+    "record": {
+     "const": "correction"
+    },
+    "assessment_id": {
+     "type": "string"
+    },
+    "concept_id": {
+     "type": "string"
+    },
+    "action": {
+     "enum": [
+      "supersede",
+      "reject"
+     ]
+    },
+    "replaced_by": {
+     "type": "string"
+    },
+    "recorded_at": {
+     "type": "string"
+    }
+   }
+  }
+ ]
+}

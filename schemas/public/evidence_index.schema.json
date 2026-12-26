@@ -1,0 +1,89 @@
+{
+ "$schema": "https://json-schema.org/draft/2020-12/schema",
+ "title": "공개 근거 요약",
+ "type": "object",
+ "required": [
+  "schema_version",
+  "data_revision",
+  "generated_at",
+  "assessment_note",
+  "evidence"
+ ],
+ "additionalProperties": false,
+ "properties": {
+  "schema_version": {
+   "type": "string"
+  },
+  "data_revision": {
+   "type": "string"
+  },
+  "generated_at": {
+   "type": "string"
+  },
+  "assessment_note": {
+   "type": "string"
+  },
+  "evidence": {
+   "type": "array",
+   "items": {
+    "type": "object",
+    "required": [
+     "evidence_id",
+     "kind",
+     "occurred_at",
+     "summary"
+    ],
+    "additionalProperties": false,
+    "properties": {
+     "evidence_id": {
+      "type": "string"
+     },
+     "kind": {
+      "type": "string"
+     },
+     "demonstrates": {
+      "type": "array",
+      "items": {
+       "type": "string"
+      }
+     },
+     "polarity": {
+      "type": "string"
+     },
+     "occurred_at": {
+      "type": "string"
+     },
+     "summary": {
+      "type": "string"
+     },
+     "summary_note": {
+      "type": "string"
+     },
+     "ai_assistance": {
+      "enum": [
+       "none",
+       "hint",
+       "guided",
+       "substantial",
+       "full",
+       "unknown"
+      ],
+      "description": "AI 도움 수준"
+     },
+     "verification_status": {
+      "type": "string"
+     },
+     "concept_ids": {
+      "type": "array",
+      "items": {
+       "type": "string"
+      }
+     },
+     "provenance": {
+      "type": "object"
+     }
+    }
+   }
+  }
+ }
+}

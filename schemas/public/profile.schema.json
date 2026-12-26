@@ -1,0 +1,51 @@
+{
+ "$schema": "https://json-schema.org/draft/2020-12/schema",
+ "title": "공개 프로필",
+ "type": "object",
+ "required": [
+  "schema_version",
+  "data_revision",
+  "generated_at",
+  "assessment_note",
+  "published",
+  "profile",
+  "verified_scope"
+ ],
+ "additionalProperties": false,
+ "properties": {
+  "schema_version": {
+   "type": "string"
+  },
+  "data_revision": {
+   "type": "string"
+  },
+  "generated_at": {
+   "type": "string"
+  },
+  "assessment_note": {
+   "type": "string"
+  },
+  "published": {
+   "type": "boolean"
+  },
+  "profile": {
+   "type": "object"
+  },
+  "verified_scope": {
+   "type": "object",
+   "required": [
+    "concepts_published",
+    "concepts_assessed"
+   ],
+   "additionalProperties": false,
+   "properties": {
+    "concepts_published": {
+     "type": "integer"
+    },
+    "concepts_assessed": {
+     "type": "integer"
+    }
+   }
+  }
+ }
+}

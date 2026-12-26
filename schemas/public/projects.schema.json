@@ -1,0 +1,117 @@
+{
+ "$schema": "https://json-schema.org/draft/2020-12/schema",
+ "title": "프로젝트",
+ "type": "object",
+ "required": [
+  "schema_version",
+  "data_revision",
+  "generated_at",
+  "assessment_note",
+  "projects"
+ ],
+ "additionalProperties": false,
+ "properties": {
+  "schema_version": {
+   "type": "string"
+  },
+  "data_revision": {
+   "type": "string"
+  },
+  "generated_at": {
+   "type": "string"
+  },
+  "assessment_note": {
+   "type": "string"
+  },
+  "projects": {
+   "type": "array",
+   "items": {
+    "type": "object",
+    "required": [
+     "project_id",
+     "name"
+    ],
+    "additionalProperties": false,
+    "properties": {
+     "project_id": {
+      "type": "string"
+     },
+     "name": {
+      "type": "string"
+     },
+     "problem": {
+      "type": [
+       "string",
+       "null"
+      ]
+     },
+     "role": {
+      "type": [
+       "string",
+       "null"
+      ]
+     },
+     "performed": {
+      "type": [
+       "string",
+       "null"
+      ]
+     },
+     "ai_assistance": {
+      "enum": [
+       "none",
+       "hint",
+       "guided",
+       "substantial",
+       "full",
+       "unknown"
+      ],
+      "description": "AI 도움 수준"
+     },
+     "ai_contribution": {
+      "type": [
+       "string",
+       "null"
+      ]
+     },
+     "result": {
+      "type": [
+       "string",
+       "null"
+      ]
+     },
+     "limits": {
+      "type": [
+       "string",
+       "null"
+      ]
+     },
+     "links": {
+      "type": "array",
+      "items": {
+       "type": "string"
+      }
+     },
+     "concept_ids": {
+      "type": "array",
+      "items": {
+       "type": "string"
+      }
+     },
+     "evidence_ids": {
+      "type": "array",
+      "items": {
+       "type": "string"
+      }
+     },
+     "period": {
+      "type": [
+       "object",
+       "null"
+      ]
+     }
+    }
+   }
+  }
+ }
+}

@@ -1,0 +1,176 @@
+{
+  "schema_version": "1.0",
+  "package_id": "pkg-synthetic-4-correct",
+  "source_session": {
+    "platform": "ChatGPT",
+    "title": "[가상 시나리오] 인덱스 학습",
+    "ref": null,
+    "model": null
+  },
+  "observed_period": {
+    "start": "2026-01-22",
+    "end": "2026-01-22"
+  },
+  "created_at": "2026-01-22T22:00:00+09:00",
+  "base_revision": "unknown",
+  "concepts": [
+    {
+      "ref": "idx",
+      "concept_id": "c-indexing",
+      "title": "인덱싱",
+      "sections": {
+        "misconceptions": "인덱스는 많을수록 좋다고 생각했으나, 쓸 때마다 모든 인덱스를 고쳐야 해서 쓰기가 느려진다는 점을 확인했다.",
+        "confirmed": "탐색 원리와 쓰기 비용을 설명할 수 있다. 실제 적용은 아직 확인하지 않았다."
+      }
+    }
+  ],
+  "evidence": [
+    {
+      "ref": "e3",
+      "kind": "user_explanation",
+      "demonstrates": [
+        "explanation",
+        "limits"
+      ],
+      "occurred_at": "2026-01-22T21:10:00+09:00",
+      "content": "가상 발언 원문: 행을 넣을 때 인덱스마다 자리를 찾아 끼워 넣어야 하니까 쓰기가 많은 테이블에는 꼭 필요한 것만 둬야 해요.",
+      "content_type": "quote",
+      "ai_assistance": "hint",
+      "concept_refs": [
+        "c-indexing"
+      ],
+      "public_summary": "힌트를 받은 뒤 쓰기 비용을 스스로 설명함"
+    }
+  ],
+  "learning_events": [
+    {
+      "ref": "mc",
+      "event_type": "misconception_corrected",
+      "occurred_at": "2026-01-22T21:10:00+09:00",
+      "concept_refs": [
+        "c-indexing"
+      ],
+      "observed_behavior": "가상 사용자가 쓰기 비용을 이유로 오개념을 스스로 고쳤다.",
+      "evidence_refs": [
+        "e3"
+      ],
+      "ai_assistance": "hint",
+      "public_summary": "인덱스의 쓰기 비용을 이해하고 오개념을 고침"
+    },
+    {
+      "ref": "ra",
+      "event_type": "reassessment",
+      "occurred_at": "2026-01-22T21:15:00+09:00",
+      "concept_refs": [
+        "c-indexing"
+      ],
+      "observed_behavior": "같은 질문으로 다시 확인했다.",
+      "evidence_refs": [
+        "e3"
+      ],
+      "ai_assistance": "none"
+    }
+  ],
+  "assessments": [
+    {
+      "concept_ref": "c-indexing",
+      "assessed_at": "2026-01-22T21:20:00+09:00",
+      "evidence_refs": [
+        "e3"
+      ],
+      "dimensions": {
+        "mechanism": {
+          "score": 80
+        },
+        "limits": {
+          "score": 75
+        }
+      },
+      "change_explanation": "오개념을 고치고 한계를 설명함"
+    }
+  ],
+  "questions": [
+    {
+      "text": "인덱스를 많이 만들면 왜 쓰기가 느려지는가?",
+      "status": "resolved",
+      "concept_refs": [
+        "c-indexing"
+      ]
+    }
+  ],
+  "review_tasks": [
+    {
+      "concept_ref": "c-indexing",
+      "kind": "apply",
+      "prompt": "쓰기가 많은 로그 테이블에 인덱스를 몇 개 두겠는가? 이유는?",
+      "answer": "조회에 꼭 필요한 최소한만 둔다. 쓸 때마다 모든 인덱스를 갱신하기 때문이다.",
+      "due": "2026-02-01"
+    }
+  ],
+  "growth_drafts": [
+    {
+      "ref": "g1",
+      "kind": "observation",
+      "title": "인덱스의 이면을 보다",
+      "date": "2026-01-22",
+      "body": "가상 사용자는 조회 속도에서 출발해 [[인덱싱|인덱스]]의 쓰기 비용까지 설명하게 되었다.\n\n관찰된 사실: 복습에서 틀렸고 이틀 뒤 힌트를 받아 고쳤다.\n\n불확실한 점: 실제 테이블 설계에 적용할 수 있는지는 확인하지 않았다.",
+      "concept_refs": [
+        "c-indexing"
+      ],
+      "evidence_refs": [
+        "e3"
+      ],
+      "uncertainties": [
+        "적용 능력 미확인"
+      ]
+    }
+  ],
+  "profile_patch": [
+    {
+      "op": "add",
+      "field": "interests",
+      "value": "데이터베이스 내부 구조 (가상)",
+      "basis": "observed",
+      "evidence_refs": [
+        "e3"
+      ]
+    }
+  ],
+  "competencies": [
+    {
+      "ref": "k1",
+      "name": "조회 성능 추론",
+      "name_en": "Query performance reasoning",
+      "description": "조회가 느린 이유를 저장 구조로 설명한다",
+      "concept_refs": [
+        "c-indexing"
+      ],
+      "evidence_refs": [
+        "e3"
+      ],
+      "independence": "hint",
+      "basis": "ai_assessment"
+    }
+  ],
+  "projects": [
+    {
+      "ref": "j1",
+      "name": "가상 주문 조회 개선",
+      "problem": "조회가 느림",
+      "performed": "인덱스 후보를 비교함",
+      "ai_assistance": "guided",
+      "ai_contribution": "SQL 초안",
+      "result": "측정하지 않음",
+      "limits": "가상 사례",
+      "concept_refs": [
+        "c-indexing"
+      ],
+      "evidence_refs": [
+        "e3"
+      ]
+    }
+  ],
+  "uncertainties": [
+    "실제 데이터베이스에서 실행해 본 적은 없음"
+  ]
+}

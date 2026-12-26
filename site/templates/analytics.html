@@ -1,0 +1,14 @@
+{% extends "base.html" %}{% import "macros.html" as m with context %}
+{% block main %}
+<div class="wrap" id="analytics">
+<h1>성장 분석</h1><p class="lead">AI가 추정한 이해도와 학습 사건을 정의, 분모와 함께 보여줍니다. 자료가 부족하면 숫자 대신 이유를 적습니다.</p>
+<form class="bar-tools" onsubmit="return false"><label>분야<select id="n-domain"><option value="">전체</option>{% for d in domains %}<option value="{{ d }}">{{ domain_name(d) }}</option>{% endfor %}</select></label><label>시작일<input type="date" id="n-start"></label><label>기준일<input type="date" id="n-end"></label><button type="button" id="n-reset">전체 기간</button></form>
+<section><h2><span id="n-asof"></span> 이해 상태</h2>{{ m.legend() }}<div id="n-states"></div></section>
+<section><h2>이해도 변화</h2><p class="sub">선 하나가 개념 하나입니다. 점을 누르면 날짜와 값을 볼 수 있습니다.</p><div id="n-lines"></div></section>
+<section><h2>성장 지표</h2><div class="table-wrap"><table id="n-metrics"><thead><tr><th>지표</th><th>값</th><th>계산</th><th>정의</th></tr></thead><tbody></tbody></table></div></section>
+<section><h2>상승, 하락, 정정</h2><div id="n-changes"></div></section>
+<section><h2>AI 도움과 독립 수행</h2><div id="n-assist"></div></section>
+</div>
+<script type="application/json" id="n-defs">{{ DEFINITIONS|tojson }}</script>
+{% endblock %}
+{% block scripts %}<script src="{{ root }}assets/js/model.js?v={{ asset_v }}" defer></script><script src="{{ root }}assets/js/analytics.js?v={{ asset_v }}" defer></script>{% endblock %}

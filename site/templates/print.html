@@ -1,0 +1,10 @@
+<!doctype html>
+<html lang="ko"><head><meta charset="utf-8"><title>{{ title }}</title>
+<link rel="stylesheet" href="assets/fonts/fonts.css"><link rel="stylesheet" href="assets/site.css">
+<style>@page { @bottom-center { content: counter(page); font: 9pt "IBM Plex Sans KR"; color: #475a6b; } } @page :first { @bottom-center { content: ""; } } @media screen { body { background: var(--shoal); } .doc { background: var(--paper); max-width: 210mm; margin: 2rem auto; padding: 20mm 18mm; } }</style></head>
+<body class="{{ 'book' if toc else 'cv' }}"><article class="doc">
+<header class="{{ 'cover' if toc else '' }}"><h1>{{ title }}</h1><p class="lead">{{ lead }}</p><p class="sub">{{ meta }}</p></header>
+{% if toc %}<nav class="toc"><h2>목차</h2><ol>{% for s in parts %}<li><a href="#p{{ loop.index }}">{{ s.title }}</a></li>{% endfor %}</ol></nav>{% endif %}
+{% for s in parts %}<section class="chapter" id="p{{ loop.index }}"><h2>{% if toc %}{{ loop.index }}. {% endif %}{{ s.title }}{% if s.en %} <small lang="en">{{ s.en }}</small>{% endif %}</h2>{% if s.sub %}<p class="sub">{{ s.sub }}</p>{% endif %}
+{% for h, body in s.sections %}{% if h %}<h3>{{ h }}</h3>{% endif %}{{ body }}{% endfor %}</section>{% endfor %}
+</article></body></html>

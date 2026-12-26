@@ -1,0 +1,19 @@
+{% extends "base.html" %}{% import "macros.html" as m with context %}
+{% macro node(id, seen) %}<li data-name="{{ pub.concepts[id].title }} {{ pub.concepts[id].title_en or '' }} {{ pub.concepts[id].aliases|join(' ') }}">{% set ks = kids.get(id, []) %}
+{% if ks %}<details open><summary>{{ m.concept_link(id, root) }}</summary><ul>{% for k in ks if k not in seen %}{{ node(k, seen + [id]) }}{% endfor %}</ul></details>{% else %}{{ m.concept_link(id, root) }}{% endif %}
+{% set others = parents.get(id, [])|reject('equalto', primary.get(id))|list %}{% if others %}<span class="sub">다른 상위: {% for o in others %}<a href="{{ root }}{{ pub.concepts[o].url }}">{{ pub.concepts[o].title }}</a>{{ ', ' if not loop.last }}{% endfor %}</span>{% endif %}</li>{% endmacro %}
+{% macro need(n, top) %}<li data-name="{{ pub.concepts[n.id].title }} {{ pub.concepts[n.id].title_en or '' }}">{% if n.kids %}<details{% if top %} open{% endif %}><summary>{{ m.concept_link(n.id, root) }}</summary><ul>{% for k in n.kids %}{{ need(k, false) }}{% endfor %}</ul></details>{% else %}{{ m.concept_link(n.id, root) }}{% if n.again %}<span class="sub">위에서 펼침</span>{% endif %}{% endif %}</li>{% endmacro %}
+{% block main %}
+<div class="wrap">
+<h1>지식 트리</h1><p class="lead">같은 개념을 두 가지 기준으로 정리했습니다. 상위가 여러 개인 개념은 한 곳에만 펼치고 나머지를 옆에 적었습니다.</p>
+<div class="bar-tools"><label>트리에서 찾기<input type="search" id="t-find" autocomplete="off"></label><button type="button" id="t-open">모두 펼치기</button><button type="button" id="t-close">모두 접기</button></div>
+<p id="t-status" role="status" class="sub"></p>
+{{ m.legend() }}
+<div class="two tree">
+<section><h2>분야와 구성</h2><p class="sub">들여쓴 개념은 위 개념의 한 종류이거나 구성 요소입니다.</p>
+{% for d, rs in roots.items() %}<h3>{{ domain_name(d) }}</h3><ul>{% for r in rs %}{{ node(r, []) }}{% endfor %}</ul>{% endfor %}
+<h3>앞으로 넓힐 분야</h3><p class="sub">{% for k, v in DOMAINS.items() if k not in domains and k != 'general' %}{{ v.ko }}{{ ', ' if not loop.last }}{% endfor %}. 아직 공개한 개념이 없습니다.</p></section>
+<section><h2>선수 지식</h2><p class="sub">목표 개념에서 시작해 먼저 알아야 할 것으로 내려갑니다. 여러 번 나오는 개념은 처음 한 번만 펼칩니다.</p><ul>{% for g in needs %}{{ need(g, true) }}{% endfor %}</ul></section>
+</div></div>
+{% endblock %}
+{% block scripts %}<script src="{{ root }}assets/js/tree.js?v={{ asset_v }}" defer></script>{% endblock %}

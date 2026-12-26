@@ -1,0 +1,8 @@
+{% extends "base.html" %}{% import "macros.html" as m with context %}
+{% block bodyclass %}book{% endblock %}
+{% block main %}
+<article class="wrap narrow"><header class="cover"><p class="crumb"><a href="{{ root }}library/">개인 교과서</a></p><h1>{{ domain_name(domain) }}</h1><p class="lead">개념 {{ items|length }}개를 선수 지식 순서로 엮었습니다.</p><p class="sub">데이터 버전 {{ revision }}, {{ generated_at|day }} 생성. AI가 작성을 도왔고 이해도는 AI 추정입니다.</p><p class="acts noprint"><button type="button" class="btn" data-print>인쇄 또는 PDF로 저장</button> <label class="check"><input type="checkbox" id="b-answers"> 정답 펼치기</label> <a href="{{ root }}library/{{ domain }}/{{ domain }}-textbook.md" download>Markdown 내려받기</a></p></header>
+<nav class="toc" aria-label="목차"><h2>목차</h2><ol>{% for ch in chapters %}<li><a href="#{{ ch.c.slug }}">{{ ch.c.title }}</a></li>{% endfor %}</ol></nav>
+{% for ch in chapters %}<section class="chapter" id="{{ ch.c.slug }}"><h2>{{ ch.n }}. {{ ch.c.title }}{% if ch.c.title_en and ch.c.title_en != ch.c.title %} <small lang="en">{{ ch.c.title_en }}</small>{% endif %}</h2><p class="sub">{{ ch.c.glyph }} {{ STATES[ch.c.state] }}{% if pub.pre[ch.c.id] %}. 먼저 볼 것: {% for p in pub.pre[ch.c.id] %}{{ pub.concepts[p].title }}{{ ', ' if not loop.last }}{% endfor %}{% endif %}</p>
+{% for k in ['definition','why','mechanism','example','limits','first_question','misconceptions','confirmed','checks','sources'] if ch.c.raw.get(k) %}<h3>{{ HEADING[k] }}</h3>{{ ch.c.raw[k]|md(root, shift=2) }}{% endfor %}</section>{% endfor %}</article>
+{% endblock %}

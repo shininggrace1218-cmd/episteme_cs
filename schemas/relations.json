@@ -2,17 +2,17 @@
   "version": "1.0",
   "note": "방향은 항상 source → target 이다. '{s}'와 '{t}'에 개념 이름을 넣어 읽으면 뜻이 된다.",
   "relations": {
-    "is_a": {"ko": "일종이다", "reads": "{s}은(는) {t}의 한 종류다", "hierarchy": true},
-    "part_of": {"ko": "일부다", "reads": "{s}은(는) {t}의 구성 요소다", "hierarchy": true},
-    "prerequisite_of": {"ko": "선수 지식이다", "reads": "{t}을(를) 배우기 전에 {s}을(를) 알아야 한다"},
-    "uses": {"ko": "사용한다", "reads": "{s}이(가) {t}을(를) 사용한다"},
-    "runs_on": {"ko": "위에서 실행된다", "reads": "{s}이(가) {t} 위에서 실행된다"},
-    "stores": {"ko": "저장한다", "reads": "{s}이(가) {t}을(를) 저장한다"},
-    "transfers": {"ko": "전송한다", "reads": "{s}이(가) {t}을(를) 전송한다"},
-    "applies_to": {"ko": "적용된다", "reads": "{s}이(가) {t}에 적용된다"},
-    "corrects": {"ko": "바로잡는다", "reads": "{s}이(가) {t}에 관한 오해를 바로잡는다"},
-    "contrasts_with": {"ko": "대비된다", "reads": "{s}과(와) {t}은(는) 대비된다", "symmetric": true},
-    "analogous_to": {"ko": "유사하다", "reads": "{s}과(와) {t}은(는) 구조가 닮았다", "symmetric": true},
-    "related_to": {"ko": "관련된다", "reads": "{s}과(와) {t}은(는) 관련된다", "symmetric": true}
+    "is_a": {"ko": "일종이다", "reads": "{s}은(는) {t}의 한 종류다", "hierarchy": true, "out": "상위 개념", "in": "하위 종류", "symmetric": false},
+    "part_of": {"ko": "일부다", "reads": "{s}은(는) {t}의 구성 요소다", "hierarchy": true, "out": "속한 전체", "in": "구성 요소", "symmetric": false},
+    "prerequisite_of": {"ko": "선수 지식이다", "reads": "{t}을(를) 배우기 전에 {s}을(를) 알아야 한다", "out": "이어서 배울 것", "in": "먼저 알아야 할 것", "symmetric": false, "hierarchy": false},
+    "uses": {"ko": "사용한다", "reads": "{s}이(가) {t}을(를) 사용한다", "out": "사용하는 것", "in": "이것을 사용하는 것", "symmetric": false, "hierarchy": false},
+    "runs_on": {"ko": "위에서 실행된다", "reads": "{s}이(가) {t} 위에서 실행된다", "out": "실행되는 곳", "in": "이 위에서 실행되는 것", "symmetric": false, "hierarchy": false},
+    "stores": {"ko": "저장한다", "reads": "{s}이(가) {t}을(를) 저장한다", "out": "저장하는 것", "in": "저장되는 곳", "symmetric": false, "hierarchy": false},
+    "transfers": {"ko": "전송한다", "reads": "{s}이(가) {t}을(를) 전송한다", "out": "전송하는 것", "in": "전송 수단", "symmetric": false, "hierarchy": false},
+    "applies_to": {"ko": "적용된다", "reads": "{s}이(가) {t}에 적용된다", "out": "적용 대상", "in": "여기에 적용되는 것", "symmetric": false, "hierarchy": false},
+    "corrects": {"ko": "바로잡는다", "reads": "{s}이(가) {t}에 관한 오해를 바로잡는다", "out": "바로잡는 개념", "in": "바로잡아 주는 개념", "symmetric": false, "hierarchy": false},
+    "contrasts_with": {"ko": "대비된다", "reads": "{s}과(와) {t}은(는) 대비된다", "symmetric": true, "out": "대비되는 개념", "in": "대비되는 개념", "hierarchy": false},
+    "analogous_to": {"ko": "유사하다", "reads": "{s}과(와) {t}은(는) 구조가 닮았다", "symmetric": true, "out": "구조가 닮은 개념", "in": "구조가 닮은 개념", "hierarchy": false},
+    "related_to": {"ko": "관련된다", "reads": "{s}과(와) {t}은(는) 관련된다", "symmetric": true, "out": "관련 개념", "in": "관련 개념", "hierarchy": false}
   }
 }

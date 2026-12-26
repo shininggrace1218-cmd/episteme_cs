@@ -1,0 +1,34 @@
+/* 색·글꼴·간격 토큰. 사이트와 로컬 관리 화면이 함께 쓴다.
+   해도(海圖)의 수심 표현을 빌렸다: 이해가 깊을수록 짙은 파랑, 측량 전은 빈 점선 원, 주의 사항은 자홍. */
+:root {
+  color-scheme: light;
+  --paper: #ffffff; --ink: #12263a; --ink-2: #475a6b; --line: #c5d3de; --line-2: #e1e9ef; --shoal: #edf5fa;
+  --accent: #a3165f; --accent-ink: #ffffff; --hazard: #b8361d; --ok: #14694e;
+  --d-learning: #7ab6dc; --d-understood: #4796cc; --d-applied: #1d6aa5; --d-mastered: #0c3a66; --d-unknown: #7f909e;
+  --water: 122, 182, 220;
+  --sans: "IBM Plex Sans KR", "Apple SD Gothic Neo", "Malgun Gothic", "Noto Sans CJK KR", sans-serif;
+  --serif: "Hahmlet", "Apple SD Gothic Neo", "Malgun Gothic", "Noto Serif CJK KR", serif;
+}
+:root[data-theme="dark"] {
+  color-scheme: dark;
+  --paper: #0c1b2a; --ink: #e8f0f6; --ink-2: #a5b7c6; --line: #365067; --line-2: #20364a; --shoal: #13283b;
+  --accent: #f48cc1; --accent-ink: #2b0418; --hazard: #ff8f75; --ok: #6fd3ae;
+  --d-learning: #2f5f85; --d-understood: #4e8dbd; --d-applied: #83bde6; --d-mastered: #cfe9ff; --d-unknown: #7c92a5;
+  --water: 78, 141, 189;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    color-scheme: dark;
+    --paper: #0c1b2a; --ink: #e8f0f6; --ink-2: #a5b7c6; --line: #365067; --line-2: #20364a; --shoal: #13283b;
+    --accent: #f48cc1; --accent-ink: #2b0418; --hazard: #ff8f75; --ok: #6fd3ae;
+    --d-learning: #2f5f85; --d-understood: #4e8dbd; --d-applied: #83bde6; --d-mastered: #cfe9ff; --d-unknown: #7c92a5;
+    --water: 78, 141, 189;
+  }
+}
+.glyph { flex: none; vertical-align: -0.3em; overflow: visible; }
+.g-track { fill: var(--paper); stroke: var(--line); stroke-width: 1.6; }
+.g-dashed { stroke: var(--d-unknown); stroke-dasharray: 2.6 2.6; }
+.g-arc { fill: none; stroke: var(--ink); stroke-width: 2.4; }
+.g-learning { fill: var(--d-learning); } .g-understood { fill: var(--d-understood); } .g-applied { fill: var(--d-applied); } .g-mastered { fill: var(--d-mastered); }
+.g-hazard { stroke: var(--hazard); stroke-width: 2.6; stroke-linecap: round; fill: none; }
+.g-flag { fill: var(--accent); }

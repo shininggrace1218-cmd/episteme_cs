@@ -1,0 +1,42 @@
+{% extends "base.html" %}{% import "macros.html" as m with context %}
+{% set a = c.assessment %}
+{% block main %}
+<article class="wrap concept">
+<header class="chead">
+  <div><p class="crumb"><a href="{{ root }}library/{{ c.domain }}/">{{ domain_name(c.domain) }}</a></p><h1>{{ c.title }}</h1>{% if c.title_en and c.title_en != c.title %}<p class="en" lang="en">{{ c.title_en }}</p>{% endif %}<p class="lead">{{ c.description }}</p></div>
+  <div class="survey">{{ big }}<dl><div><dt>단계</dt><dd>{{ a.level }} {{ LEVELS[a.level] }}</dd></div><div><dt>AI 추정 이해도</dt><dd>{{ a|score }}</dd></div><div><dt>확인 범위</dt><dd>{{ (a.coverage or 0)|pct }}</dd></div><div><dt>신뢰도</dt><dd>{{ a.confidence|pct }}</dd></div><div><dt>마지막 검증</dt><dd>{{ a.last_verified|day or '없음' }}</dd></div></dl></div>
+</header>
+<div class="cbody">
+<div class="prose">
+{% for k in ['definition','why','mechanism','example','limits','first_question','gaps','misconceptions','confirmed'] if c.raw.get(k) %}
+<section id="{{ k }}"><h2>{{ HEADING[k] }}</h2>{{ c.raw[k]|md(root, shift=1) }}</section>
+{% endfor %}
+<section id="history"><h2>이해도 이력</h2>
+{% if points %}
+<figure>{{ chart }}<figcaption>AI가 추정한 값입니다. 점선은 평가한 항목이 달라져 직접 비교하기 어려운 구간, 빈 원은 확인 범위가 부족해 종합 점수가 없는 평가입니다.</figcaption></figure>
+<h3>평가 항목</h3><ul class="dims">{% for d in rubric.dimensions %}{% set v = points[-1].dimensions[d.key] %}<li><span>{{ d.label_ko }} <small>가중치 {{ d.weight }}</small></span><span class="bar{% if v is none %} none{% endif %}"><i style="width:{{ v or 0 }}%"></i></span><span class="val">{{ '미확인' if v is none else v|round|int }}</span></li>{% endfor %}</ul>
+{% if points[-1].capped %}<p class="sub">독립 수행 근거가 없어 {{ rubric.assisted_cap }}점으로 제한한 항목: {% for k in points[-1].capped %}{{ (rubric.dimensions|selectattr('key','equalto',k)|first).label_ko }}{{ ', ' if not loop.last }}{% endfor %}</p>{% endif %}
+{% if c.node.peak %}<p>같은 평가 범위에서 가장 높았던 값은 {{ c.node.peak.score|round|int }}({{ c.node.peak.at|day }})입니다.</p>{% endif %}
+<ul class="facts"><li>독립 근거 {{ c.node.independent_evidence }}개 / 전체 근거 {{ c.node.total_evidence }}개</li><li>구현 경험: {{ '있음' if c.node.implementation_experience else '확인되지 않음' }}</li><li>스스로 적용한 기록: {{ '있음' if c.node.independent_application else '확인되지 않음' }}</li><li>사용자 검토: {{ '마침' if a.human_reviewed else '아직 안 함' }}</li></ul>
+<details><summary>평가 이력을 표로 보기</summary><div class="table-wrap"><table><thead><tr><th>검증일</th><th>단계</th><th>이해도</th><th>변화</th><th>확인 범위</th><th>신뢰도</th><th>평가자</th></tr></thead><tbody>{% for p in points|reverse %}<tr><td>{{ p.assessed_at|day }}</td><td>{{ p.level }}</td><td>{{ p|score }}</td><td>{% if p.delta is none %}-{% else %}{{ '%+g'|format(p.delta) }}{{ '' if p.comparable_with_previous else ' (범위 다름)' }}{% endif %}</td><td>{{ p.coverage|pct }}</td><td>{{ p.confidence|pct }}</td><td>{{ 'AI' if p.assessor.type == 'ai' else '외부' }} ({{ p.assessor.model or 'unknown' }})</td></tr>{% if p.explanation %}<tr class="why"><td colspan="7">{{ p.explanation }}</td></tr>{% endif %}{% endfor %}</tbody></table></div></details>
+{% if fixes %}<p class="sub">정정: {% for f in fixes %}{{ f.recorded_at|day }}에 평가 {{ f.assessment_id }}를 {{ '정정' if f.action == 'supersede' else '거절' }}함{{ ', ' if not loop.last }}{% endfor %}</p>{% endif %}
+{% else %}<p class="empty">아직 평가하지 않았습니다. 미확인은 0점과 다릅니다.</p>{% endif %}
+</section>
+{% if evidence %}<section id="evidence"><h2>검증 근거</h2><ul class="evidence">{% for e in evidence %}<li id="{{ e.evidence_id }}"><p>{{ e.summary }}</p><p class="sub">{{ e.occurred_at|day }}, {{ EVIDENCE[e.kind] }}, {{ ASSIST[e.ai_assistance] }}, {{ VERIFY[e.verification_status] }}{% if e.polarity == 'negative' %}, 부족함을 보인 근거{% endif %}. 원문이 아닌 공개용 요약입니다.</p></li>{% endfor %}</ul></section>{% endif %}
+{% if events %}<section id="events"><h2>학습 이력</h2><ol class="events">{% for e in events %}{{ m.event_item(e, root, false) }}{% endfor %}</ol></section>{% endif %}
+{% for k in ['checks','next_questions','sources'] if c.raw.get(k) %}
+<section id="{{ k }}"><h2>{{ HEADING[k] }}</h2>{{ c.raw[k]|md(root, shift=1) }}</section>
+{% endfor %}
+</div>
+<aside class="side">
+<section><h2>먼저 알아야 할 것</h2>{% if pre %}<ul class="links">{% for p in pre %}<li>{{ m.concept_link(p, root) }}</li>{% endfor %}</ul>{% else %}<p class="sub">등록된 선수 지식이 없습니다.</p>{% endif %}</section>
+{% if post %}<section><h2>이어서 배울 것</h2><ul class="links">{% for p in post %}<li>{{ m.concept_link(p, root) }}</li>{% endfor %}</ul></section>{% endif %}
+{% if relations %}<section><h2>다른 관계</h2><ul class="rels">{% for e in relations %}{% set out = e.source_id == c.id %}<li><span class="sub">{{ RELATIONS[e.relation_type]['out' if out else 'in'] }}</span>{{ m.concept_link(e.target_id if out else e.source_id, root) }}{% if e.rationale %}<p class="sub">{{ e.rationale }}</p>{% endif %}</li>{% endfor %}</ul></section>{% endif %}
+<p><a href="{{ root }}atlas/?focus={{ c.slug }}">지도에서 주변 보기</a></p>
+{% if questions %}<section><h2>관련 질문</h2><ul>{% for q in questions %}<li><a href="{{ root }}questions/#{{ q.question_id }}">{{ q.text }}</a></li>{% endfor %}</ul></section>{% endif %}
+{% if essays %}<section><h2>관련 글</h2><ul>{% for g in essays %}<li><a href="{{ root }}{{ g.url }}">{{ g.title }}</a></li>{% endfor %}</ul></section>{% endif %}
+<p class="sub">AI가 작성을 도운 글입니다. <a href="{{ root }}content/concepts/{{ c.slug }}.md">Markdown 원본</a>, <a href="{{ cfg.repo_url }}/blob/{{ cfg.branch }}/public-content/concepts/{{ c.slug }}.md">GitHub에서 보기</a></p>
+</aside>
+</div>
+</article>
+{% endblock %}

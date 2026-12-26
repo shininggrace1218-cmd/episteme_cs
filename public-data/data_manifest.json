@@ -1,0 +1,375 @@
+{
+  "schema_version": "1.0",
+  "revision": "pub-dcf46b398f34",
+  "generated_at": "2026-12-27T05:56:51+09:00",
+  "license": "CC BY-NC-ND 4.0 (콘텐츠), MIT (코드)",
+  "limitations": "모든 이해도는 AI가 대화와 산출물을 근거로 추정한 값이다. 공인 자격, 심리 측정, 채용 적합도가 아니다. null은 0점이 아니라 미확인이다.",
+  "files": [
+    {
+      "path": "public-content/concepts/api.md",
+      "sha256": "cbb5eee582f2c5c4c9d72b1e231e1c3d7c5d91d621cdbe2351920552495099bb",
+      "bytes": 1529,
+      "media_type": "text/markdown"
+    },
+    {
+      "path": "public-content/concepts/arrow.md",
+      "sha256": "e4506826bc01f727d49b992f7b9229e788b6d3444d9b03f3c82cb7a77107ac10",
+      "bytes": 1431,
+      "media_type": "text/markdown"
+    },
+    {
+      "path": "public-content/concepts/branch.md",
+      "sha256": "ec5ae7e4aee187fda94131a7ed38c430bdcc902a86f5c219595c84bc12fe9d8d",
+      "bytes": 1260,
+      "media_type": "text/markdown"
+    },
+    {
+      "path": "public-content/concepts/browser.md",
+      "sha256": "ed366982864224a99076cdf90e087401e4cf67afaf1965b5fedac2104d9c022a",
+      "bytes": 1474,
+      "media_type": "text/markdown"
+    },
+    {
+      "path": "public-content/concepts/ci-cd.md",
+      "sha256": "f3f706fcaf5f321dfd5fdc218e1a5b4bce847a659620bd49bdcc8a55573cd98d",
+      "bytes": 1499,
+      "media_type": "text/markdown"
+    },
+    {
+      "path": "public-content/concepts/client.md",
+      "sha256": "af3cc55b3fc0767416fe5b450933252b949b17c5d8611271f1852fa570be5960",
+      "bytes": 1339,
+      "media_type": "text/markdown"
+    },
+    {
+      "path": "public-content/concepts/columnar-storage.md",
+      "sha256": "d48f187d8c1d52a5bdff8f14444db92bf756ba608c18075cda3d514b6c5f7ac1",
+      "bytes": 1733,
+      "media_type": "text/markdown"
+    },
+    {
+      "path": "public-content/concepts/commit.md",
+      "sha256": "6644561cedecab0d7a789e3c5364f098c5251de15e7a4b972961713be6bab7b2",
+      "bytes": 1300,
+      "media_type": "text/markdown"
+    },
+    {
+      "path": "public-content/concepts/compatibility.md",
+      "sha256": "7dcd57a103661bc70088d23265d462b1c97fc9bad2140de5c411d896cb2f7079",
+      "bytes": 1600,
+      "media_type": "text/markdown"
+    },
+    {
+      "path": "public-content/concepts/cpu.md",
+      "sha256": "17dbc400a54e224bbb8240682c0693fc53050be0f6b8e63a64498543003d1e18",
+      "bytes": 1943,
+      "media_type": "text/markdown"
+    },
+    {
+      "path": "public-content/concepts/css.md",
+      "sha256": "6d69cb3c2975ce2ca2199e45537920db8cf20aea9764c57a3bd2e72afa48c98c",
+      "bytes": 1372,
+      "media_type": "text/markdown"
+    },
+    {
+      "path": "public-content/concepts/csv.md",
+      "sha256": "d73a37b4722e84e09ffd79e8dfe3a0edb465a23a16734c66d39c73cf02b2db1d",
+      "bytes": 1299,
+      "media_type": "text/markdown"
+    },
+    {
+      "path": "public-content/concepts/database.md",
+      "sha256": "42ed3054584572982080127af415484e15b73b2b448919753c16ea3c9d6ed64d",
+      "bytes": 1602,
+      "media_type": "text/markdown"
+    },
+    {
+      "path": "public-content/concepts/dbms.md",
+      "sha256": "9166f28cc6d756a627f31040a25b10998c5b55177ae55a83776bb7852eeb969b",
+      "bytes": 1723,
+      "media_type": "text/markdown"
+    },
+    {
+      "path": "public-content/concepts/dns.md",
+      "sha256": "2558d65290f042aa744828156871f28eb8de02714dcd91933f49ca764e303cf8",
+      "bytes": 1334,
+      "media_type": "text/markdown"
+    },
+    {
+      "path": "public-content/concepts/duckdb-wasm.md",
+      "sha256": "22804cb264869d27f136689952aa308dbaa071820b1af2c7641b46ab49bc896b",
+      "bytes": 1579,
+      "media_type": "text/markdown"
+    },
+    {
+      "path": "public-content/concepts/duckdb.md",
+      "sha256": "2a067f62cf32772c86cb69be690972b29a89616d032096d2382695d3912e4e62",
+      "bytes": 1478,
+      "media_type": "text/markdown"
+    },
+    {
+      "path": "public-content/concepts/frontend-backend.md",
+      "sha256": "a29802e6b438f4595190587c19ef39acebcd7ae754921badf7c8f2418dbeedd7",
+      "bytes": 1608,
+      "media_type": "text/markdown"
+    },
+    {
+      "path": "public-content/concepts/git.md",
+      "sha256": "1525e17619d6ea08b60f59ec42a0b60e0f40a4092450df4a14f31424a414eb8a",
+      "bytes": 1456,
+      "media_type": "text/markdown"
+    },
+    {
+      "path": "public-content/concepts/github-actions.md",
+      "sha256": "50c0ef5867eae58e97cccfc7175ecd6e6a8424c1228df8beaaad933d82a27cd3",
+      "bytes": 1407,
+      "media_type": "text/markdown"
+    },
+    {
+      "path": "public-content/concepts/github-pages.md",
+      "sha256": "9bc9fa6d17789926a9be037d60e44665756ab08ceae495de0712f5e8fee93180",
+      "bytes": 1455,
+      "media_type": "text/markdown"
+    },
+    {
+      "path": "public-content/concepts/github.md",
+      "sha256": "df0603ba46f76529292c322d2830a869e8fb9d719529ca670b0cc924eaf84575",
+      "bytes": 1322,
+      "media_type": "text/markdown"
+    },
+    {
+      "path": "public-content/concepts/hardware.md",
+      "sha256": "eaaf734b343081d2e56b158542898e3ac89244590d6876b2faa985a7e7bf6254",
+      "bytes": 1819,
+      "media_type": "text/markdown"
+    },
+    {
+      "path": "public-content/concepts/html.md",
+      "sha256": "836e6ece7e89f491f1e23e3561e38925e3856f54eea21881f6aa5e88cd5a7031",
+      "bytes": 1321,
+      "media_type": "text/markdown"
+    },
+    {
+      "path": "public-content/concepts/http.md",
+      "sha256": "eac3a5bc0bbbf5cf288ebdbf1c49c6d32de4a2d80bc72e3107fb96b329c2808b",
+      "bytes": 1660,
+      "media_type": "text/markdown"
+    },
+    {
+      "path": "public-content/concepts/indexing.md",
+      "sha256": "25f09c7d90d4b032be6dd23b2950857d17efa38384912b1bb6ffa42358ab6f5c",
+      "bytes": 1702,
+      "media_type": "text/markdown"
+    },
+    {
+      "path": "public-content/concepts/ip.md",
+      "sha256": "6cdc0428804fb06a6b9259745bdeddcd2e1c419e18ff8934e29a58f605af6e57",
+      "bytes": 1422,
+      "media_type": "text/markdown"
+    },
+    {
+      "path": "public-content/concepts/javascript.md",
+      "sha256": "e5de12b8560234b1b8dbd2d76e9c2120064bec512304a0e843af07b665ba65c7",
+      "bytes": 1556,
+      "media_type": "text/markdown"
+    },
+    {
+      "path": "public-content/concepts/json.md",
+      "sha256": "0c1b57169feeae68d07db6027a620b7646ec44d2c678cf9e5dd5d5d8b8e2f2b0",
+      "bytes": 1455,
+      "media_type": "text/markdown"
+    },
+    {
+      "path": "public-content/concepts/object-storage.md",
+      "sha256": "bc370c78fe3c23b1743d621d419b60421daa31ad2f8c6041a1481cb3fe81253c",
+      "bytes": 1983,
+      "media_type": "text/markdown"
+    },
+    {
+      "path": "public-content/concepts/operating-system.md",
+      "sha256": "71c09f046691d0248c44b14ee3eb328eb8786d803edab606e27608f294b0d4a2",
+      "bytes": 1712,
+      "media_type": "text/markdown"
+    },
+    {
+      "path": "public-content/concepts/parquet.md",
+      "sha256": "925e3aed3627b4de330661c3bb02e44943e008cb9b14d402030362b5f01c86a9",
+      "bytes": 1803,
+      "media_type": "text/markdown"
+    },
+    {
+      "path": "public-content/concepts/partition.md",
+      "sha256": "b4782de7da22d8396f2cdf2a7b63f55ad19d195d77d4200088d1f3db656c495e",
+      "bytes": 1729,
+      "media_type": "text/markdown"
+    },
+    {
+      "path": "public-content/concepts/permissions.md",
+      "sha256": "e84fdf713beec0797f307c038b9a8e1f609c0b7824c8b181c2645f1a65ef3a07",
+      "bytes": 1401,
+      "media_type": "text/markdown"
+    },
+    {
+      "path": "public-content/concepts/process.md",
+      "sha256": "1070d5a288290e65003405904f4154ebcb8ab85a582d8da77db45c3cda264098",
+      "bytes": 1899,
+      "media_type": "text/markdown"
+    },
+    {
+      "path": "public-content/concepts/program.md",
+      "sha256": "2b0ca63e7365528aaff19a48b54e5c2f3aa4b475312be73e6d151e2d22e51286",
+      "bytes": 1539,
+      "media_type": "text/markdown"
+    },
+    {
+      "path": "public-content/concepts/query-engine.md",
+      "sha256": "2c407a351c58baefd192d3a73178b3496a842ced9dee9bc6b36a2f48f2a22b19",
+      "bytes": 1570,
+      "media_type": "text/markdown"
+    },
+    {
+      "path": "public-content/concepts/query-execution.md",
+      "sha256": "6422c3d0c8256e9b0b7c636c052113b6c097b9eb7f6d9ca7743ec4875a694886",
+      "bytes": 1607,
+      "media_type": "text/markdown"
+    },
+    {
+      "path": "public-content/concepts/ram.md",
+      "sha256": "94f84e73b49d5953f6d754d1d22ddf8f1dc673960feb731dfa53f64d479ff88a",
+      "bytes": 1691,
+      "media_type": "text/markdown"
+    },
+    {
+      "path": "public-content/concepts/relational-model.md",
+      "sha256": "05e9d03b607a46805d754b4905761847bb66a8278245b5ec895089b386469c30",
+      "bytes": 1561,
+      "media_type": "text/markdown"
+    },
+    {
+      "path": "public-content/concepts/repository.md",
+      "sha256": "9315ce11371962e21fda6ef1138ad8b8dbc9c238bab802aeaca44d08f89b0320",
+      "bytes": 1378,
+      "media_type": "text/markdown"
+    },
+    {
+      "path": "public-content/concepts/runner.md",
+      "sha256": "a72029efa121c9030bd4a607f269750a417b7dbd866f25c99da2cdeabb8d4ae7",
+      "bytes": 1518,
+      "media_type": "text/markdown"
+    },
+    {
+      "path": "public-content/concepts/runtime.md",
+      "sha256": "9088d3d4ca48102809b41cf7824cb650908a6004f09c73ec64b7df899ca97b10",
+      "bytes": 1755,
+      "media_type": "text/markdown"
+    },
+    {
+      "path": "public-content/concepts/s3.md",
+      "sha256": "03752bd122b61d58ff154dca148f3c0bc3020d5cda0c1b287312fb732af308a0",
+      "bytes": 1396,
+      "media_type": "text/markdown"
+    },
+    {
+      "path": "public-content/concepts/server.md",
+      "sha256": "9cae200137f620b62c680df6f59887dc44fc7899fcb189be925d3b33541e1048",
+      "bytes": 1510,
+      "media_type": "text/markdown"
+    },
+    {
+      "path": "public-content/concepts/sql.md",
+      "sha256": "5cb59e552d559f493c47a7d497f15cfe3d609217dbc42238c3da52886e7afcfa",
+      "bytes": 1798,
+      "media_type": "text/markdown"
+    },
+    {
+      "path": "public-content/concepts/static-website.md",
+      "sha256": "eda8e89071606d0a47b7a7176addd829e5aaf8588c74977e1559590f7e446eb1",
+      "bytes": 1610,
+      "media_type": "text/markdown"
+    },
+    {
+      "path": "public-content/concepts/storage.md",
+      "sha256": "cad95bcc1370c6becf3a3001ddd9a61ddd4d753a7aa232d487e4973e11bfe19a",
+      "bytes": 1539,
+      "media_type": "text/markdown"
+    },
+    {
+      "path": "public-content/concepts/testing.md",
+      "sha256": "f465cd842c52ed50fa2fe673cc773f4b36e59254e1ab1717f0dc58fef182c10b",
+      "bytes": 1577,
+      "media_type": "text/markdown"
+    },
+    {
+      "path": "public-content/concepts/thread.md",
+      "sha256": "88d17f3b3505f513632b240a5330e4c27457e053757ac6673ca3c59d2008603e",
+      "bytes": 1600,
+      "media_type": "text/markdown"
+    },
+    {
+      "path": "public-content/concepts/web-worker.md",
+      "sha256": "49410453c8a859a65177dbe66df6cd08c453e711154985370be9428354894f07",
+      "bytes": 1435,
+      "media_type": "text/markdown"
+    },
+    {
+      "path": "public-content/concepts/webassembly.md",
+      "sha256": "b6a24b85abcea0a9d88964d72de1009e902559dde5868497bd305506aee77b34",
+      "bytes": 1509,
+      "media_type": "text/markdown"
+    },
+    {
+      "path": "public-data/assessment_history.jsonl",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0,
+      "media_type": "application/x-ndjson"
+    },
+    {
+      "path": "public-data/competencies.json",
+      "sha256": "dce7fa8f3c9c16d963fbb445f2e6b0c6fae4500d41d3f504143514c907333f0a",
+      "bytes": 346,
+      "media_type": "application/json"
+    },
+    {
+      "path": "public-data/evidence_index.json",
+      "sha256": "a4c500d201acd8ee82d7f9ea9631e9af86ed6383c97cd51d176191dede4688b5",
+      "bytes": 342,
+      "media_type": "application/json"
+    },
+    {
+      "path": "public-data/knowledge_graph.json",
+      "sha256": "ef4b62e9f070ea06c02c091c7a9c45d979f1570f6cbb367a80698d70fb727c44",
+      "bytes": 63738,
+      "media_type": "application/json"
+    },
+    {
+      "path": "public-data/knowledge_index.json",
+      "sha256": "00e83b67bffcf9287eb008fe1fce5fc8537e03c0f123a3841f691bed75815f87",
+      "bytes": 34090,
+      "media_type": "application/json"
+    },
+    {
+      "path": "public-data/learning_events.jsonl",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0,
+      "media_type": "application/x-ndjson"
+    },
+    {
+      "path": "public-data/open_questions.json",
+      "sha256": "00f927833b1483356d437e20d4818734121d65a57d96f62c694f501700424c88",
+      "bytes": 343,
+      "media_type": "application/json"
+    },
+    {
+      "path": "public-data/profile.json",
+      "sha256": "f5b0e7d00c469888c7edd2689616043ee9b7c7b0d151a9c0e31451eaeec02bd6",
+      "bytes": 447,
+      "media_type": "application/json"
+    },
+    {
+      "path": "public-data/projects.json",
+      "sha256": "a090d5f61913f486752a63e30f52f671e01b216e8a7f93b46437caf659dd40ba",
+      "bytes": 342,
+      "media_type": "application/json"
+    }
+  ]
+}

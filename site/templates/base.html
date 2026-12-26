@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{{ title if title == cfg.name else title ~ ' | ' ~ cfg.name }}</title>
+<meta name="description" content="{{ desc }}">
+<link rel="canonical" href="{{ canonical }}">
+<meta property="og:title" content="{{ title }}"><meta property="og:description" content="{{ desc }}"><meta property="og:url" content="{{ canonical }}"><meta property="og:type" content="website"><meta property="og:site_name" content="{{ cfg.name }}">
+<link rel="icon" href="{{ root }}assets/icon.svg" type="image/svg+xml">
+<link rel="alternate" type="application/rss+xml" title="성장 기록" href="{{ root }}feed.xml">
+<script>try{var t=localStorage.getItem('episteme-theme');if(t)document.documentElement.dataset.theme=t}catch(e){}</script>
+<link rel="stylesheet" href="{{ root }}assets/fonts/fonts.css?v={{ asset_v }}">
+<link rel="stylesheet" href="{{ root }}assets/site.css?v={{ asset_v }}">
+{% if jsonld %}<script type="application/ld+json">{{ jsonld }}</script>{% endif %}
+</head>
+<body data-root="{{ root }}" class="{% block bodyclass %}{% endblock %}">
+<a class="skip" href="#main">본문으로 건너뛰기</a>
+<header class="top">
+  <a class="brand" href="{{ root }}">EPISTEME</a>
+  <nav id="nav" aria-label="주요 메뉴">
+    <ul>{% for href, name in NAV %}<li><a href="{{ root }}{{ href }}"{% if path.startswith(href) %} aria-current="page"{% endif %}>{{ name }}</a></li>{% endfor %}</ul>
+  </nav>
+  <div class="tools">
+    <button type="button" id="search-open" aria-haspopup="dialog">검색</button>
+    <button type="button" id="theme" aria-label="화면 밝기 바꾸기"><span class="when-light">어둡게</span><span class="when-dark">밝게</span></button>
+    <button type="button" id="menu" aria-expanded="false" aria-controls="nav">메뉴</button>
+  </div>
+</header>
+<main id="main">
+{% block main %}{% endblock %}
+</main>
+<footer class="foot">
+  <p>이해도는 모두 AI가 근거를 보고 추정한 값이며 공인 자격이 아닙니다. <a href="{{ root }}data/#method">평가 방법과 한계</a></p>
+  <p>데이터 버전 {{ revision }}, {{ generated_at|day }} 생성. <a href="{{ root }}llms.txt">AI용 안내</a> <a href="{{ root }}feed.xml">RSS</a> <a href="{{ cfg.repo_url }}">GitHub</a></p>
+</footer>
+<dialog id="search" aria-label="전체 검색">
+  <form method="dialog"><label for="q">공개된 개념과 글에서 찾기</label><div class="searchbar"><input id="q" type="search" autocomplete="off" placeholder="예: 인덱스, 왜 느린가"><button value="close">닫기</button></div></form>
+  <p id="search-status" role="status"></p><ol id="search-results"></ol>
+</dialog>
+<div id="tip" role="tooltip" hidden></div>
+<script src="{{ root }}assets/js/core.js?v={{ asset_v }}" defer></script>
+{% block scripts %}{% endblock %}
+</body>
+</html>

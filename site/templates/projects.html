@@ -1,0 +1,9 @@
+{% extends "base.html" %}{% import "macros.html" as m with context %}
+{% block main %}
+<div class="wrap narrow"><h1>프로젝트와 근거</h1><p class="lead">직접 한 일과 AI가 한 일을 나누어 적습니다. AI로 만든 결과물은 스스로 할 수 있다는 증거로 세지 않습니다.</p>
+{% for p in pub.projects %}<article class="project" id="{{ p.project_id }}"><h2>{{ p.name }}</h2><dl>{% for k, l in [('problem','문제'),('role','역할'),('performed','직접 한 일'),('ai_contribution','AI가 한 일'),('result','결과'),('limits','한계')] %}{% if p[k] %}<dt>{{ l }}</dt><dd>{{ p[k]|md(root) }}</dd>{% endif %}{% endfor %}<dt>AI 도움 정도</dt><dd>{{ ASSIST[p.ai_assistance] }}</dd>{% if p.links %}<dt>산출물</dt><dd>{% for l in p.links if l.startswith('https://') or l.startswith('http://') %}<a href="{{ l }}" rel="noopener">{{ l }}</a> {% endfor %}</dd>{% endif %}</dl>{% if p.concept_ids %}<ul class="links">{% for c in p.concept_ids %}<li>{{ m.concept_link(c, root) }}</li>{% endfor %}</ul>{% endif %}</article>
+{% else %}<p class="empty">아직 공개한 프로젝트가 없습니다.</p>{% endfor %}
+<h2>공개한 근거</h2>
+{% if pub.evidence %}<ul class="evidence">{% for e in pub.evidence.values()|sort(attribute='occurred_at', reverse=true) %}<li><p>{{ e.summary }}</p><p class="sub">{{ e.occurred_at|day }}, <span class="tag{{ ' cert' if e.kind == 'external_certification' }}">{{ EVIDENCE[e.kind] }}</span> {{ ASSIST[e.ai_assistance] }}, {{ VERIFY[e.verification_status] }}</p>{% for c in e.concept_ids %}{{ m.concept_link(c, root) }} {% endfor %}</li>{% endfor %}</ul><p class="sub">모두 공개용으로 다시 쓴 요약이며 원문 인용이 아닙니다.</p>
+{% else %}<p class="empty">아직 공개한 근거가 없습니다.</p>{% endif %}</div>
+{% endblock %}

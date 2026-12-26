@@ -1,0 +1,46 @@
+name: CI
+on:
+  push:
+    branches-ignore: [main]
+  pull_request:
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: ci-${{ github.ref }}
+  cancel-in-progress: true
+jobs:
+  linux:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v6
+        with: {persist-credentials: false}
+      - uses: actions/setup-python@v5
+        with: {python-version: '3.12', cache: pip, cache-dependency-path: requirements-dev.lock}
+      - run: python -m pip install --require-hashes -r requirements-dev.lock
+      - run: python -m pip install --no-deps -e .
+      - run: python -m episteme validate --public
+      - run: sudo apt-get update && sudo apt-get install -y poppler-utils
+      - run: python -m playwright install --with-deps chromium
+      - run: python -m pytest -q
+      - run: python -m episteme site
+  windows:
+    runs-on: windows-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v6
+        with: {persist-credentials: false}
+      - uses: actions/setup-python@v5
+        with: {python-version: '3.12'}
+      - name: 사용자가 쓰는 설치 파일 그대로 실행
+        shell: cmd
+        run: call setup.cmd -NoPrompt
+      - name: Windows PowerShell 5.1에서 실행 확인
+        shell: powershell
+        run: ./scripts/smoke.ps1
+      - name: 테스트
+        shell: cmd
+        run: |
+          .venv\Scripts\python -m pip install -q --require-hashes -r requirements-dev.lock || exit /b 1
+          .venv\Scripts\python -m pytest -q -m "not browser"

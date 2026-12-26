@@ -42,7 +42,11 @@ class NoteError(EpistemeError):
         self.rel, self.line = rel, line
 
 
-class _Loader(yaml.SafeLoader):
+_Base = getattr(yaml, "CSafeLoader", yaml.SafeLoader)
+_Dumper = getattr(yaml, "CSafeDumper", yaml.SafeDumper)
+
+
+class _Loader(_Base):
     pass
 
 
@@ -88,7 +92,7 @@ class Note:
     def text(self) -> str:
         if not self.meta:
             return self.body
-        head = yaml.safe_dump({k: _plain(v) for k, v in self.meta.items()}, allow_unicode=True, sort_keys=False, width=1000, default_flow_style=False)
+        head = yaml.dump({k: _plain(v) for k, v in self.meta.items()}, Dumper=_Dumper, allow_unicode=True, sort_keys=False, width=1000, default_flow_style=False)
         return f"---\n{head}---\n{self.body}"
 
     # ---- 구역 ----

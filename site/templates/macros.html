@@ -1,0 +1,13 @@
+{% macro legend(filter=false) %}
+<ul class="legend{% if filter %} is-filter{% endif %}">
+{% for key, name in STATES.items() %}<li>{% if filter %}<button type="button" class="chip" data-state="{{ key }}" aria-pressed="true">{{ glyph(key, 0 if key == 'unknown' else 0.6, false, 20, false) }}{{ name }} <span class="n"></span></button>{% else %}{{ glyph(key, 0 if key == 'unknown' else 0.6, false, 20, false) }}{{ name }}{% endif %}</li>
+{% endfor %}
+{% if not filter %}<li>{{ glyph('unknown', 0.65, true, 20, false) }}테두리는 확인 범위, 깃발은 복습 필요</li>{% endif %}
+</ul>
+{% endmacro %}
+{% macro concept_link(id, root) %}<a class="cl" href="{{ root }}{{ pub.concepts[id].url }}">{{ pub.concepts[id].glyph }}<span>{{ pub.concepts[id].title }}</span></a>{% endmacro %}
+{% macro event_item(e, root, names=true) %}
+<li class="ev" data-type="{{ e.event_type }}" data-at="{{ e.occurred_at }}" data-rec="{{ e.recorded_at }}"><time datetime="{{ e.occurred_at }}">{{ e.occurred_at|day }}</time><div><strong>{{ EVENTS[e.event_type] }}</strong>{% if e.outcome %} <span class="tag">{{ {'pass':'통과','partial':'일부 통과','fail':'실패'}[e.outcome] }}</span>{% endif %}
+{% if e.summary %}<p>{{ e.summary }}</p>{% endif %}
+<p class="sub">{% if names %}{% for c in e.concept_ids %}{{ concept_link(c, root) }} {% endfor %}{% endif %}{{ ASSIST[e.ai_assistance] }}</p></div></li>
+{% endmacro %}

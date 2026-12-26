@@ -1,0 +1,6 @@
+{% extends "base.html" %}{% import "macros.html" as m with context %}
+{% block main %}
+<div class="wrap narrow"><h1>아직 답하지 못한 질문</h1><p class="lead">모르는 것을 숨기지 않고 다음에 할 일과 함께 남깁니다.</p>
+{% for st in ['in_progress','new','on_hold','resolved'] %}{% set qs = pub.questions|selectattr('status','equalto',st)|list %}{% if qs %}<section><h2>{{ QSTATUS[st] }}</h2><ul class="questions">{% for q in qs %}<li id="{{ q.question_id }}"><h3>{{ q.text }}</h3><p class="sub">중요도 {{ IMPORTANCE[q.importance] }}{% if q.asked_at %}, {{ q.asked_at|day }}에 떠오름{% endif %}</p>{% if q.next_step %}<p>다음 할 일: {{ q.next_step }}</p>{% endif %}{% if q.concept_ids %}<p>{% for c in q.concept_ids %}{{ m.concept_link(c, root) }} {% endfor %}</p>{% endif %}{% if q.prerequisite_ids %}<p class="sub">먼저 알아야 할 것: {% for c in q.prerequisite_ids %}{{ m.concept_link(c, root) }} {% endfor %}</p>{% endif %}</li>{% endfor %}</ul></section>{% endif %}{% endfor %}
+{% if not pub.questions %}<p class="empty">아직 공개한 질문이 없습니다. 개념마다 있는 <a href="{{ root }}library/">검증 질문</a>은 교과서에서 볼 수 있습니다.</p>{% endif %}</div>
+{% endblock %}

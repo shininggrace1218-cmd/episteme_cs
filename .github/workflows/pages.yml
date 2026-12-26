@@ -1,0 +1,46 @@
+name: Pages
+# main에 들어온 자료는 사용자가 공개를 승인한 것뿐이다. 검사에 실패하면 배포하지 않는다.
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: pages
+  cancel-in-progress: false
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v6
+        with: {persist-credentials: false}
+      - uses: actions/setup-python@v5
+        with: {python-version: '3.12', cache: pip, cache-dependency-path: requirements-dev.lock}
+      - run: python -m pip install --require-hashes -r requirements-dev.lock
+      - run: python -m pip install --no-deps -e .
+      - name: 공개 자료 검사(승인 checksum, 스키마, 비밀 값)
+        run: python -m episteme validate --public
+      - run: python -m pytest -q -m "not browser"
+      - id: pages
+        uses: actions/configure-pages@v5
+      - name: 사이트 빌드와 링크 검사
+        env:
+          BASE_URL: ${{ steps.pages.outputs.base_url }}
+        run: python -m episteme site --base-url "$BASE_URL"
+      - uses: actions/upload-pages-artifact@v4
+        with: {path: dist}
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v4

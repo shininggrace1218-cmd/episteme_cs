@@ -1,0 +1,1244 @@
+{
+  "schema_version": "1.0",
+  "data_revision": "pub-dcf46b398f34",
+  "generated_at": "2026-12-27T05:56:51+09:00",
+  "assessment_note": "모든 이해도는 AI가 대화와 산출물을 근거로 추정한 값이다. 공인 자격, 심리 측정, 채용 적합도가 아니다. null은 0점이 아니라 미확인이다.",
+  "concepts": [
+    {
+      "id": "c-cpu",
+      "slug": "cpu",
+      "title": "CPU",
+      "title_en": "Central Processing Unit",
+      "aliases": [
+        "중앙처리장치",
+        "프로세서",
+        "processor"
+      ],
+      "domain": "computer-systems",
+      "description": "명령을 순서대로 읽어 실행하는 연산 장치",
+      "updated_at": "2026-12-27T00:00:00+09:00",
+      "assessment": {
+        "level": "U",
+        "score": null,
+        "provisional": null,
+        "coverage": 0,
+        "confidence": null,
+        "status": "none",
+        "last_verified": null,
+        "review_due": null,
+        "human_reviewed": false
+      }
+    },
+    {
+      "id": "c-hardware",
+      "slug": "hardware",
+      "title": "하드웨어",
+      "title_en": "Hardware",
+      "aliases": [
+        "HW"
+      ],
+      "domain": "computer-systems",
+      "description": "계산을 실제로 수행하는 물리 장치의 총칭",
+      "updated_at": "2026-12-27T00:00:00+09:00",
+      "assessment": {
+        "level": "U",
+        "score": null,
+        "provisional": null,
+        "coverage": 0,
+        "confidence": null,
+        "status": "none",
+        "last_verified": null,
+        "review_due": null,
+        "human_reviewed": false
+      }
+    },
+    {
+      "id": "c-operating-system",
+      "slug": "operating-system",
+      "title": "운영체제",
+      "title_en": "Operating System",
+      "aliases": [
+        "OS"
+      ],
+      "domain": "computer-systems",
+      "description": "하드웨어를 관리하고 프로그램에 공통 기능을 제공하는 소프트웨어",
+      "updated_at": "2026-12-27T00:00:00+09:00",
+      "assessment": {
+        "level": "U",
+        "score": null,
+        "provisional": null,
+        "coverage": 0,
+        "confidence": null,
+        "status": "none",
+        "last_verified": null,
+        "review_due": null,
+        "human_reviewed": false
+      }
+    },
+    {
+      "id": "c-process",
+      "slug": "process",
+      "title": "프로세스",
+      "title_en": "Process",
+      "aliases": [
+        "실행 단위"
+      ],
+      "domain": "computer-systems",
+      "description": "실행 중인 프로그램과 그에 배정된 자원의 묶음",
+      "updated_at": "2026-12-27T00:00:00+09:00",
+      "assessment": {
+        "level": "U",
+        "score": null,
+        "provisional": null,
+        "coverage": 0,
+        "confidence": null,
+        "status": "none",
+        "last_verified": null,
+        "review_due": null,
+        "human_reviewed": false
+      }
+    },
+    {
+      "id": "c-program",
+      "slug": "program",
+      "title": "프로그램",
+      "title_en": "Program",
+      "aliases": [
+        "애플리케이션 파일"
+      ],
+      "domain": "computer-systems",
+      "description": "저장장치에 놓인, 실행되기 전의 명령과 데이터",
+      "updated_at": "2026-12-27T00:00:00+09:00",
+      "assessment": {
+        "level": "U",
+        "score": null,
+        "provisional": null,
+        "coverage": 0,
+        "confidence": null,
+        "status": "none",
+        "last_verified": null,
+        "review_due": null,
+        "human_reviewed": false
+      }
+    },
+    {
+      "id": "c-ram",
+      "slug": "ram",
+      "title": "RAM",
+      "title_en": "Random Access Memory",
+      "aliases": [
+        "메모리",
+        "주기억장치",
+        "main memory"
+      ],
+      "domain": "computer-systems",
+      "description": "실행 중인 프로그램과 데이터를 올려 두는 빠르고 휘발성인 기억 장치",
+      "updated_at": "2026-12-27T00:00:00+09:00",
+      "assessment": {
+        "level": "U",
+        "score": null,
+        "provisional": null,
+        "coverage": 0,
+        "confidence": null,
+        "status": "none",
+        "last_verified": null,
+        "review_due": null,
+        "human_reviewed": false
+      }
+    },
+    {
+      "id": "c-runtime",
+      "slug": "runtime",
+      "title": "런타임",
+      "title_en": "Runtime",
+      "aliases": [
+        "런타임 환경",
+        "runtime environment",
+        "실행 환경"
+      ],
+      "domain": "computer-systems",
+      "description": "프로그램이 실행되는 동안 필요한 기능을 제공하는 환경",
+      "updated_at": "2026-12-27T00:00:00+09:00",
+      "assessment": {
+        "level": "U",
+        "score": null,
+        "provisional": null,
+        "coverage": 0,
+        "confidence": null,
+        "status": "none",
+        "last_verified": null,
+        "review_due": null,
+        "human_reviewed": false
+      }
+    },
+    {
+      "id": "c-thread",
+      "slug": "thread",
+      "title": "스레드",
+      "title_en": "Thread",
+      "aliases": [
+        "쓰레드"
+      ],
+      "domain": "computer-systems",
+      "description": "한 프로세스 안에서 메모리를 공유하며 실행되는 흐름",
+      "updated_at": "2026-12-27T00:00:00+09:00",
+      "assessment": {
+        "level": "U",
+        "score": null,
+        "provisional": null,
+        "coverage": 0,
+        "confidence": null,
+        "status": "none",
+        "last_verified": null,
+        "review_due": null,
+        "human_reviewed": false
+      }
+    },
+    {
+      "id": "c-arrow",
+      "slug": "arrow",
+      "title": "Arrow",
+      "title_en": "Apache Arrow",
+      "aliases": [
+        "애로우"
+      ],
+      "domain": "data-systems",
+      "description": "메모리 안에서 컬럼형 데이터를 표현하는 공통 규격",
+      "updated_at": "2026-12-27T00:00:00+09:00",
+      "assessment": {
+        "level": "U",
+        "score": null,
+        "provisional": null,
+        "coverage": 0,
+        "confidence": null,
+        "status": "none",
+        "last_verified": null,
+        "review_due": null,
+        "human_reviewed": false
+      }
+    },
+    {
+      "id": "c-columnar-storage",
+      "slug": "columnar-storage",
+      "title": "컬럼형 저장",
+      "title_en": "Columnar Storage",
+      "aliases": [
+        "열 지향 저장",
+        "column store",
+        "컬럼 스토어"
+      ],
+      "domain": "data-systems",
+      "description": "같은 열의 값을 이어서 저장해 분석 읽기를 줄이는 방식",
+      "updated_at": "2026-12-27T00:00:00+09:00",
+      "assessment": {
+        "level": "U",
+        "score": null,
+        "provisional": null,
+        "coverage": 0,
+        "confidence": null,
+        "status": "none",
+        "last_verified": null,
+        "review_due": null,
+        "human_reviewed": false
+      }
+    },
+    {
+      "id": "c-csv",
+      "slug": "csv",
+      "title": "CSV",
+      "title_en": "Comma-Separated Values",
+      "aliases": [],
+      "domain": "data-systems",
+      "description": "쉼표로 값을 구분해 표를 적는 단순한 텍스트 형식",
+      "updated_at": "2026-12-27T00:00:00+09:00",
+      "assessment": {
+        "level": "U",
+        "score": null,
+        "provisional": null,
+        "coverage": 0,
+        "confidence": null,
+        "status": "none",
+        "last_verified": null,
+        "review_due": null,
+        "human_reviewed": false
+      }
+    },
+    {
+      "id": "c-database",
+      "slug": "database",
+      "title": "데이터베이스",
+      "title_en": "Database",
+      "aliases": [
+        "DB"
+      ],
+      "domain": "data-systems",
+      "description": "여러 사용자가 함께 쓰도록 구조화해 모아 둔 데이터",
+      "updated_at": "2026-12-27T00:00:00+09:00",
+      "assessment": {
+        "level": "U",
+        "score": null,
+        "provisional": null,
+        "coverage": 0,
+        "confidence": null,
+        "status": "none",
+        "last_verified": null,
+        "review_due": null,
+        "human_reviewed": false
+      }
+    },
+    {
+      "id": "c-dbms",
+      "slug": "dbms",
+      "title": "DBMS",
+      "title_en": "Database Management System",
+      "aliases": [
+        "데이터베이스 관리 시스템"
+      ],
+      "domain": "data-systems",
+      "description": "데이터베이스의 저장, 조회, 동시성, 복구를 맡는 소프트웨어",
+      "updated_at": "2026-12-27T00:00:00+09:00",
+      "assessment": {
+        "level": "U",
+        "score": null,
+        "provisional": null,
+        "coverage": 0,
+        "confidence": null,
+        "status": "none",
+        "last_verified": null,
+        "review_due": null,
+        "human_reviewed": false
+      }
+    },
+    {
+      "id": "c-duckdb",
+      "slug": "duckdb",
+      "title": "DuckDB",
+      "title_en": "DuckDB",
+      "aliases": [
+        "덕디비"
+      ],
+      "domain": "data-systems",
+      "description": "프로그램 안에서 실행되는 분석용 관계형 데이터베이스",
+      "updated_at": "2026-12-27T00:00:00+09:00",
+      "assessment": {
+        "level": "U",
+        "score": null,
+        "provisional": null,
+        "coverage": 0,
+        "confidence": null,
+        "status": "none",
+        "last_verified": null,
+        "review_due": null,
+        "human_reviewed": false
+      }
+    },
+    {
+      "id": "c-indexing",
+      "slug": "indexing",
+      "title": "인덱싱",
+      "title_en": "Indexing",
+      "aliases": [
+        "인덱스",
+        "index",
+        "색인"
+      ],
+      "domain": "data-systems",
+      "description": "원하는 행의 위치를 빨리 찾기 위해 따로 유지하는 자료구조",
+      "updated_at": "2026-12-27T00:00:00+09:00",
+      "assessment": {
+        "level": "U",
+        "score": null,
+        "provisional": null,
+        "coverage": 0,
+        "confidence": null,
+        "status": "none",
+        "last_verified": null,
+        "review_due": null,
+        "human_reviewed": false
+      }
+    },
+    {
+      "id": "c-json",
+      "slug": "json",
+      "title": "JSON",
+      "title_en": "JavaScript Object Notation",
+      "aliases": [
+        "제이슨"
+      ],
+      "domain": "data-systems",
+      "description": "이름과 값의 쌍과 목록으로 중첩 구조를 표현하는 텍스트 형식",
+      "updated_at": "2026-12-27T00:00:00+09:00",
+      "assessment": {
+        "level": "U",
+        "score": null,
+        "provisional": null,
+        "coverage": 0,
+        "confidence": null,
+        "status": "none",
+        "last_verified": null,
+        "review_due": null,
+        "human_reviewed": false
+      }
+    },
+    {
+      "id": "c-object-storage",
+      "slug": "object-storage",
+      "title": "오브젝트 스토리지",
+      "title_en": "Object Storage",
+      "aliases": [
+        "객체 저장소",
+        "blob storage"
+      ],
+      "domain": "data-systems",
+      "description": "데이터를 키로 찾는 객체 단위로 저장하는 방식",
+      "updated_at": "2026-12-27T00:00:00+09:00",
+      "assessment": {
+        "level": "U",
+        "score": null,
+        "provisional": null,
+        "coverage": 0,
+        "confidence": null,
+        "status": "none",
+        "last_verified": null,
+        "review_due": null,
+        "human_reviewed": false
+      }
+    },
+    {
+      "id": "c-parquet",
+      "slug": "parquet",
+      "title": "Parquet",
+      "title_en": "Apache Parquet",
+      "aliases": [
+        "파케이",
+        "파켓"
+      ],
+      "domain": "data-systems",
+      "description": "압축과 통계를 갖춘 컬럼형 파일 형식",
+      "updated_at": "2026-12-27T00:00:00+09:00",
+      "assessment": {
+        "level": "U",
+        "score": null,
+        "provisional": null,
+        "coverage": 0,
+        "confidence": null,
+        "status": "none",
+        "last_verified": null,
+        "review_due": null,
+        "human_reviewed": false
+      }
+    },
+    {
+      "id": "c-partition",
+      "slug": "partition",
+      "title": "파티션",
+      "title_en": "Partition",
+      "aliases": [
+        "파티셔닝",
+        "partitioning"
+      ],
+      "domain": "data-systems",
+      "description": "큰 데이터를 기준에 따라 나누어 필요한 조각만 읽게 하는 방법",
+      "updated_at": "2026-12-27T00:00:00+09:00",
+      "assessment": {
+        "level": "U",
+        "score": null,
+        "provisional": null,
+        "coverage": 0,
+        "confidence": null,
+        "status": "none",
+        "last_verified": null,
+        "review_due": null,
+        "human_reviewed": false
+      }
+    },
+    {
+      "id": "c-query-engine",
+      "slug": "query-engine",
+      "title": "쿼리 엔진",
+      "title_en": "Query Engine",
+      "aliases": [
+        "질의 엔진"
+      ],
+      "domain": "data-systems",
+      "description": "질의를 해석해 실행 계획으로 바꾸고 결과를 만드는 소프트웨어",
+      "updated_at": "2026-12-27T00:00:00+09:00",
+      "assessment": {
+        "level": "U",
+        "score": null,
+        "provisional": null,
+        "coverage": 0,
+        "confidence": null,
+        "status": "none",
+        "last_verified": null,
+        "review_due": null,
+        "human_reviewed": false
+      }
+    },
+    {
+      "id": "c-query-execution",
+      "slug": "query-execution",
+      "title": "쿼리 실행",
+      "title_en": "Query Execution",
+      "aliases": [
+        "실행 계획",
+        "query plan",
+        "execution plan"
+      ],
+      "domain": "data-systems",
+      "description": "실행 계획의 연산자들이 데이터를 처리해 결과를 만드는 과정",
+      "updated_at": "2026-12-27T00:00:00+09:00",
+      "assessment": {
+        "level": "U",
+        "score": null,
+        "provisional": null,
+        "coverage": 0,
+        "confidence": null,
+        "status": "none",
+        "last_verified": null,
+        "review_due": null,
+        "human_reviewed": false
+      }
+    },
+    {
+      "id": "c-relational-model",
+      "slug": "relational-model",
+      "title": "관계형 모델",
+      "title_en": "Relational Model",
+      "aliases": [
+        "관계형 데이터베이스",
+        "RDB",
+        "relational database"
+      ],
+      "domain": "data-systems",
+      "description": "데이터를 행과 열의 관계로 표현하고 키로 연결하는 모델",
+      "updated_at": "2026-12-27T00:00:00+09:00",
+      "assessment": {
+        "level": "U",
+        "score": null,
+        "provisional": null,
+        "coverage": 0,
+        "confidence": null,
+        "status": "none",
+        "last_verified": null,
+        "review_due": null,
+        "human_reviewed": false
+      }
+    },
+    {
+      "id": "c-sql",
+      "slug": "sql",
+      "title": "SQL",
+      "title_en": "Structured Query Language",
+      "aliases": [
+        "에스큐엘",
+        "질의어"
+      ],
+      "domain": "data-systems",
+      "description": "원하는 결과를 선언해 관계형 데이터를 다루는 언어",
+      "updated_at": "2026-12-27T00:00:00+09:00",
+      "assessment": {
+        "level": "U",
+        "score": null,
+        "provisional": null,
+        "coverage": 0,
+        "confidence": null,
+        "status": "none",
+        "last_verified": null,
+        "review_due": null,
+        "human_reviewed": false
+      }
+    },
+    {
+      "id": "c-storage",
+      "slug": "storage",
+      "title": "저장장치",
+      "title_en": "Storage",
+      "aliases": [
+        "스토리지",
+        "디스크",
+        "disk",
+        "SSD"
+      ],
+      "domain": "data-systems",
+      "description": "전원이 꺼져도 데이터가 남는 보관 공간",
+      "updated_at": "2026-12-27T00:00:00+09:00",
+      "assessment": {
+        "level": "U",
+        "score": null,
+        "provisional": null,
+        "coverage": 0,
+        "confidence": null,
+        "status": "none",
+        "last_verified": null,
+        "review_due": null,
+        "human_reviewed": false
+      }
+    },
+    {
+      "id": "c-branch",
+      "slug": "branch",
+      "title": "브랜치",
+      "title_en": "Branch",
+      "aliases": [
+        "가지"
+      ],
+      "domain": "software-engineering",
+      "description": "독립적으로 작업하기 위해 나눈 커밋의 갈래",
+      "updated_at": "2026-12-27T00:00:00+09:00",
+      "assessment": {
+        "level": "U",
+        "score": null,
+        "provisional": null,
+        "coverage": 0,
+        "confidence": null,
+        "status": "none",
+        "last_verified": null,
+        "review_due": null,
+        "human_reviewed": false
+      }
+    },
+    {
+      "id": "c-ci-cd",
+      "slug": "ci-cd",
+      "title": "CI/CD",
+      "title_en": "Continuous Integration and Delivery",
+      "aliases": [
+        "지속적 통합",
+        "지속적 배포",
+        "continuous integration"
+      ],
+      "domain": "software-engineering",
+      "description": "변경을 자동으로 검사하고 배포 가능한 상태로 만드는 방식",
+      "updated_at": "2026-12-27T00:00:00+09:00",
+      "assessment": {
+        "level": "U",
+        "score": null,
+        "provisional": null,
+        "coverage": 0,
+        "confidence": null,
+        "status": "none",
+        "last_verified": null,
+        "review_due": null,
+        "human_reviewed": false
+      }
+    },
+    {
+      "id": "c-commit",
+      "slug": "commit",
+      "title": "커밋",
+      "title_en": "Commit",
+      "aliases": [
+        "commit"
+      ],
+      "domain": "software-engineering",
+      "description": "특정 시점의 프로젝트 상태를 남긴 기록",
+      "updated_at": "2026-12-27T00:00:00+09:00",
+      "assessment": {
+        "level": "U",
+        "score": null,
+        "provisional": null,
+        "coverage": 0,
+        "confidence": null,
+        "status": "none",
+        "last_verified": null,
+        "review_due": null,
+        "human_reviewed": false
+      }
+    },
+    {
+      "id": "c-compatibility",
+      "slug": "compatibility",
+      "title": "버전과 의존성 호환성",
+      "title_en": "Version and Dependency Compatibility",
+      "aliases": [
+        "의존성",
+        "dependency",
+        "버전 호환성",
+        "lockfile"
+      ],
+      "domain": "software-engineering",
+      "description": "함께 쓰는 소프트웨어의 버전이 서로 맞는지의 문제",
+      "updated_at": "2026-12-27T00:00:00+09:00",
+      "assessment": {
+        "level": "U",
+        "score": null,
+        "provisional": null,
+        "coverage": 0,
+        "confidence": null,
+        "status": "none",
+        "last_verified": null,
+        "review_due": null,
+        "human_reviewed": false
+      }
+    },
+    {
+      "id": "c-git",
+      "slug": "git",
+      "title": "Git",
+      "title_en": "Git",
+      "aliases": [
+        "깃",
+        "버전 관리",
+        "version control"
+      ],
+      "domain": "software-engineering",
+      "description": "파일의 변경 이력을 기록하는 분산 버전 관리 도구",
+      "updated_at": "2026-12-27T00:00:00+09:00",
+      "assessment": {
+        "level": "U",
+        "score": null,
+        "provisional": null,
+        "coverage": 0,
+        "confidence": null,
+        "status": "none",
+        "last_verified": null,
+        "review_due": null,
+        "human_reviewed": false
+      }
+    },
+    {
+      "id": "c-github",
+      "slug": "github",
+      "title": "GitHub",
+      "title_en": "GitHub",
+      "aliases": [
+        "깃허브"
+      ],
+      "domain": "software-engineering",
+      "description": "Git 저장소를 호스팅하고 협업 기능을 더한 서비스",
+      "updated_at": "2026-12-27T00:00:00+09:00",
+      "assessment": {
+        "level": "U",
+        "score": null,
+        "provisional": null,
+        "coverage": 0,
+        "confidence": null,
+        "status": "none",
+        "last_verified": null,
+        "review_due": null,
+        "human_reviewed": false
+      }
+    },
+    {
+      "id": "c-github-actions",
+      "slug": "github-actions",
+      "title": "GitHub Actions",
+      "title_en": "GitHub Actions",
+      "aliases": [
+        "깃허브 액션"
+      ],
+      "domain": "software-engineering",
+      "description": "저장소의 사건에 맞춰 작업을 실행하는 GitHub의 자동화 기능",
+      "updated_at": "2026-12-27T00:00:00+09:00",
+      "assessment": {
+        "level": "U",
+        "score": null,
+        "provisional": null,
+        "coverage": 0,
+        "confidence": null,
+        "status": "none",
+        "last_verified": null,
+        "review_due": null,
+        "human_reviewed": false
+      }
+    },
+    {
+      "id": "c-github-pages",
+      "slug": "github-pages",
+      "title": "GitHub Pages",
+      "title_en": "GitHub Pages",
+      "aliases": [
+        "깃허브 페이지"
+      ],
+      "domain": "software-engineering",
+      "description": "저장소의 정적 파일을 웹사이트로 공개하는 기능",
+      "updated_at": "2026-12-27T00:00:00+09:00",
+      "assessment": {
+        "level": "U",
+        "score": null,
+        "provisional": null,
+        "coverage": 0,
+        "confidence": null,
+        "status": "none",
+        "last_verified": null,
+        "review_due": null,
+        "human_reviewed": false
+      }
+    },
+    {
+      "id": "c-permissions",
+      "slug": "permissions",
+      "title": "권한",
+      "title_en": "Permissions",
+      "aliases": [
+        "접근 제어",
+        "access control",
+        "인가",
+        "authorization"
+      ],
+      "domain": "software-engineering",
+      "description": "누가 무엇에 어떤 일을 할 수 있는지 정하는 규칙",
+      "updated_at": "2026-12-27T00:00:00+09:00",
+      "assessment": {
+        "level": "U",
+        "score": null,
+        "provisional": null,
+        "coverage": 0,
+        "confidence": null,
+        "status": "none",
+        "last_verified": null,
+        "review_due": null,
+        "human_reviewed": false
+      }
+    },
+    {
+      "id": "c-repository",
+      "slug": "repository",
+      "title": "저장소",
+      "title_en": "Repository",
+      "aliases": [
+        "레포지토리",
+        "레포",
+        "repo",
+        "리포지토리"
+      ],
+      "domain": "software-engineering",
+      "description": "프로젝트 파일과 변경 이력을 함께 담은 단위",
+      "updated_at": "2026-12-27T00:00:00+09:00",
+      "assessment": {
+        "level": "U",
+        "score": null,
+        "provisional": null,
+        "coverage": 0,
+        "confidence": null,
+        "status": "none",
+        "last_verified": null,
+        "review_due": null,
+        "human_reviewed": false
+      }
+    },
+    {
+      "id": "c-runner",
+      "slug": "runner",
+      "title": "러너",
+      "title_en": "Runner",
+      "aliases": [
+        "GitHub Runner",
+        "self-hosted runner"
+      ],
+      "domain": "software-engineering",
+      "description": "자동화 작업을 실제로 실행하는 컴퓨터",
+      "updated_at": "2026-12-27T00:00:00+09:00",
+      "assessment": {
+        "level": "U",
+        "score": null,
+        "provisional": null,
+        "coverage": 0,
+        "confidence": null,
+        "status": "none",
+        "last_verified": null,
+        "review_due": null,
+        "human_reviewed": false
+      }
+    },
+    {
+      "id": "c-s3",
+      "slug": "s3",
+      "title": "S3",
+      "title_en": "Amazon S3",
+      "aliases": [
+        "Simple Storage Service",
+        "아마존 S3"
+      ],
+      "domain": "software-engineering",
+      "description": "AWS의 대표적인 오브젝트 스토리지 서비스",
+      "updated_at": "2026-12-27T00:00:00+09:00",
+      "assessment": {
+        "level": "U",
+        "score": null,
+        "provisional": null,
+        "coverage": 0,
+        "confidence": null,
+        "status": "none",
+        "last_verified": null,
+        "review_due": null,
+        "human_reviewed": false
+      }
+    },
+    {
+      "id": "c-testing",
+      "slug": "testing",
+      "title": "테스트",
+      "title_en": "Software Testing",
+      "aliases": [
+        "소프트웨어 테스트",
+        "단위 테스트",
+        "unit test"
+      ],
+      "domain": "software-engineering",
+      "description": "프로그램이 기대대로 동작하는지 확인하는 활동",
+      "updated_at": "2026-12-27T00:00:00+09:00",
+      "assessment": {
+        "level": "U",
+        "score": null,
+        "provisional": null,
+        "coverage": 0,
+        "confidence": null,
+        "status": "none",
+        "last_verified": null,
+        "review_due": null,
+        "human_reviewed": false
+      }
+    },
+    {
+      "id": "c-api",
+      "slug": "api",
+      "title": "API",
+      "title_en": "Application Programming Interface",
+      "aliases": [
+        "인터페이스"
+      ],
+      "domain": "web-networking",
+      "description": "프로그램이 다른 프로그램의 기능을 쓰기 위한 약속",
+      "updated_at": "2026-12-27T00:00:00+09:00",
+      "assessment": {
+        "level": "U",
+        "score": null,
+        "provisional": null,
+        "coverage": 0,
+        "confidence": null,
+        "status": "none",
+        "last_verified": null,
+        "review_due": null,
+        "human_reviewed": false
+      }
+    },
+    {
+      "id": "c-browser",
+      "slug": "browser",
+      "title": "브라우저",
+      "title_en": "Web Browser",
+      "aliases": [
+        "웹 브라우저"
+      ],
+      "domain": "web-networking",
+      "description": "웹 자원을 받아 해석하고 화면으로 보여 주는 프로그램",
+      "updated_at": "2026-12-27T00:00:00+09:00",
+      "assessment": {
+        "level": "U",
+        "score": null,
+        "provisional": null,
+        "coverage": 0,
+        "confidence": null,
+        "status": "none",
+        "last_verified": null,
+        "review_due": null,
+        "human_reviewed": false
+      }
+    },
+    {
+      "id": "c-client",
+      "slug": "client",
+      "title": "클라이언트",
+      "title_en": "Client",
+      "aliases": [],
+      "domain": "web-networking",
+      "description": "서버에 요청을 보내고 응답을 받는 쪽",
+      "updated_at": "2026-12-27T00:00:00+09:00",
+      "assessment": {
+        "level": "U",
+        "score": null,
+        "provisional": null,
+        "coverage": 0,
+        "confidence": null,
+        "status": "none",
+        "last_verified": null,
+        "review_due": null,
+        "human_reviewed": false
+      }
+    },
+    {
+      "id": "c-css",
+      "slug": "css",
+      "title": "CSS",
+      "title_en": "Cascading Style Sheets",
+      "aliases": [
+        "스타일시트"
+      ],
+      "domain": "web-networking",
+      "description": "문서의 모양과 배치를 정하는 언어",
+      "updated_at": "2026-12-27T00:00:00+09:00",
+      "assessment": {
+        "level": "U",
+        "score": null,
+        "provisional": null,
+        "coverage": 0,
+        "confidence": null,
+        "status": "none",
+        "last_verified": null,
+        "review_due": null,
+        "human_reviewed": false
+      }
+    },
+    {
+      "id": "c-dns",
+      "slug": "dns",
+      "title": "DNS",
+      "title_en": "Domain Name System",
+      "aliases": [
+        "도메인 네임 시스템"
+      ],
+      "domain": "web-networking",
+      "description": "도메인 이름을 IP 주소 같은 정보로 바꿔 주는 분산 시스템",
+      "updated_at": "2026-12-27T00:00:00+09:00",
+      "assessment": {
+        "level": "U",
+        "score": null,
+        "provisional": null,
+        "coverage": 0,
+        "confidence": null,
+        "status": "none",
+        "last_verified": null,
+        "review_due": null,
+        "human_reviewed": false
+      }
+    },
+    {
+      "id": "c-duckdb-wasm",
+      "slug": "duckdb-wasm",
+      "title": "DuckDB-WASM",
+      "title_en": "DuckDB-WASM",
+      "aliases": [
+        "duckdb wasm"
+      ],
+      "domain": "web-networking",
+      "description": "브라우저 안에서 실행되는 DuckDB",
+      "updated_at": "2026-12-27T00:00:00+09:00",
+      "assessment": {
+        "level": "U",
+        "score": null,
+        "provisional": null,
+        "coverage": 0,
+        "confidence": null,
+        "status": "none",
+        "last_verified": null,
+        "review_due": null,
+        "human_reviewed": false
+      }
+    },
+    {
+      "id": "c-frontend-backend",
+      "slug": "frontend-backend",
+      "title": "프론트엔드와 백엔드",
+      "title_en": "Frontend and Backend",
+      "aliases": [
+        "프론트엔드",
+        "frontend",
+        "백엔드",
+        "backend"
+      ],
+      "domain": "web-networking",
+      "description": "사용자 쪽 화면과 서버 쪽 처리를 나누는 구분",
+      "updated_at": "2026-12-27T00:00:00+09:00",
+      "assessment": {
+        "level": "U",
+        "score": null,
+        "provisional": null,
+        "coverage": 0,
+        "confidence": null,
+        "status": "none",
+        "last_verified": null,
+        "review_due": null,
+        "human_reviewed": false
+      }
+    },
+    {
+      "id": "c-html",
+      "slug": "html",
+      "title": "HTML",
+      "title_en": "HyperText Markup Language",
+      "aliases": [],
+      "domain": "web-networking",
+      "description": "웹 문서의 구조와 의미를 표시하는 언어",
+      "updated_at": "2026-12-27T00:00:00+09:00",
+      "assessment": {
+        "level": "U",
+        "score": null,
+        "provisional": null,
+        "coverage": 0,
+        "confidence": null,
+        "status": "none",
+        "last_verified": null,
+        "review_due": null,
+        "human_reviewed": false
+      }
+    },
+    {
+      "id": "c-http",
+      "slug": "http",
+      "title": "HTTP",
+      "title_en": "Hypertext Transfer Protocol",
+      "aliases": [
+        "HTTPS"
+      ],
+      "domain": "web-networking",
+      "description": "웹에서 요청과 응답을 주고받는 규약",
+      "updated_at": "2026-12-27T00:00:00+09:00",
+      "assessment": {
+        "level": "U",
+        "score": null,
+        "provisional": null,
+        "coverage": 0,
+        "confidence": null,
+        "status": "none",
+        "last_verified": null,
+        "review_due": null,
+        "human_reviewed": false
+      }
+    },
+    {
+      "id": "c-ip",
+      "slug": "ip",
+      "title": "IP",
+      "title_en": "Internet Protocol",
+      "aliases": [
+        "IP 주소",
+        "IP address",
+        "인터넷 프로토콜"
+      ],
+      "domain": "web-networking",
+      "description": "네트워크의 장치에 주소를 주고 데이터를 전달하는 규약",
+      "updated_at": "2026-12-27T00:00:00+09:00",
+      "assessment": {
+        "level": "U",
+        "score": null,
+        "provisional": null,
+        "coverage": 0,
+        "confidence": null,
+        "status": "none",
+        "last_verified": null,
+        "review_due": null,
+        "human_reviewed": false
+      }
+    },
+    {
+      "id": "c-javascript",
+      "slug": "javascript",
+      "title": "JavaScript",
+      "title_en": "JavaScript",
+      "aliases": [
+        "자바스크립트",
+        "JS"
+      ],
+      "domain": "web-networking",
+      "description": "브라우저에서 동작을 구현하는 대표적인 프로그래밍 언어",
+      "updated_at": "2026-12-27T00:00:00+09:00",
+      "assessment": {
+        "level": "U",
+        "score": null,
+        "provisional": null,
+        "coverage": 0,
+        "confidence": null,
+        "status": "none",
+        "last_verified": null,
+        "review_due": null,
+        "human_reviewed": false
+      }
+    },
+    {
+      "id": "c-server",
+      "slug": "server",
+      "title": "서버",
+      "title_en": "Server",
+      "aliases": [
+        "서버 프로그램"
+      ],
+      "domain": "web-networking",
+      "description": "요청을 기다렸다가 처리해 응답하는 프로그램 또는 그 컴퓨터",
+      "updated_at": "2026-12-27T00:00:00+09:00",
+      "assessment": {
+        "level": "U",
+        "score": null,
+        "provisional": null,
+        "coverage": 0,
+        "confidence": null,
+        "status": "none",
+        "last_verified": null,
+        "review_due": null,
+        "human_reviewed": false
+      }
+    },
+    {
+      "id": "c-static-website",
+      "slug": "static-website",
+      "title": "정적 웹사이트",
+      "title_en": "Static Website",
+      "aliases": [
+        "static site",
+        "정적 사이트"
+      ],
+      "domain": "web-networking",
+      "description": "미리 만들어 둔 파일을 그대로 보내는 웹사이트",
+      "updated_at": "2026-12-27T00:00:00+09:00",
+      "assessment": {
+        "level": "U",
+        "score": null,
+        "provisional": null,
+        "coverage": 0,
+        "confidence": null,
+        "status": "none",
+        "last_verified": null,
+        "review_due": null,
+        "human_reviewed": false
+      }
+    },
+    {
+      "id": "c-web-worker",
+      "slug": "web-worker",
+      "title": "Web Worker",
+      "title_en": "Web Worker",
+      "aliases": [
+        "웹 워커"
+      ],
+      "domain": "web-networking",
+      "description": "화면과 분리된 스레드에서 JavaScript를 실행하는 기능",
+      "updated_at": "2026-12-27T00:00:00+09:00",
+      "assessment": {
+        "level": "U",
+        "score": null,
+        "provisional": null,
+        "coverage": 0,
+        "confidence": null,
+        "status": "none",
+        "last_verified": null,
+        "review_due": null,
+        "human_reviewed": false
+      }
+    },
+    {
+      "id": "c-webassembly",
+      "slug": "webassembly",
+      "title": "WebAssembly",
+      "title_en": "WebAssembly",
+      "aliases": [
+        "WASM",
+        "웹어셈블리"
+      ],
+      "domain": "web-networking",
+      "description": "브라우저에서 빠르게 실행되는 이진 명령 형식",
+      "updated_at": "2026-12-27T00:00:00+09:00",
+      "assessment": {
+        "level": "U",
+        "score": null,
+        "provisional": null,
+        "coverage": 0,
+        "confidence": null,
+        "status": "none",
+        "last_verified": null,
+        "review_due": null,
+        "human_reviewed": false
+      }
+    }
+  ]
+}

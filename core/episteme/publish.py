@@ -378,6 +378,10 @@ def _existing(repo: Path) -> dict[str, str]:
     return out
 
 
+def load_revision(files: dict[str, str]) -> str:
+    return json.loads(files["public-data/data_manifest.json"])["revision"]
+
+
 def plan_publish(ws: Workspace) -> dict:
     state = State(ws)
     vault.guard(state)
@@ -386,7 +390,7 @@ def plan_publish(ws: Workspace) -> dict:
     findings = leak_check(state, files)
     changes = [{"path": p, "change": "added" if p not in now else "modified", "before": now.get(p, ""), "after": t} for p, t in sorted(files.items()) if now.get(p) != t]
     changes += [{"path": p, "change": "deleted", "before": now[p], "after": ""} for p in sorted(set(now) - set(files))]
-    return {"changes": changes, "findings": findings, "blocked": any(f["severity"] == "block" for f in findings), "token": sha([sorted(files.items()), sorted(now)])[:20], "notice": NOTICE, "files": files}
+    return {"changes": changes, "findings": findings, "blocked": any(f["severity"] == "block" for f in findings), "token": sha([load_revision(files), sorted((p, sha(t)) for p, t in now.items())])[:20], "notice": NOTICE, "files": files}
 
 
 def apply_publish(ws: Workspace, token: str, confirmed: bool) -> dict:

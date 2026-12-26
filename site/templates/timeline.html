@@ -1,0 +1,11 @@
+{% extends "base.html" %}{% import "macros.html" as m with context %}
+{% block main %}
+<div class="wrap" id="timeline"><h1>타임라인</h1><p class="lead">질문이 어떻게 바뀌었는지와 역량이 어떻게 바뀌었는지를 따로 봅니다.</p>
+<section class="asof"><h2>그날의 지식 상태</h2><div class="bar-tools"><label>날짜<input type="date" id="s-date"></label><label>기준<select id="s-basis"><option value="assessed_at">일어난 날짜</option><option value="recorded_at">기록한 날짜</option></select></label></div><p class="sub">일어난 날짜 기준은 나중에 정정하거나 늦게 기록한 내용까지 반영한 상태입니다. 기록한 날짜 기준은 그날까지 이 시스템이 알고 있던 내용만 보여줍니다. 지금은 정정되어 사라진 평가는 두 기준 모두에서 빠집니다.</p><div id="s-out" aria-live="polite"></div></section>
+{% if pub.events %}
+<div class="seg" role="group" aria-label="사건 종류"><button type="button" data-group="all" aria-pressed="true">모든 사건</button><button type="button" data-group="questions" aria-pressed="false">질문의 변화</button><button type="button" data-group="ability" aria-pressed="false">역량의 변화</button></div><p id="s-status" role="status" class="sub"></p>
+{% set ns = namespace(month='') %}
+<ol class="events big">{% for e in pub.events|sort(attribute='occurred_at', reverse=true) %}{% if e.occurred_at[:7] != ns.month %}{% set ns.month = e.occurred_at[:7] %}<li class="month"><h2>{{ ns.month[:4] }}년 {{ ns.month[5:]|int }}월</h2></li>{% endif %}{{ m.event_item(e, root) }}{% endfor %}</ol>
+{% else %}<p class="empty">아직 공개한 학습 사건이 없습니다.</p>{% endif %}</div>
+{% endblock %}
+{% block scripts %}<script src="{{ root }}assets/js/model.js?v={{ asset_v }}" defer></script><script src="{{ root }}assets/js/timeline.js?v={{ asset_v }}" defer></script>{% endblock %}

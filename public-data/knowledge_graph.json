@@ -1,0 +1,2237 @@
+{
+  "schema_version": "1.0",
+  "data_revision": "pub-dcf46b398f34",
+  "generated_at": "2026-12-27T05:56:51+09:00",
+  "assessment_note": "모든 이해도는 AI가 대화와 산출물을 근거로 추정한 값이다. 공인 자격, 심리 측정, 채용 적합도가 아니다. null은 0점이 아니라 미확인이다.",
+  "nodes": [
+    {
+      "id": "c-cpu",
+      "slug": "cpu",
+      "title": "CPU",
+      "title_en": "Central Processing Unit",
+      "domain": "computer-systems",
+      "assessment": {
+        "level": "U",
+        "score": null,
+        "provisional": null,
+        "coverage": 0,
+        "confidence": null,
+        "status": "none",
+        "last_verified": null,
+        "review_due": null,
+        "human_reviewed": false
+      },
+      "evidence_ids": []
+    },
+    {
+      "id": "c-hardware",
+      "slug": "hardware",
+      "title": "하드웨어",
+      "title_en": "Hardware",
+      "domain": "computer-systems",
+      "assessment": {
+        "level": "U",
+        "score": null,
+        "provisional": null,
+        "coverage": 0,
+        "confidence": null,
+        "status": "none",
+        "last_verified": null,
+        "review_due": null,
+        "human_reviewed": false
+      },
+      "evidence_ids": []
+    },
+    {
+      "id": "c-operating-system",
+      "slug": "operating-system",
+      "title": "운영체제",
+      "title_en": "Operating System",
+      "domain": "computer-systems",
+      "assessment": {
+        "level": "U",
+        "score": null,
+        "provisional": null,
+        "coverage": 0,
+        "confidence": null,
+        "status": "none",
+        "last_verified": null,
+        "review_due": null,
+        "human_reviewed": false
+      },
+      "evidence_ids": []
+    },
+    {
+      "id": "c-process",
+      "slug": "process",
+      "title": "프로세스",
+      "title_en": "Process",
+      "domain": "computer-systems",
+      "assessment": {
+        "level": "U",
+        "score": null,
+        "provisional": null,
+        "coverage": 0,
+        "confidence": null,
+        "status": "none",
+        "last_verified": null,
+        "review_due": null,
+        "human_reviewed": false
+      },
+      "evidence_ids": []
+    },
+    {
+      "id": "c-program",
+      "slug": "program",
+      "title": "프로그램",
+      "title_en": "Program",
+      "domain": "computer-systems",
+      "assessment": {
+        "level": "U",
+        "score": null,
+        "provisional": null,
+        "coverage": 0,
+        "confidence": null,
+        "status": "none",
+        "last_verified": null,
+        "review_due": null,
+        "human_reviewed": false
+      },
+      "evidence_ids": []
+    },
+    {
+      "id": "c-ram",
+      "slug": "ram",
+      "title": "RAM",
+      "title_en": "Random Access Memory",
+      "domain": "computer-systems",
+      "assessment": {
+        "level": "U",
+        "score": null,
+        "provisional": null,
+        "coverage": 0,
+        "confidence": null,
+        "status": "none",
+        "last_verified": null,
+        "review_due": null,
+        "human_reviewed": false
+      },
+      "evidence_ids": []
+    },
+    {
+      "id": "c-runtime",
+      "slug": "runtime",
+      "title": "런타임",
+      "title_en": "Runtime",
+      "domain": "computer-systems",
+      "assessment": {
+        "level": "U",
+        "score": null,
+        "provisional": null,
+        "coverage": 0,
+        "confidence": null,
+        "status": "none",
+        "last_verified": null,
+        "review_due": null,
+        "human_reviewed": false
+      },
+      "evidence_ids": []
+    },
+    {
+      "id": "c-thread",
+      "slug": "thread",
+      "title": "스레드",
+      "title_en": "Thread",
+      "domain": "computer-systems",
+      "assessment": {
+        "level": "U",
+        "score": null,
+        "provisional": null,
+        "coverage": 0,
+        "confidence": null,
+        "status": "none",
+        "last_verified": null,
+        "review_due": null,
+        "human_reviewed": false
+      },
+      "evidence_ids": []
+    },
+    {
+      "id": "c-arrow",
+      "slug": "arrow",
+      "title": "Arrow",
+      "title_en": "Apache Arrow",
+      "domain": "data-systems",
+      "assessment": {
+        "level": "U",
+        "score": null,
+        "provisional": null,
+        "coverage": 0,
+        "confidence": null,
+        "status": "none",
+        "last_verified": null,
+        "review_due": null,
+        "human_reviewed": false
+      },
+      "evidence_ids": []
+    },
+    {
+      "id": "c-columnar-storage",
+      "slug": "columnar-storage",
+      "title": "컬럼형 저장",
+      "title_en": "Columnar Storage",
+      "domain": "data-systems",
+      "assessment": {
+        "level": "U",
+        "score": null,
+        "provisional": null,
+        "coverage": 0,
+        "confidence": null,
+        "status": "none",
+        "last_verified": null,
+        "review_due": null,
+        "human_reviewed": false
+      },
+      "evidence_ids": []
+    },
+    {
+      "id": "c-csv",
+      "slug": "csv",
+      "title": "CSV",
+      "title_en": "Comma-Separated Values",
+      "domain": "data-systems",
+      "assessment": {
+        "level": "U",
+        "score": null,
+        "provisional": null,
+        "coverage": 0,
+        "confidence": null,
+        "status": "none",
+        "last_verified": null,
+        "review_due": null,
+        "human_reviewed": false
+      },
+      "evidence_ids": []
+    },
+    {
+      "id": "c-database",
+      "slug": "database",
+      "title": "데이터베이스",
+      "title_en": "Database",
+      "domain": "data-systems",
+      "assessment": {
+        "level": "U",
+        "score": null,
+        "provisional": null,
+        "coverage": 0,
+        "confidence": null,
+        "status": "none",
+        "last_verified": null,
+        "review_due": null,
+        "human_reviewed": false
+      },
+      "evidence_ids": []
+    },
+    {
+      "id": "c-dbms",
+      "slug": "dbms",
+      "title": "DBMS",
+      "title_en": "Database Management System",
+      "domain": "data-systems",
+      "assessment": {
+        "level": "U",
+        "score": null,
+        "provisional": null,
+        "coverage": 0,
+        "confidence": null,
+        "status": "none",
+        "last_verified": null,
+        "review_due": null,
+        "human_reviewed": false
+      },
+      "evidence_ids": []
+    },
+    {
+      "id": "c-duckdb",
+      "slug": "duckdb",
+      "title": "DuckDB",
+      "title_en": "DuckDB",
+      "domain": "data-systems",
+      "assessment": {
+        "level": "U",
+        "score": null,
+        "provisional": null,
+        "coverage": 0,
+        "confidence": null,
+        "status": "none",
+        "last_verified": null,
+        "review_due": null,
+        "human_reviewed": false
+      },
+      "evidence_ids": []
+    },
+    {
+      "id": "c-indexing",
+      "slug": "indexing",
+      "title": "인덱싱",
+      "title_en": "Indexing",
+      "domain": "data-systems",
+      "assessment": {
+        "level": "U",
+        "score": null,
+        "provisional": null,
+        "coverage": 0,
+        "confidence": null,
+        "status": "none",
+        "last_verified": null,
+        "review_due": null,
+        "human_reviewed": false
+      },
+      "evidence_ids": []
+    },
+    {
+      "id": "c-json",
+      "slug": "json",
+      "title": "JSON",
+      "title_en": "JavaScript Object Notation",
+      "domain": "data-systems",
+      "assessment": {
+        "level": "U",
+        "score": null,
+        "provisional": null,
+        "coverage": 0,
+        "confidence": null,
+        "status": "none",
+        "last_verified": null,
+        "review_due": null,
+        "human_reviewed": false
+      },
+      "evidence_ids": []
+    },
+    {
+      "id": "c-object-storage",
+      "slug": "object-storage",
+      "title": "오브젝트 스토리지",
+      "title_en": "Object Storage",
+      "domain": "data-systems",
+      "assessment": {
+        "level": "U",
+        "score": null,
+        "provisional": null,
+        "coverage": 0,
+        "confidence": null,
+        "status": "none",
+        "last_verified": null,
+        "review_due": null,
+        "human_reviewed": false
+      },
+      "evidence_ids": []
+    },
+    {
+      "id": "c-parquet",
+      "slug": "parquet",
+      "title": "Parquet",
+      "title_en": "Apache Parquet",
+      "domain": "data-systems",
+      "assessment": {
+        "level": "U",
+        "score": null,
+        "provisional": null,
+        "coverage": 0,
+        "confidence": null,
+        "status": "none",
+        "last_verified": null,
+        "review_due": null,
+        "human_reviewed": false
+      },
+      "evidence_ids": []
+    },
+    {
+      "id": "c-partition",
+      "slug": "partition",
+      "title": "파티션",
+      "title_en": "Partition",
+      "domain": "data-systems",
+      "assessment": {
+        "level": "U",
+        "score": null,
+        "provisional": null,
+        "coverage": 0,
+        "confidence": null,
+        "status": "none",
+        "last_verified": null,
+        "review_due": null,
+        "human_reviewed": false
+      },
+      "evidence_ids": []
+    },
+    {
+      "id": "c-query-engine",
+      "slug": "query-engine",
+      "title": "쿼리 엔진",
+      "title_en": "Query Engine",
+      "domain": "data-systems",
+      "assessment": {
+        "level": "U",
+        "score": null,
+        "provisional": null,
+        "coverage": 0,
+        "confidence": null,
+        "status": "none",
+        "last_verified": null,
+        "review_due": null,
+        "human_reviewed": false
+      },
+      "evidence_ids": []
+    },
+    {
+      "id": "c-query-execution",
+      "slug": "query-execution",
+      "title": "쿼리 실행",
+      "title_en": "Query Execution",
+      "domain": "data-systems",
+      "assessment": {
+        "level": "U",
+        "score": null,
+        "provisional": null,
+        "coverage": 0,
+        "confidence": null,
+        "status": "none",
+        "last_verified": null,
+        "review_due": null,
+        "human_reviewed": false
+      },
+      "evidence_ids": []
+    },
+    {
+      "id": "c-relational-model",
+      "slug": "relational-model",
+      "title": "관계형 모델",
+      "title_en": "Relational Model",
+      "domain": "data-systems",
+      "assessment": {
+        "level": "U",
+        "score": null,
+        "provisional": null,
+        "coverage": 0,
+        "confidence": null,
+        "status": "none",
+        "last_verified": null,
+        "review_due": null,
+        "human_reviewed": false
+      },
+      "evidence_ids": []
+    },
+    {
+      "id": "c-sql",
+      "slug": "sql",
+      "title": "SQL",
+      "title_en": "Structured Query Language",
+      "domain": "data-systems",
+      "assessment": {
+        "level": "U",
+        "score": null,
+        "provisional": null,
+        "coverage": 0,
+        "confidence": null,
+        "status": "none",
+        "last_verified": null,
+        "review_due": null,
+        "human_reviewed": false
+      },
+      "evidence_ids": []
+    },
+    {
+      "id": "c-storage",
+      "slug": "storage",
+      "title": "저장장치",
+      "title_en": "Storage",
+      "domain": "data-systems",
+      "assessment": {
+        "level": "U",
+        "score": null,
+        "provisional": null,
+        "coverage": 0,
+        "confidence": null,
+        "status": "none",
+        "last_verified": null,
+        "review_due": null,
+        "human_reviewed": false
+      },
+      "evidence_ids": []
+    },
+    {
+      "id": "c-branch",
+      "slug": "branch",
+      "title": "브랜치",
+      "title_en": "Branch",
+      "domain": "software-engineering",
+      "assessment": {
+        "level": "U",
+        "score": null,
+        "provisional": null,
+        "coverage": 0,
+        "confidence": null,
+        "status": "none",
+        "last_verified": null,
+        "review_due": null,
+        "human_reviewed": false
+      },
+      "evidence_ids": []
+    },
+    {
+      "id": "c-ci-cd",
+      "slug": "ci-cd",
+      "title": "CI/CD",
+      "title_en": "Continuous Integration and Delivery",
+      "domain": "software-engineering",
+      "assessment": {
+        "level": "U",
+        "score": null,
+        "provisional": null,
+        "coverage": 0,
+        "confidence": null,
+        "status": "none",
+        "last_verified": null,
+        "review_due": null,
+        "human_reviewed": false
+      },
+      "evidence_ids": []
+    },
+    {
+      "id": "c-commit",
+      "slug": "commit",
+      "title": "커밋",
+      "title_en": "Commit",
+      "domain": "software-engineering",
+      "assessment": {
+        "level": "U",
+        "score": null,
+        "provisional": null,
+        "coverage": 0,
+        "confidence": null,
+        "status": "none",
+        "last_verified": null,
+        "review_due": null,
+        "human_reviewed": false
+      },
+      "evidence_ids": []
+    },
+    {
+      "id": "c-compatibility",
+      "slug": "compatibility",
+      "title": "버전과 의존성 호환성",
+      "title_en": "Version and Dependency Compatibility",
+      "domain": "software-engineering",
+      "assessment": {
+        "level": "U",
+        "score": null,
+        "provisional": null,
+        "coverage": 0,
+        "confidence": null,
+        "status": "none",
+        "last_verified": null,
+        "review_due": null,
+        "human_reviewed": false
+      },
+      "evidence_ids": []
+    },
+    {
+      "id": "c-git",
+      "slug": "git",
+      "title": "Git",
+      "title_en": "Git",
+      "domain": "software-engineering",
+      "assessment": {
+        "level": "U",
+        "score": null,
+        "provisional": null,
+        "coverage": 0,
+        "confidence": null,
+        "status": "none",
+        "last_verified": null,
+        "review_due": null,
+        "human_reviewed": false
+      },
+      "evidence_ids": []
+    },
+    {
+      "id": "c-github",
+      "slug": "github",
+      "title": "GitHub",
+      "title_en": "GitHub",
+      "domain": "software-engineering",
+      "assessment": {
+        "level": "U",
+        "score": null,
+        "provisional": null,
+        "coverage": 0,
+        "confidence": null,
+        "status": "none",
+        "last_verified": null,
+        "review_due": null,
+        "human_reviewed": false
+      },
+      "evidence_ids": []
+    },
+    {
+      "id": "c-github-actions",
+      "slug": "github-actions",
+      "title": "GitHub Actions",
+      "title_en": "GitHub Actions",
+      "domain": "software-engineering",
+      "assessment": {
+        "level": "U",
+        "score": null,
+        "provisional": null,
+        "coverage": 0,
+        "confidence": null,
+        "status": "none",
+        "last_verified": null,
+        "review_due": null,
+        "human_reviewed": false
+      },
+      "evidence_ids": []
+    },
+    {
+      "id": "c-github-pages",
+      "slug": "github-pages",
+      "title": "GitHub Pages",
+      "title_en": "GitHub Pages",
+      "domain": "software-engineering",
+      "assessment": {
+        "level": "U",
+        "score": null,
+        "provisional": null,
+        "coverage": 0,
+        "confidence": null,
+        "status": "none",
+        "last_verified": null,
+        "review_due": null,
+        "human_reviewed": false
+      },
+      "evidence_ids": []
+    },
+    {
+      "id": "c-permissions",
+      "slug": "permissions",
+      "title": "권한",
+      "title_en": "Permissions",
+      "domain": "software-engineering",
+      "assessment": {
+        "level": "U",
+        "score": null,
+        "provisional": null,
+        "coverage": 0,
+        "confidence": null,
+        "status": "none",
+        "last_verified": null,
+        "review_due": null,
+        "human_reviewed": false
+      },
+      "evidence_ids": []
+    },
+    {
+      "id": "c-repository",
+      "slug": "repository",
+      "title": "저장소",
+      "title_en": "Repository",
+      "domain": "software-engineering",
+      "assessment": {
+        "level": "U",
+        "score": null,
+        "provisional": null,
+        "coverage": 0,
+        "confidence": null,
+        "status": "none",
+        "last_verified": null,
+        "review_due": null,
+        "human_reviewed": false
+      },
+      "evidence_ids": []
+    },
+    {
+      "id": "c-runner",
+      "slug": "runner",
+      "title": "러너",
+      "title_en": "Runner",
+      "domain": "software-engineering",
+      "assessment": {
+        "level": "U",
+        "score": null,
+        "provisional": null,
+        "coverage": 0,
+        "confidence": null,
+        "status": "none",
+        "last_verified": null,
+        "review_due": null,
+        "human_reviewed": false
+      },
+      "evidence_ids": []
+    },
+    {
+      "id": "c-s3",
+      "slug": "s3",
+      "title": "S3",
+      "title_en": "Amazon S3",
+      "domain": "software-engineering",
+      "assessment": {
+        "level": "U",
+        "score": null,
+        "provisional": null,
+        "coverage": 0,
+        "confidence": null,
+        "status": "none",
+        "last_verified": null,
+        "review_due": null,
+        "human_reviewed": false
+      },
+      "evidence_ids": []
+    },
+    {
+      "id": "c-testing",
+      "slug": "testing",
+      "title": "테스트",
+      "title_en": "Software Testing",
+      "domain": "software-engineering",
+      "assessment": {
+        "level": "U",
+        "score": null,
+        "provisional": null,
+        "coverage": 0,
+        "confidence": null,
+        "status": "none",
+        "last_verified": null,
+        "review_due": null,
+        "human_reviewed": false
+      },
+      "evidence_ids": []
+    },
+    {
+      "id": "c-api",
+      "slug": "api",
+      "title": "API",
+      "title_en": "Application Programming Interface",
+      "domain": "web-networking",
+      "assessment": {
+        "level": "U",
+        "score": null,
+        "provisional": null,
+        "coverage": 0,
+        "confidence": null,
+        "status": "none",
+        "last_verified": null,
+        "review_due": null,
+        "human_reviewed": false
+      },
+      "evidence_ids": []
+    },
+    {
+      "id": "c-browser",
+      "slug": "browser",
+      "title": "브라우저",
+      "title_en": "Web Browser",
+      "domain": "web-networking",
+      "assessment": {
+        "level": "U",
+        "score": null,
+        "provisional": null,
+        "coverage": 0,
+        "confidence": null,
+        "status": "none",
+        "last_verified": null,
+        "review_due": null,
+        "human_reviewed": false
+      },
+      "evidence_ids": []
+    },
+    {
+      "id": "c-client",
+      "slug": "client",
+      "title": "클라이언트",
+      "title_en": "Client",
+      "domain": "web-networking",
+      "assessment": {
+        "level": "U",
+        "score": null,
+        "provisional": null,
+        "coverage": 0,
+        "confidence": null,
+        "status": "none",
+        "last_verified": null,
+        "review_due": null,
+        "human_reviewed": false
+      },
+      "evidence_ids": []
+    },
+    {
+      "id": "c-css",
+      "slug": "css",
+      "title": "CSS",
+      "title_en": "Cascading Style Sheets",
+      "domain": "web-networking",
+      "assessment": {
+        "level": "U",
+        "score": null,
+        "provisional": null,
+        "coverage": 0,
+        "confidence": null,
+        "status": "none",
+        "last_verified": null,
+        "review_due": null,
+        "human_reviewed": false
+      },
+      "evidence_ids": []
+    },
+    {
+      "id": "c-dns",
+      "slug": "dns",
+      "title": "DNS",
+      "title_en": "Domain Name System",
+      "domain": "web-networking",
+      "assessment": {
+        "level": "U",
+        "score": null,
+        "provisional": null,
+        "coverage": 0,
+        "confidence": null,
+        "status": "none",
+        "last_verified": null,
+        "review_due": null,
+        "human_reviewed": false
+      },
+      "evidence_ids": []
+    },
+    {
+      "id": "c-duckdb-wasm",
+      "slug": "duckdb-wasm",
+      "title": "DuckDB-WASM",
+      "title_en": "DuckDB-WASM",
+      "domain": "web-networking",
+      "assessment": {
+        "level": "U",
+        "score": null,
+        "provisional": null,
+        "coverage": 0,
+        "confidence": null,
+        "status": "none",
+        "last_verified": null,
+        "review_due": null,
+        "human_reviewed": false
+      },
+      "evidence_ids": []
+    },
+    {
+      "id": "c-frontend-backend",
+      "slug": "frontend-backend",
+      "title": "프론트엔드와 백엔드",
+      "title_en": "Frontend and Backend",
+      "domain": "web-networking",
+      "assessment": {
+        "level": "U",
+        "score": null,
+        "provisional": null,
+        "coverage": 0,
+        "confidence": null,
+        "status": "none",
+        "last_verified": null,
+        "review_due": null,
+        "human_reviewed": false
+      },
+      "evidence_ids": []
+    },
+    {
+      "id": "c-html",
+      "slug": "html",
+      "title": "HTML",
+      "title_en": "HyperText Markup Language",
+      "domain": "web-networking",
+      "assessment": {
+        "level": "U",
+        "score": null,
+        "provisional": null,
+        "coverage": 0,
+        "confidence": null,
+        "status": "none",
+        "last_verified": null,
+        "review_due": null,
+        "human_reviewed": false
+      },
+      "evidence_ids": []
+    },
+    {
+      "id": "c-http",
+      "slug": "http",
+      "title": "HTTP",
+      "title_en": "Hypertext Transfer Protocol",
+      "domain": "web-networking",
+      "assessment": {
+        "level": "U",
+        "score": null,
+        "provisional": null,
+        "coverage": 0,
+        "confidence": null,
+        "status": "none",
+        "last_verified": null,
+        "review_due": null,
+        "human_reviewed": false
+      },
+      "evidence_ids": []
+    },
+    {
+      "id": "c-ip",
+      "slug": "ip",
+      "title": "IP",
+      "title_en": "Internet Protocol",
+      "domain": "web-networking",
+      "assessment": {
+        "level": "U",
+        "score": null,
+        "provisional": null,
+        "coverage": 0,
+        "confidence": null,
+        "status": "none",
+        "last_verified": null,
+        "review_due": null,
+        "human_reviewed": false
+      },
+      "evidence_ids": []
+    },
+    {
+      "id": "c-javascript",
+      "slug": "javascript",
+      "title": "JavaScript",
+      "title_en": "JavaScript",
+      "domain": "web-networking",
+      "assessment": {
+        "level": "U",
+        "score": null,
+        "provisional": null,
+        "coverage": 0,
+        "confidence": null,
+        "status": "none",
+        "last_verified": null,
+        "review_due": null,
+        "human_reviewed": false
+      },
+      "evidence_ids": []
+    },
+    {
+      "id": "c-server",
+      "slug": "server",
+      "title": "서버",
+      "title_en": "Server",
+      "domain": "web-networking",
+      "assessment": {
+        "level": "U",
+        "score": null,
+        "provisional": null,
+        "coverage": 0,
+        "confidence": null,
+        "status": "none",
+        "last_verified": null,
+        "review_due": null,
+        "human_reviewed": false
+      },
+      "evidence_ids": []
+    },
+    {
+      "id": "c-static-website",
+      "slug": "static-website",
+      "title": "정적 웹사이트",
+      "title_en": "Static Website",
+      "domain": "web-networking",
+      "assessment": {
+        "level": "U",
+        "score": null,
+        "provisional": null,
+        "coverage": 0,
+        "confidence": null,
+        "status": "none",
+        "last_verified": null,
+        "review_due": null,
+        "human_reviewed": false
+      },
+      "evidence_ids": []
+    },
+    {
+      "id": "c-web-worker",
+      "slug": "web-worker",
+      "title": "Web Worker",
+      "title_en": "Web Worker",
+      "domain": "web-networking",
+      "assessment": {
+        "level": "U",
+        "score": null,
+        "provisional": null,
+        "coverage": 0,
+        "confidence": null,
+        "status": "none",
+        "last_verified": null,
+        "review_due": null,
+        "human_reviewed": false
+      },
+      "evidence_ids": []
+    },
+    {
+      "id": "c-webassembly",
+      "slug": "webassembly",
+      "title": "WebAssembly",
+      "title_en": "WebAssembly",
+      "domain": "web-networking",
+      "assessment": {
+        "level": "U",
+        "score": null,
+        "provisional": null,
+        "coverage": 0,
+        "confidence": null,
+        "status": "none",
+        "last_verified": null,
+        "review_due": null,
+        "human_reviewed": false
+      },
+      "evidence_ids": []
+    }
+  ],
+  "edges": [
+    {
+      "confidence": null,
+      "created_at": "2026-12-27T00:00:00+09:00",
+      "direction": "source_to_target",
+      "edge_id": "r-0208db8aa995",
+      "evidence_ids": [],
+      "rationale": "버전이 맞아야 실행된다",
+      "relation_type": "prerequisite_of",
+      "source_id": "c-runtime",
+      "target_id": "c-compatibility"
+    },
+    {
+      "confidence": null,
+      "created_at": "2026-12-27T00:00:00+09:00",
+      "direction": "source_to_target",
+      "edge_id": "r-024044f512f9",
+      "evidence_ids": [],
+      "rationale": "메모리 격리를 이해하려면 메모리를 알아야 한다",
+      "relation_type": "prerequisite_of",
+      "source_id": "c-ram",
+      "target_id": "c-process"
+    },
+    {
+      "confidence": null,
+      "created_at": "2026-12-27T00:00:00+09:00",
+      "direction": "source_to_target",
+      "edge_id": "r-034c46178aca",
+      "evidence_ids": [],
+      "rationale": "브랜치는 커밋을 가리킨다",
+      "relation_type": "prerequisite_of",
+      "source_id": "c-commit",
+      "target_id": "c-branch"
+    },
+    {
+      "confidence": null,
+      "created_at": "2026-12-27T00:00:00+09:00",
+      "direction": "source_to_target",
+      "edge_id": "r-082ea1644faf",
+      "evidence_ids": [],
+      "rationale": "스캔과 비교해야 효과를 이해한다",
+      "relation_type": "prerequisite_of",
+      "source_id": "c-query-execution",
+      "target_id": "c-indexing"
+    },
+    {
+      "confidence": null,
+      "created_at": "2026-12-27T00:00:00+09:00",
+      "direction": "source_to_target",
+      "edge_id": "r-0b872a3bd9a5",
+      "evidence_ids": [],
+      "rationale": "읽을 조각을 고르는 과정이다",
+      "relation_type": "prerequisite_of",
+      "source_id": "c-query-execution",
+      "target_id": "c-partition"
+    },
+    {
+      "confidence": null,
+      "created_at": "2026-12-27T00:00:00+09:00",
+      "direction": "none",
+      "edge_id": "r-0bc10ca11044",
+      "evidence_ids": [],
+      "rationale": "메모리를 나누고 메시지로 통신한다",
+      "relation_type": "analogous_to",
+      "source_id": "c-process",
+      "target_id": "c-web-worker"
+    },
+    {
+      "confidence": null,
+      "created_at": "2026-12-27T00:00:00+09:00",
+      "direction": "source_to_target",
+      "edge_id": "r-0db0ee501990",
+      "evidence_ids": [],
+      "rationale": "미리 만들어 두는 파일이다",
+      "relation_type": "prerequisite_of",
+      "source_id": "c-html",
+      "target_id": "c-static-website"
+    },
+    {
+      "confidence": null,
+      "created_at": "2026-12-27T00:00:00+09:00",
+      "direction": "source_to_target",
+      "edge_id": "r-0e052943ffef",
+      "evidence_ids": [],
+      "rationale": "문서를 전달한다",
+      "relation_type": "transfers",
+      "source_id": "c-http",
+      "target_id": "c-html"
+    },
+    {
+      "confidence": null,
+      "created_at": "2026-12-27T00:00:00+09:00",
+      "direction": "source_to_target",
+      "edge_id": "r-11b0183228fa",
+      "evidence_ids": [],
+      "rationale": "GitHub 저장소에서 동작한다",
+      "relation_type": "prerequisite_of",
+      "source_id": "c-github",
+      "target_id": "c-github-actions"
+    },
+    {
+      "confidence": null,
+      "created_at": "2026-12-27T00:00:00+09:00",
+      "direction": "source_to_target",
+      "edge_id": "r-123ff34f0e07",
+      "evidence_ids": [],
+      "rationale": "화면을 막지 않으려고 쓴다",
+      "relation_type": "uses",
+      "source_id": "c-duckdb-wasm",
+      "target_id": "c-web-worker"
+    },
+    {
+      "confidence": null,
+      "created_at": "2026-12-27T00:00:00+09:00",
+      "direction": "source_to_target",
+      "edge_id": "r-12ee4b726024",
+      "evidence_ids": [],
+      "rationale": "이력을 이루는 기록",
+      "relation_type": "part_of",
+      "source_id": "c-commit",
+      "target_id": "c-repository"
+    },
+    {
+      "confidence": null,
+      "created_at": "2026-12-27T00:00:00+09:00",
+      "direction": "source_to_target",
+      "edge_id": "r-1c80a6b688c6",
+      "evidence_ids": [],
+      "rationale": "브라우저는 대표적인 클라이언트다",
+      "relation_type": "prerequisite_of",
+      "source_id": "c-client",
+      "target_id": "c-browser"
+    },
+    {
+      "confidence": null,
+      "created_at": "2026-12-27T00:00:00+09:00",
+      "direction": "source_to_target",
+      "edge_id": "r-1e7c4052871b",
+      "evidence_ids": [],
+      "rationale": "관계형 데이터를 다룬다",
+      "relation_type": "applies_to",
+      "source_id": "c-sql",
+      "target_id": "c-relational-model"
+    },
+    {
+      "confidence": null,
+      "created_at": "2026-12-27T00:00:00+09:00",
+      "direction": "source_to_target",
+      "edge_id": "r-1eea89dff663",
+      "evidence_ids": [],
+      "rationale": "분석 파일을 두는 흔한 장소",
+      "relation_type": "stores",
+      "source_id": "c-s3",
+      "target_id": "c-parquet"
+    },
+    {
+      "confidence": null,
+      "created_at": "2026-12-27T00:00:00+09:00",
+      "direction": "source_to_target",
+      "edge_id": "r-247f860e5a03",
+      "evidence_ids": [],
+      "rationale": "스레드는 프로세스의 자원을 공유한다",
+      "relation_type": "prerequisite_of",
+      "source_id": "c-process",
+      "target_id": "c-thread"
+    },
+    {
+      "confidence": null,
+      "created_at": "2026-12-27T00:00:00+09:00",
+      "direction": "source_to_target",
+      "edge_id": "r-258a851eae1f",
+      "evidence_ids": [],
+      "rationale": "통합 전에 거치는 검사",
+      "relation_type": "part_of",
+      "source_id": "c-testing",
+      "target_id": "c-ci-cd"
+    },
+    {
+      "confidence": null,
+      "created_at": "2026-12-27T00:00:00+09:00",
+      "direction": "source_to_target",
+      "edge_id": "r-26b98bae29bb",
+      "evidence_ids": [],
+      "rationale": "HTTP 메시지는 IP 네트워크를 통해 전달된다",
+      "relation_type": "prerequisite_of",
+      "source_id": "c-ip",
+      "target_id": "c-http"
+    },
+    {
+      "confidence": null,
+      "created_at": "2026-12-27T00:00:00+09:00",
+      "direction": "source_to_target",
+      "edge_id": "r-297f4fbb1763",
+      "evidence_ids": [],
+      "rationale": "하드웨어 위에서 자원을 관리한다",
+      "relation_type": "runs_on",
+      "source_id": "c-operating-system",
+      "target_id": "c-hardware"
+    },
+    {
+      "confidence": null,
+      "created_at": "2026-12-27T00:00:00+09:00",
+      "direction": "none",
+      "edge_id": "r-2bfd564b6283",
+      "evidence_ids": [],
+      "rationale": "응답하는 쪽과 요청하는 쪽",
+      "relation_type": "contrasts_with",
+      "source_id": "c-client",
+      "target_id": "c-server"
+    },
+    {
+      "confidence": null,
+      "created_at": "2026-12-27T00:00:00+09:00",
+      "direction": "none",
+      "edge_id": "r-2c6eeb141ee1",
+      "evidence_ids": [],
+      "rationale": "도구와 서비스",
+      "relation_type": "contrasts_with",
+      "source_id": "c-git",
+      "target_id": "c-github"
+    },
+    {
+      "confidence": null,
+      "created_at": "2026-12-27T00:00:00+09:00",
+      "direction": "source_to_target",
+      "edge_id": "r-3422dacb5959",
+      "evidence_ids": [],
+      "rationale": "계산을 맡는 핵심 장치",
+      "relation_type": "part_of",
+      "source_id": "c-cpu",
+      "target_id": "c-hardware"
+    },
+    {
+      "confidence": null,
+      "created_at": "2026-12-27T00:00:00+09:00",
+      "direction": "source_to_target",
+      "edge_id": "r-37261fbde956",
+      "evidence_ids": [],
+      "rationale": "브라우저의 런타임에서 실행된다",
+      "relation_type": "runs_on",
+      "source_id": "c-javascript",
+      "target_id": "c-browser"
+    },
+    {
+      "confidence": null,
+      "created_at": "2026-12-27T00:00:00+09:00",
+      "direction": "source_to_target",
+      "edge_id": "r-3d1fc4b0b14c",
+      "evidence_ids": [],
+      "rationale": "GitHub의 호스팅 기능",
+      "relation_type": "part_of",
+      "source_id": "c-github-pages",
+      "target_id": "c-github"
+    },
+    {
+      "confidence": null,
+      "created_at": "2026-12-27T00:00:00+09:00",
+      "direction": "source_to_target",
+      "edge_id": "r-408fa5e18f62",
+      "evidence_ids": [],
+      "rationale": "Git 저장소를 호스팅한다",
+      "relation_type": "uses",
+      "source_id": "c-github",
+      "target_id": "c-git"
+    },
+    {
+      "confidence": null,
+      "created_at": "2026-12-27T00:00:00+09:00",
+      "direction": "source_to_target",
+      "edge_id": "r-46bd38e360b0",
+      "evidence_ids": [],
+      "rationale": "운영체제가 관리하는 대상을 먼저 알아야 한다",
+      "relation_type": "prerequisite_of",
+      "source_id": "c-hardware",
+      "target_id": "c-operating-system"
+    },
+    {
+      "confidence": null,
+      "created_at": "2026-12-27T00:00:00+09:00",
+      "direction": "source_to_target",
+      "edge_id": "r-486b6ca5dc63",
+      "evidence_ids": [],
+      "rationale": "프로세스 안의 실행 흐름",
+      "relation_type": "part_of",
+      "source_id": "c-thread",
+      "target_id": "c-process"
+    },
+    {
+      "confidence": null,
+      "created_at": "2026-12-27T00:00:00+09:00",
+      "direction": "none",
+      "edge_id": "r-54b007855ebb",
+      "evidence_ids": [],
+      "rationale": "휘발성 작업 공간과 영구 보관 공간",
+      "relation_type": "contrasts_with",
+      "source_id": "c-ram",
+      "target_id": "c-storage"
+    },
+    {
+      "confidence": null,
+      "created_at": "2026-12-27T00:00:00+09:00",
+      "direction": "source_to_target",
+      "edge_id": "r-61fc2e735560",
+      "evidence_ids": [],
+      "rationale": "프로세스는 실행 중인 프로그램이다",
+      "relation_type": "prerequisite_of",
+      "source_id": "c-program",
+      "target_id": "c-process"
+    },
+    {
+      "confidence": null,
+      "created_at": "2026-12-27T00:00:00+09:00",
+      "direction": "source_to_target",
+      "edge_id": "r-6239ce59ec40",
+      "evidence_ids": [],
+      "rationale": "별도 스레드에서 실행하는 JavaScript다",
+      "relation_type": "prerequisite_of",
+      "source_id": "c-javascript",
+      "target_id": "c-web-worker"
+    },
+    {
+      "confidence": null,
+      "created_at": "2026-12-27T00:00:00+09:00",
+      "direction": "source_to_target",
+      "edge_id": "r-65f3dd30984f",
+      "evidence_ids": [],
+      "rationale": "AWS의 구현",
+      "relation_type": "is_a",
+      "source_id": "c-s3",
+      "target_id": "c-object-storage"
+    },
+    {
+      "confidence": null,
+      "created_at": "2026-12-27T00:00:00+09:00",
+      "direction": "source_to_target",
+      "edge_id": "r-66854fbd862a",
+      "evidence_ids": [],
+      "rationale": "웹 자원을 요청하는 프로그램",
+      "relation_type": "is_a",
+      "source_id": "c-browser",
+      "target_id": "c-client"
+    },
+    {
+      "confidence": null,
+      "created_at": "2026-12-27T00:00:00+09:00",
+      "direction": "source_to_target",
+      "edge_id": "r-6a7129392a1c",
+      "evidence_ids": [],
+      "rationale": "자동으로 실행할 검사가 필요하다",
+      "relation_type": "prerequisite_of",
+      "source_id": "c-testing",
+      "target_id": "c-ci-cd"
+    },
+    {
+      "confidence": null,
+      "created_at": "2026-12-27T00:00:00+09:00",
+      "direction": "source_to_target",
+      "edge_id": "r-709aef5bb401",
+      "evidence_ids": [],
+      "rationale": "배치 방식의 차이다",
+      "relation_type": "prerequisite_of",
+      "source_id": "c-storage",
+      "target_id": "c-columnar-storage"
+    },
+    {
+      "confidence": null,
+      "created_at": "2026-12-27T00:00:00+09:00",
+      "direction": "none",
+      "edge_id": "r-729144ec75b2",
+      "evidence_ids": [],
+      "rationale": "메모리 처리용과 파일 보관용",
+      "relation_type": "contrasts_with",
+      "source_id": "c-arrow",
+      "target_id": "c-parquet"
+    },
+    {
+      "confidence": null,
+      "created_at": "2026-12-27T00:00:00+09:00",
+      "direction": "source_to_target",
+      "edge_id": "r-73e417abd502",
+      "evidence_ids": [],
+      "rationale": "커밋의 갈래",
+      "relation_type": "part_of",
+      "source_id": "c-branch",
+      "target_id": "c-repository"
+    },
+    {
+      "confidence": null,
+      "created_at": "2026-12-27T00:00:00+09:00",
+      "direction": "source_to_target",
+      "edge_id": "r-77383871d457",
+      "evidence_ids": [],
+      "rationale": "정적 파일만 제공한다",
+      "relation_type": "prerequisite_of",
+      "source_id": "c-static-website",
+      "target_id": "c-github-pages"
+    },
+    {
+      "confidence": null,
+      "created_at": "2026-12-27T00:00:00+09:00",
+      "direction": "source_to_target",
+      "edge_id": "r-78f0b2da345e",
+      "evidence_ids": [],
+      "rationale": "컬럼형 저장을 구현한 파일 형식이다",
+      "relation_type": "prerequisite_of",
+      "source_id": "c-columnar-storage",
+      "target_id": "c-parquet"
+    },
+    {
+      "confidence": null,
+      "created_at": "2026-12-27T00:00:00+09:00",
+      "direction": "source_to_target",
+      "edge_id": "r-7ae9b3a28129",
+      "evidence_ids": [],
+      "rationale": "스레드는 CPU 시간을 배정받는 단위다",
+      "relation_type": "prerequisite_of",
+      "source_id": "c-cpu",
+      "target_id": "c-thread"
+    },
+    {
+      "confidence": null,
+      "created_at": "2026-12-27T00:00:00+09:00",
+      "direction": "source_to_target",
+      "edge_id": "r-7c1c3156c193",
+      "evidence_ids": [],
+      "rationale": "이름을 주소로 바꾼다",
+      "relation_type": "uses",
+      "source_id": "c-browser",
+      "target_id": "c-dns"
+    },
+    {
+      "confidence": null,
+      "created_at": "2026-12-27T00:00:00+09:00",
+      "direction": "source_to_target",
+      "edge_id": "r-7c552093b5e6",
+      "evidence_ids": [],
+      "rationale": "분석용 쿼리 엔진을 포함한다",
+      "relation_type": "prerequisite_of",
+      "source_id": "c-query-engine",
+      "target_id": "c-duckdb"
+    },
+    {
+      "confidence": null,
+      "created_at": "2026-12-27T00:00:00+09:00",
+      "direction": "source_to_target",
+      "edge_id": "r-7f5d2d974cf6",
+      "evidence_ids": [],
+      "rationale": "정적 파일을 보관하고 전달한다",
+      "relation_type": "stores",
+      "source_id": "c-github-pages",
+      "target_id": "c-static-website"
+    },
+    {
+      "confidence": null,
+      "created_at": "2026-12-27T00:00:00+09:00",
+      "direction": "source_to_target",
+      "edge_id": "r-81a1782d1e01",
+      "evidence_ids": [],
+      "rationale": "같은 엔진의 브라우저판이다",
+      "relation_type": "prerequisite_of",
+      "source_id": "c-duckdb",
+      "target_id": "c-duckdb-wasm"
+    },
+    {
+      "confidence": null,
+      "created_at": "2026-12-27T00:00:00+09:00",
+      "direction": "source_to_target",
+      "edge_id": "r-83a85c05fd4d",
+      "evidence_ids": [],
+      "rationale": "스레드를 나누는 이유를 알아야 한다",
+      "relation_type": "prerequisite_of",
+      "source_id": "c-thread",
+      "target_id": "c-web-worker"
+    },
+    {
+      "confidence": null,
+      "created_at": "2026-12-27T00:00:00+09:00",
+      "direction": "source_to_target",
+      "edge_id": "r-8520659e4e75",
+      "evidence_ids": [],
+      "rationale": "미리 만들어 두는 문서",
+      "relation_type": "part_of",
+      "source_id": "c-html",
+      "target_id": "c-static-website"
+    },
+    {
+      "confidence": null,
+      "created_at": "2026-12-27T00:00:00+09:00",
+      "direction": "source_to_target",
+      "edge_id": "r-852a86de50ae",
+      "evidence_ids": [],
+      "rationale": "열 단위로 저장한다",
+      "relation_type": "uses",
+      "source_id": "c-parquet",
+      "target_id": "c-columnar-storage"
+    },
+    {
+      "confidence": null,
+      "created_at": "2026-12-27T00:00:00+09:00",
+      "direction": "source_to_target",
+      "edge_id": "r-865b4c91103c",
+      "evidence_ids": [],
+      "rationale": "질의 언어로 SQL을 쓴다",
+      "relation_type": "uses",
+      "source_id": "c-duckdb",
+      "target_id": "c-sql"
+    },
+    {
+      "confidence": null,
+      "created_at": "2026-12-27T00:00:00+09:00",
+      "direction": "source_to_target",
+      "edge_id": "r-89e2bda3c8d6",
+      "evidence_ids": [],
+      "rationale": "실행 중 데이터를 두는 장치",
+      "relation_type": "part_of",
+      "source_id": "c-ram",
+      "target_id": "c-hardware"
+    },
+    {
+      "confidence": null,
+      "created_at": "2026-12-27T00:00:00+09:00",
+      "direction": "source_to_target",
+      "edge_id": "r-8f6ddfa5181f",
+      "evidence_ids": [],
+      "rationale": "버킷과 객체의 접근을 제한한다",
+      "relation_type": "applies_to",
+      "source_id": "c-permissions",
+      "target_id": "c-s3"
+    },
+    {
+      "confidence": null,
+      "created_at": "2026-12-27T00:00:00+09:00",
+      "direction": "source_to_target",
+      "edge_id": "r-94ad67fa632d",
+      "evidence_ids": [],
+      "rationale": "API 응답을 전달한다",
+      "relation_type": "transfers",
+      "source_id": "c-http",
+      "target_id": "c-json"
+    },
+    {
+      "confidence": null,
+      "created_at": "2026-12-27T00:00:00+09:00",
+      "direction": "source_to_target",
+      "edge_id": "r-978a4af71fad",
+      "evidence_ids": [],
+      "rationale": "작업을 실행하는 주체다",
+      "relation_type": "prerequisite_of",
+      "source_id": "c-github-actions",
+      "target_id": "c-runner"
+    },
+    {
+      "confidence": null,
+      "created_at": "2026-12-27T00:00:00+09:00",
+      "direction": "source_to_target",
+      "edge_id": "r-98d7cc666918",
+      "evidence_ids": [],
+      "rationale": "질의를 맡는 구성 요소",
+      "relation_type": "part_of",
+      "source_id": "c-query-engine",
+      "target_id": "c-dbms"
+    },
+    {
+      "confidence": null,
+      "created_at": "2026-12-27T00:00:00+09:00",
+      "direction": "source_to_target",
+      "edge_id": "r-9c9b1e50450a",
+      "evidence_ids": [],
+      "rationale": "브라우저가 해석하는 문서다",
+      "relation_type": "prerequisite_of",
+      "source_id": "c-browser",
+      "target_id": "c-html"
+    },
+    {
+      "confidence": null,
+      "created_at": "2026-12-27T00:00:00+09:00",
+      "direction": "source_to_target",
+      "edge_id": "r-9cbcb1f184b4",
+      "evidence_ids": [],
+      "rationale": "읽기 비용을 알아야 인덱스의 이유가 보인다",
+      "relation_type": "prerequisite_of",
+      "source_id": "c-storage",
+      "target_id": "c-indexing"
+    },
+    {
+      "confidence": null,
+      "created_at": "2026-12-27T00:00:00+09:00",
+      "direction": "source_to_target",
+      "edge_id": "r-9d739d85d64a",
+      "evidence_ids": [],
+      "rationale": "저장소에 기록을 남긴다",
+      "relation_type": "prerequisite_of",
+      "source_id": "c-repository",
+      "target_id": "c-commit"
+    },
+    {
+      "confidence": null,
+      "created_at": "2026-12-27T00:00:00+09:00",
+      "direction": "source_to_target",
+      "edge_id": "r-9ec7324e19ac",
+      "evidence_ids": [],
+      "rationale": "웹 API는 HTTP로 호출한다",
+      "relation_type": "prerequisite_of",
+      "source_id": "c-http",
+      "target_id": "c-api"
+    },
+    {
+      "confidence": null,
+      "created_at": "2026-12-27T00:00:00+09:00",
+      "direction": "source_to_target",
+      "edge_id": "r-a14260f670b6",
+      "evidence_ids": [],
+      "rationale": "결과를 Arrow로 주고받을 수 있다",
+      "relation_type": "uses",
+      "source_id": "c-duckdb",
+      "target_id": "c-arrow"
+    },
+    {
+      "confidence": null,
+      "created_at": "2026-12-27T00:00:00+09:00",
+      "direction": "source_to_target",
+      "edge_id": "r-a1ad61095581",
+      "evidence_ids": [],
+      "rationale": "서버도 운영체제 위의 프로그램이다",
+      "relation_type": "prerequisite_of",
+      "source_id": "c-operating-system",
+      "target_id": "c-server"
+    },
+    {
+      "confidence": null,
+      "created_at": "2026-12-27T00:00:00+09:00",
+      "direction": "source_to_target",
+      "edge_id": "r-a1e55545fe18",
+      "evidence_ids": [],
+      "rationale": "데이터를 주고받는 흔한 형식",
+      "relation_type": "uses",
+      "source_id": "c-api",
+      "target_id": "c-json"
+    },
+    {
+      "confidence": null,
+      "created_at": "2026-12-27T00:00:00+09:00",
+      "direction": "source_to_target",
+      "edge_id": "r-a2363933fdb3",
+      "evidence_ids": [],
+      "rationale": "실행 환경을 이해해야 한다",
+      "relation_type": "prerequisite_of",
+      "source_id": "c-runtime",
+      "target_id": "c-webassembly"
+    },
+    {
+      "confidence": null,
+      "created_at": "2026-12-27T00:00:00+09:00",
+      "direction": "none",
+      "edge_id": "r-a2bc35010421",
+      "evidence_ids": [],
+      "rationale": "자료형과 통계가 있는 이진 형식과 단순 텍스트",
+      "relation_type": "contrasts_with",
+      "source_id": "c-csv",
+      "target_id": "c-parquet"
+    },
+    {
+      "confidence": null,
+      "created_at": "2026-12-27T00:00:00+09:00",
+      "direction": "source_to_target",
+      "edge_id": "r-a32c1862243c",
+      "evidence_ids": [],
+      "rationale": "단순 형식의 한계를 알면 이유가 보인다",
+      "relation_type": "prerequisite_of",
+      "source_id": "c-csv",
+      "target_id": "c-parquet"
+    },
+    {
+      "confidence": null,
+      "created_at": "2026-12-27T00:00:00+09:00",
+      "direction": "source_to_target",
+      "edge_id": "r-a472c8f1fbb5",
+      "evidence_ids": [],
+      "rationale": "런타임은 프로그램을 실행하는 환경이다",
+      "relation_type": "prerequisite_of",
+      "source_id": "c-program",
+      "target_id": "c-runtime"
+    },
+    {
+      "confidence": null,
+      "created_at": "2026-12-27T00:00:00+09:00",
+      "direction": "source_to_target",
+      "edge_id": "r-a5bda8166402",
+      "evidence_ids": [],
+      "rationale": "데이터를 표현하는 모델 중 하나다",
+      "relation_type": "prerequisite_of",
+      "source_id": "c-database",
+      "target_id": "c-relational-model"
+    },
+    {
+      "confidence": null,
+      "created_at": "2026-12-27T00:00:00+09:00",
+      "direction": "source_to_target",
+      "edge_id": "r-a8803d43d453",
+      "evidence_ids": [],
+      "rationale": "CI/CD를 구현하는 도구다",
+      "relation_type": "prerequisite_of",
+      "source_id": "c-ci-cd",
+      "target_id": "c-github-actions"
+    },
+    {
+      "confidence": null,
+      "created_at": "2026-12-27T00:00:00+09:00",
+      "direction": "source_to_target",
+      "edge_id": "r-a89fe353ee4d",
+      "evidence_ids": [],
+      "rationale": "오브젝트 스토리지의 대표 구현이다",
+      "relation_type": "prerequisite_of",
+      "source_id": "c-object-storage",
+      "target_id": "c-s3"
+    },
+    {
+      "confidence": null,
+      "created_at": "2026-12-27T00:00:00+09:00",
+      "direction": "source_to_target",
+      "edge_id": "r-aac532cad7de",
+      "evidence_ids": [],
+      "rationale": "HTTP API로 접근한다",
+      "relation_type": "prerequisite_of",
+      "source_id": "c-http",
+      "target_id": "c-s3"
+    },
+    {
+      "confidence": null,
+      "created_at": "2026-12-27T00:00:00+09:00",
+      "direction": "source_to_target",
+      "edge_id": "r-abdc13621dc1",
+      "evidence_ids": [],
+      "rationale": "운영체제 기능을 대신 요청한다",
+      "relation_type": "runs_on",
+      "source_id": "c-runtime",
+      "target_id": "c-operating-system"
+    },
+    {
+      "confidence": null,
+      "created_at": "2026-12-27T00:00:00+09:00",
+      "direction": "none",
+      "edge_id": "r-ad2d273105cf",
+      "evidence_ids": [],
+      "rationale": "큰 대상을 훑지 않고 단계적으로 좁혀 찾는다",
+      "relation_type": "analogous_to",
+      "source_id": "c-dns",
+      "target_id": "c-indexing"
+    },
+    {
+      "confidence": null,
+      "created_at": "2026-12-27T00:00:00+09:00",
+      "direction": "source_to_target",
+      "edge_id": "r-b0ff693912ea",
+      "evidence_ids": [],
+      "rationale": "저장소는 Git이 이력을 담는 단위다",
+      "relation_type": "prerequisite_of",
+      "source_id": "c-git",
+      "target_id": "c-repository"
+    },
+    {
+      "confidence": null,
+      "created_at": "2026-12-27T00:00:00+09:00",
+      "direction": "source_to_target",
+      "edge_id": "r-b3cf30b062bd",
+      "evidence_ids": [],
+      "rationale": "브라우저용으로 컴파일한 것",
+      "relation_type": "is_a",
+      "source_id": "c-duckdb-wasm",
+      "target_id": "c-duckdb"
+    },
+    {
+      "confidence": null,
+      "created_at": "2026-12-27T00:00:00+09:00",
+      "direction": "source_to_target",
+      "edge_id": "r-b4725266d4c2",
+      "evidence_ids": [],
+      "rationale": "객체 단위 저장 방식",
+      "relation_type": "is_a",
+      "source_id": "c-object-storage",
+      "target_id": "c-storage"
+    },
+    {
+      "confidence": null,
+      "created_at": "2026-12-27T00:00:00+09:00",
+      "direction": "source_to_target",
+      "edge_id": "r-ba9240106238",
+      "evidence_ids": [],
+      "rationale": "컬럼형 배치를 메모리에 적용했다",
+      "relation_type": "prerequisite_of",
+      "source_id": "c-columnar-storage",
+      "target_id": "c-arrow"
+    },
+    {
+      "confidence": null,
+      "created_at": "2026-12-27T00:00:00+09:00",
+      "direction": "source_to_target",
+      "edge_id": "r-be74ae79d6ae",
+      "evidence_ids": [],
+      "rationale": "SQL은 관계를 대상으로 한다",
+      "relation_type": "prerequisite_of",
+      "source_id": "c-relational-model",
+      "target_id": "c-sql"
+    },
+    {
+      "confidence": null,
+      "created_at": "2026-12-27T00:00:00+09:00",
+      "direction": "source_to_target",
+      "edge_id": "r-c010eb77a47a",
+      "evidence_ids": [],
+      "rationale": "저장 방식의 한 갈래다",
+      "relation_type": "prerequisite_of",
+      "source_id": "c-storage",
+      "target_id": "c-object-storage"
+    },
+    {
+      "confidence": null,
+      "created_at": "2026-12-27T00:00:00+09:00",
+      "direction": "source_to_target",
+      "edge_id": "r-c0cc2a232b6b",
+      "evidence_ids": [],
+      "rationale": "실행 중인 프로세스의 코드와 데이터를 담는다",
+      "relation_type": "stores",
+      "source_id": "c-ram",
+      "target_id": "c-process"
+    },
+    {
+      "confidence": null,
+      "created_at": "2026-12-27T00:00:00+09:00",
+      "direction": "source_to_target",
+      "edge_id": "r-c279e63e08a4",
+      "evidence_ids": [],
+      "rationale": "보통 Worker에서 실행한다",
+      "relation_type": "prerequisite_of",
+      "source_id": "c-web-worker",
+      "target_id": "c-duckdb-wasm"
+    },
+    {
+      "confidence": null,
+      "created_at": "2026-12-27T00:00:00+09:00",
+      "direction": "source_to_target",
+      "edge_id": "r-c3d1bf89074a",
+      "evidence_ids": [],
+      "rationale": "동작을 붙일 구조가 필요하다",
+      "relation_type": "prerequisite_of",
+      "source_id": "c-html",
+      "target_id": "c-javascript"
+    },
+    {
+      "confidence": null,
+      "created_at": "2026-12-27T00:00:00+09:00",
+      "direction": "source_to_target",
+      "edge_id": "r-c5cf05a3e312",
+      "evidence_ids": [],
+      "rationale": "엔진은 질의를 해석한다",
+      "relation_type": "prerequisite_of",
+      "source_id": "c-sql",
+      "target_id": "c-query-engine"
+    },
+    {
+      "confidence": null,
+      "created_at": "2026-12-27T00:00:00+09:00",
+      "direction": "source_to_target",
+      "edge_id": "r-c8221dce0375",
+      "evidence_ids": [],
+      "rationale": "둘은 API로 이어진다",
+      "relation_type": "prerequisite_of",
+      "source_id": "c-api",
+      "target_id": "c-frontend-backend"
+    },
+    {
+      "confidence": null,
+      "created_at": "2026-12-27T00:00:00+09:00",
+      "direction": "source_to_target",
+      "edge_id": "r-c858121542cc",
+      "evidence_ids": [],
+      "rationale": "구조에 표현을 입힌다",
+      "relation_type": "applies_to",
+      "source_id": "c-css",
+      "target_id": "c-html"
+    },
+    {
+      "confidence": null,
+      "created_at": "2026-12-27T00:00:00+09:00",
+      "direction": "source_to_target",
+      "edge_id": "r-ca5cac954883",
+      "evidence_ids": [],
+      "rationale": "컴파일 대상 형식",
+      "relation_type": "uses",
+      "source_id": "c-duckdb-wasm",
+      "target_id": "c-webassembly"
+    },
+    {
+      "confidence": null,
+      "created_at": "2026-12-27T00:00:00+09:00",
+      "direction": "source_to_target",
+      "edge_id": "r-cd5f3f7d057b",
+      "evidence_ids": [],
+      "rationale": "운영체제가 만들고 전환한다",
+      "relation_type": "runs_on",
+      "source_id": "c-process",
+      "target_id": "c-operating-system"
+    },
+    {
+      "confidence": null,
+      "created_at": "2026-12-27T00:00:00+09:00",
+      "direction": "source_to_target",
+      "edge_id": "r-ce307e1d7e97",
+      "evidence_ids": [],
+      "rationale": "요청하는 쪽과 응답하는 쪽을 알아야 한다",
+      "relation_type": "prerequisite_of",
+      "source_id": "c-client",
+      "target_id": "c-http"
+    },
+    {
+      "confidence": null,
+      "created_at": "2026-12-27T00:00:00+09:00",
+      "direction": "source_to_target",
+      "edge_id": "r-cfd2807f9468",
+      "evidence_ids": [],
+      "rationale": "브라우저가 실행 환경을 제공한다",
+      "relation_type": "runs_on",
+      "source_id": "c-webassembly",
+      "target_id": "c-browser"
+    },
+    {
+      "confidence": null,
+      "created_at": "2026-12-27T00:00:00+09:00",
+      "direction": "source_to_target",
+      "edge_id": "r-d279d1fc8a49",
+      "evidence_ids": [],
+      "rationale": "실행 환경의 버전이 결과를 바꾼다",
+      "relation_type": "applies_to",
+      "source_id": "c-compatibility",
+      "target_id": "c-runner"
+    },
+    {
+      "confidence": null,
+      "created_at": "2026-12-27T00:00:00+09:00",
+      "direction": "source_to_target",
+      "edge_id": "r-d2f46b3f5372",
+      "evidence_ids": [],
+      "rationale": "엔진이 고른 계획을 실행한다",
+      "relation_type": "prerequisite_of",
+      "source_id": "c-query-engine",
+      "target_id": "c-query-execution"
+    },
+    {
+      "confidence": null,
+      "created_at": "2026-12-27T00:00:00+09:00",
+      "direction": "source_to_target",
+      "edge_id": "r-d49be2810e11",
+      "evidence_ids": [],
+      "rationale": "내장형 분석 DBMS",
+      "relation_type": "is_a",
+      "source_id": "c-duckdb",
+      "target_id": "c-dbms"
+    },
+    {
+      "confidence": null,
+      "created_at": "2026-12-27T00:00:00+09:00",
+      "direction": "source_to_target",
+      "edge_id": "r-d6c374b8a6ae",
+      "evidence_ids": [],
+      "rationale": "관리 대상이 데이터베이스다",
+      "relation_type": "prerequisite_of",
+      "source_id": "c-database",
+      "target_id": "c-dbms"
+    },
+    {
+      "confidence": null,
+      "created_at": "2026-12-27T00:00:00+09:00",
+      "direction": "source_to_target",
+      "edge_id": "r-dca599c7d310",
+      "evidence_ids": [],
+      "rationale": "파일을 바로 읽어 질의한다",
+      "relation_type": "uses",
+      "source_id": "c-duckdb",
+      "target_id": "c-parquet"
+    },
+    {
+      "confidence": null,
+      "created_at": "2026-12-27T00:00:00+09:00",
+      "direction": "source_to_target",
+      "edge_id": "r-e1f64eba78b7",
+      "evidence_ids": [],
+      "rationale": "엔진을 브라우저에서 실행하는 방법이다",
+      "relation_type": "prerequisite_of",
+      "source_id": "c-webassembly",
+      "target_id": "c-duckdb-wasm"
+    },
+    {
+      "confidence": null,
+      "created_at": "2026-12-27T00:00:00+09:00",
+      "direction": "source_to_target",
+      "edge_id": "r-e39f461a183c",
+      "evidence_ids": [],
+      "rationale": "메모리에서 열 단위로 배치한다",
+      "relation_type": "uses",
+      "source_id": "c-arrow",
+      "target_id": "c-columnar-storage"
+    },
+    {
+      "confidence": null,
+      "created_at": "2026-12-27T00:00:00+09:00",
+      "direction": "source_to_target",
+      "edge_id": "r-e3f4f40c03a7",
+      "evidence_ids": [],
+      "rationale": "데이터를 영구 보관한다",
+      "relation_type": "stores",
+      "source_id": "c-storage",
+      "target_id": "c-database"
+    },
+    {
+      "confidence": null,
+      "created_at": "2026-12-27T00:00:00+09:00",
+      "direction": "none",
+      "edge_id": "r-e4b6c0e87c48",
+      "evidence_ids": [],
+      "rationale": "행 위치를 찾기와 조각을 건너뛰기",
+      "relation_type": "contrasts_with",
+      "source_id": "c-indexing",
+      "target_id": "c-partition"
+    },
+    {
+      "confidence": null,
+      "created_at": "2026-12-27T00:00:00+09:00",
+      "direction": "source_to_target",
+      "edge_id": "r-e73d99cd3b1a",
+      "evidence_ids": [],
+      "rationale": "GitHub가 제공하는 구현",
+      "relation_type": "is_a",
+      "source_id": "c-github-actions",
+      "target_id": "c-ci-cd"
+    },
+    {
+      "confidence": null,
+      "created_at": "2026-12-27T00:00:00+09:00",
+      "direction": "source_to_target",
+      "edge_id": "r-e74141497c7e",
+      "evidence_ids": [],
+      "rationale": "데이터가 어디에 놓이는지 알아야 한다",
+      "relation_type": "prerequisite_of",
+      "source_id": "c-storage",
+      "target_id": "c-database"
+    },
+    {
+      "confidence": null,
+      "created_at": "2026-12-27T00:00:00+09:00",
+      "direction": "source_to_target",
+      "edge_id": "r-eb855967929c",
+      "evidence_ids": [],
+      "rationale": "분석 파일을 두는 흔한 장소",
+      "relation_type": "stores",
+      "source_id": "c-object-storage",
+      "target_id": "c-parquet"
+    },
+    {
+      "confidence": null,
+      "created_at": "2026-12-27T00:00:00+09:00",
+      "direction": "source_to_target",
+      "edge_id": "r-eb9b06c0c2cb",
+      "evidence_ids": [],
+      "rationale": "스타일을 입힐 구조가 필요하다",
+      "relation_type": "prerequisite_of",
+      "source_id": "c-html",
+      "target_id": "c-css"
+    },
+    {
+      "confidence": null,
+      "created_at": "2026-12-27T00:00:00+09:00",
+      "direction": "source_to_target",
+      "edge_id": "r-ec3e5e630b65",
+      "evidence_ids": [],
+      "rationale": "계획을 결과로 바꾸는 단계",
+      "relation_type": "part_of",
+      "source_id": "c-query-execution",
+      "target_id": "c-query-engine"
+    },
+    {
+      "confidence": null,
+      "created_at": "2026-12-27T00:00:00+09:00",
+      "direction": "source_to_target",
+      "edge_id": "r-ec50b1c98e5e",
+      "evidence_ids": [],
+      "rationale": "runner에서 작업이 실행된다",
+      "relation_type": "runs_on",
+      "source_id": "c-github-actions",
+      "target_id": "c-runner"
+    },
+    {
+      "confidence": null,
+      "created_at": "2026-12-27T00:00:00+09:00",
+      "direction": "source_to_target",
+      "edge_id": "r-edc5e32c670a",
+      "evidence_ids": [],
+      "rationale": "워크플로 토큰의 범위를 제한한다",
+      "relation_type": "applies_to",
+      "source_id": "c-permissions",
+      "target_id": "c-github-actions"
+    },
+    {
+      "confidence": null,
+      "created_at": "2026-12-27T00:00:00+09:00",
+      "direction": "source_to_target",
+      "edge_id": "r-ef1c6b77199c",
+      "evidence_ids": [],
+      "rationale": "저장소를 호스팅하는 서비스다",
+      "relation_type": "prerequisite_of",
+      "source_id": "c-repository",
+      "target_id": "c-github"
+    },
+    {
+      "confidence": null,
+      "created_at": "2026-12-27T00:00:00+09:00",
+      "direction": "source_to_target",
+      "edge_id": "r-f13992cd6553",
+      "evidence_ids": [],
+      "rationale": "브라우저가 제공하는 스레드다",
+      "relation_type": "runs_on",
+      "source_id": "c-web-worker",
+      "target_id": "c-browser"
+    },
+    {
+      "confidence": null,
+      "created_at": "2026-12-27T00:00:00+09:00",
+      "direction": "source_to_target",
+      "edge_id": "r-f2345fe53a1e",
+      "evidence_ids": [],
+      "rationale": "저장소의 결과물을 공개한다",
+      "relation_type": "prerequisite_of",
+      "source_id": "c-github",
+      "target_id": "c-github-pages"
+    },
+    {
+      "confidence": null,
+      "created_at": "2026-12-27T00:00:00+09:00",
+      "direction": "source_to_target",
+      "edge_id": "r-f3c316680ea7",
+      "evidence_ids": [],
+      "rationale": "요청을 받는 쪽과 함께 이해한다",
+      "relation_type": "prerequisite_of",
+      "source_id": "c-server",
+      "target_id": "c-client"
+    },
+    {
+      "confidence": null,
+      "created_at": "2026-12-27T00:00:00+09:00",
+      "direction": "source_to_target",
+      "edge_id": "r-f594ba72f280",
+      "evidence_ids": [],
+      "rationale": "이름을 바꾼 결과가 IP 주소다",
+      "relation_type": "prerequisite_of",
+      "source_id": "c-ip",
+      "target_id": "c-dns"
+    },
+    {
+      "confidence": null,
+      "created_at": "2026-12-27T00:00:00+09:00",
+      "direction": "none",
+      "edge_id": "r-f9721a3b1532",
+      "evidence_ids": [],
+      "rationale": "정적인 파일과 동적인 실행 상태",
+      "relation_type": "contrasts_with",
+      "source_id": "c-process",
+      "target_id": "c-program"
+    },
+    {
+      "confidence": null,
+      "created_at": "2026-12-27T00:00:00+09:00",
+      "direction": "none",
+      "edge_id": "r-fee7cc215632",
+      "evidence_ids": [],
+      "rationale": "중첩 구조와 평평한 표",
+      "relation_type": "contrasts_with",
+      "source_id": "c-csv",
+      "target_id": "c-json"
+    }
+  ],
+  "relation_types": {
+    "is_a": {
+      "ko": "일종이다",
+      "meaning": "{s}은(는) {t}의 한 종류다",
+      "symmetric": false
+    },
+    "part_of": {
+      "ko": "일부다",
+      "meaning": "{s}은(는) {t}의 구성 요소다",
+      "symmetric": false
+    },
+    "prerequisite_of": {
+      "ko": "선수 지식이다",
+      "meaning": "{t}을(를) 배우기 전에 {s}을(를) 알아야 한다",
+      "symmetric": false
+    },
+    "uses": {
+      "ko": "사용한다",
+      "meaning": "{s}이(가) {t}을(를) 사용한다",
+      "symmetric": false
+    },
+    "runs_on": {
+      "ko": "위에서 실행된다",
+      "meaning": "{s}이(가) {t} 위에서 실행된다",
+      "symmetric": false
+    },
+    "stores": {
+      "ko": "저장한다",
+      "meaning": "{s}이(가) {t}을(를) 저장한다",
+      "symmetric": false
+    },
+    "transfers": {
+      "ko": "전송한다",
+      "meaning": "{s}이(가) {t}을(를) 전송한다",
+      "symmetric": false
+    },
+    "applies_to": {
+      "ko": "적용된다",
+      "meaning": "{s}이(가) {t}에 적용된다",
+      "symmetric": false
+    },
+    "corrects": {
+      "ko": "바로잡는다",
+      "meaning": "{s}이(가) {t}에 관한 오해를 바로잡는다",
+      "symmetric": false
+    },
+    "contrasts_with": {
+      "ko": "대비된다",
+      "meaning": "{s}과(와) {t}은(는) 대비된다",
+      "symmetric": true
+    },
+    "analogous_to": {
+      "ko": "유사하다",
+      "meaning": "{s}과(와) {t}은(는) 구조가 닮았다",
+      "symmetric": true
+    },
+    "related_to": {
+      "ko": "관련된다",
+      "meaning": "{s}과(와) {t}은(는) 관련된다",
+      "symmetric": true
+    }
+  }
+}

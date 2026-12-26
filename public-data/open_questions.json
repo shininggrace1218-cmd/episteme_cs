@@ -1,0 +1,7 @@
+{
+  "schema_version": "1.0",
+  "data_revision": "pub-dcf46b398f34",
+  "generated_at": "2026-12-27T05:56:51+09:00",
+  "assessment_note": "모든 이해도는 AI가 대화와 산출물을 근거로 추정한 값이다. 공인 자격, 심리 측정, 채용 적합도가 아니다. null은 0점이 아니라 미확인이다.",
+  "questions": []
+}

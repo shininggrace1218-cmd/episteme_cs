@@ -1,0 +1,26 @@
+{% extends "base.html" %}{% import "macros.html" as m with context %}
+{% block bodyclass %}home{% endblock %}
+{% block main %}
+<section class="hero">
+  <div class="hero-text">
+    <h1>A mind in<br>the making.</h1>
+    <p class="lead">무엇을 배우고, 어디서 틀리고, 어떻게 고쳐 갔는지 남기는 공개 기록입니다.</p>
+    <p>{% if assessed %}공개한 개념 {{ pub.concepts|length }}개 가운데 {{ assessed|length }}개를 검증했습니다. 색이 깊을수록 근거로 확인된 이해가 깊습니다.{% else %}개념 {{ pub.concepts|length }}개의 위치는 잡았지만 아직 검증한 곳은 없습니다. 학습이 쌓이면 빈 원이 차례로 채워집니다.{% endif %}</p>
+    <p class="acts"><a class="btn" href="{{ root }}atlas/">지식 지도 열기</a> <a href="{{ root }}data/">데이터로 읽기</a></p>
+  </div>
+  <div class="hero-map" data-atlas="hero"><canvas aria-hidden="true"></canvas><noscript>지도를 보려면 JavaScript가 필요합니다. <a href="{{ root }}tree/">지식 트리</a>에서 같은 내용을 볼 수 있습니다.</noscript></div>
+  {{ m.legend() }}
+</section>
+<div class="wrap two">
+  <section><h2>최근 성장 기록</h2>
+  {% if pub.growth %}<ul class="entries">{% for g in pub.growth[:3] %}<li><a href="{{ root }}{{ g.url }}"><strong>{{ g.title }}</strong></a><p>{{ g.excerpt }}</p><p class="sub">{{ g.date|day }}, {{ GROWTH[g.kind] }}</p></li>{% endfor %}</ul><p><a href="{{ root }}journal/">성장 기록 모두 보기</a></p>
+  {% else %}<p class="empty">아직 공개한 글이 없습니다. 학습 기록을 검토하고 승인하면 여기에 나타납니다.</p>{% endif %}</section>
+  <section><h2>최근 검증한 개념</h2>
+  {% if recent %}<ul class="rows">{% for c in recent %}<li>{{ m.concept_link(c.id, root) }}<span class="val">{{ c.assessment|score_short }}</span><time>{{ c.assessment.last_verified|day }}</time></li>{% endfor %}</ul>
+  {% else %}<p class="empty">아직 검증한 개념이 없습니다. 질문을 하거나 설명을 읽은 것만으로는 검증으로 치지 않습니다.</p>{% endif %}</section>
+</div>
+<section class="wrap"><h2>지식 영역</h2>
+<ul class="fields">{% for d, ids in domains.items() %}<li><h3><a href="{{ root }}library/{{ d }}/">{{ domain_name(d) }}</a></h3><p class="sub">개념 {{ ids|length }}개, 검증 {{ ids|select('in', pub.points)|list|length }}개</p><p class="dots">{% for c in ids %}<a href="{{ root }}{{ pub.concepts[c].url }}" title="{{ pub.concepts[c].title }}" aria-label="{{ pub.concepts[c].title }}">{{ glyph(pub.concepts[c].state, pub.concepts[c].assessment.coverage or 0, pub.concepts[c].review, 22, false) }}</a>{% endfor %}</p></li>{% endfor %}</ul>
+</section>
+{% endblock %}
+{% block scripts %}<script src="{{ root }}assets/vendor/d3-force.bundle.js?v={{ asset_v }}" defer></script><script src="{{ root }}assets/js/model.js?v={{ asset_v }}" defer></script><script src="{{ root }}assets/js/atlas.js?v={{ asset_v }}" defer></script>{% endblock %}

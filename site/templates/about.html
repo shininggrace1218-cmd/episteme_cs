@@ -1,0 +1,12 @@
+{% extends "base.html" %}{% import "macros.html" as m with context %}
+{% block main %}
+<div class="wrap narrow cv"><h1>소개</h1>
+{% set p = pub.profile.profile %}
+{% if pub.profile.published %}{% if p.get('intro') %}<p class="lead">{{ p.intro.value }}</p>{% endif %}
+{% for k, l in PROFILE.items() if k != 'intro' and p.get(k) %}<section><h2>{{ l }}</h2><ul>{% for i in p[k] %}<li>{{ i.value }} <span class="sub">({{ {'user_stated':'본인이 말함','observed':'학습 중 관찰됨','ai_inferred':'AI 추정'}.get(i.basis, '근거 미상') }})</span></li>{% endfor %}</ul></section>{% endfor %}
+{% else %}<p class="lead">EPISTEME는 한 사람의 지식이 자라는 과정을 근거와 함께 남기는 기록입니다.</p><p class="empty">개인 소개는 아직 공개하지 않았습니다.</p>{% endif %}
+<section><h2>검증된 역량</h2>{% if pub.competencies %}<ul class="evidence">{% for k in pub.competencies %}<li><h3>{{ k.name }}{% if k.name_en %} <small lang="en">{{ k.name_en }}</small>{% endif %}</h3><p>{{ k.description or '' }}</p><p class="sub"><span class="tag{{ ' cert' if k.basis == 'external_certification' }}">{{ BASIS[k.basis] }}</span> {{ ASSIST[k.independence] }}{% if k.last_verified_at %}, {{ k.last_verified_at|day }} 확인{% endif %}, 공개 근거 {{ k.evidence_ids|length }}개</p></li>{% endfor %}</ul>{% else %}<p class="empty">아직 공개한 역량이 없습니다.</p>{% endif %}</section>
+<section><h2>확인된 개념</h2>{% if assessed %}<ul class="rows">{% for c in assessed|sort(attribute='assessment.level', reverse=true) %}<li>{{ m.concept_link(c.id, root) }}<span class="val">{{ c.assessment.level }} {{ LEVELS[c.assessment.level] }}</span><time>{{ c.assessment.last_verified|day }}</time></li>{% endfor %}</ul>{% else %}<p class="empty">아직 검증한 개념이 없습니다.</p>{% endif %}</section>
+{% if pub.projects %}<section><h2>프로젝트</h2><ul>{% for p in pub.projects %}<li><a href="{{ root }}projects/#{{ p.project_id }}">{{ p.name }}</a> <span class="sub">{{ ASSIST[p.ai_assistance] }}</span></li>{% endfor %}</ul></section>{% endif %}
+<section><h2>이 기록을 읽는 법</h2><p>점수는 AI가 대화와 산출물을 보고 추정한 값입니다. 자격증이나 시험 점수가 아닙니다. 외부 기관이 확인한 근거는 '외부 인증'이라고 따로 표시합니다. 자세한 계산 방법은 <a href="{{ root }}data/#method">데이터와 평가 방법</a>에 있습니다.</p><p class="noprint"><button type="button" class="btn" data-print>한 장으로 인쇄</button></p></section></div>
+{% endblock %}

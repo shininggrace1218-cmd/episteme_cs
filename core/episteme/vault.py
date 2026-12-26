@@ -14,8 +14,8 @@ from .state import DOMAINS, EVENT_TYPES, KNOWLEDGE, NOTES_STATE, RELATIONS, Stat
 from .util import EpistemeError, day, dump_json, filename, make_id, now_iso, sha, slugify
 
 HOME = "vault/00_HOME"
-STATE_COLOR = {"unknown": 0x8A94A0, "misconception": 0xC2413B, "learning": 0xC98A00, "understood": 0x2F6FDE, "applied": 0x0E8F7E, "mastered": 0x6C3FC5}
-CANVAS_COLOR = {"misconception": "1", "learning": "3", "understood": "5", "applied": "4", "mastered": "6"}
+STATE_COLOR = {"unknown": 0x9AA7B2, "misconception": 0xC23B22, "learning": 0x7AB6DC, "understood": 0x4796CC, "applied": 0x1D6AA5, "mastered": 0x0C3A66}  # 깊을수록 짙은 색: 웹 지도와 같은 체계
+CANVAS_COLOR = {k: f"#{v:06X}" for k, v in STATE_COLOR.items() if k != "unknown"}
 SEED_AT = "2026-12-27T00:00:00+09:00"  # 어느 PC에서 초기화해도 공개 내용이 같도록 고정
 GUIDE = "<!-- 이 노트의 모든 구역은 직접 고쳐도 됩니다. 고친 구역은 AI가 덮어쓰지 않습니다. 맨 아래 '학습 상태와 연결'만 자동으로 다시 만들어집니다. -->"
 
@@ -503,7 +503,7 @@ views:
 
 
 def graph_settings() -> str:
-    groups = [{"query": "tag:#review/needed", "color": {"a": 1, "rgb": 0xE0569B}}] + [{"query": f"tag:#state/{k}", "color": {"a": 1, "rgb": v}} for k, v in STATE_COLOR.items()]
+    groups = [{"query": "tag:#review/needed", "color": {"a": 1, "rgb": 0xB01E6E}}] + [{"query": f"tag:#state/{k}", "color": {"a": 1, "rgb": v}} for k, v in STATE_COLOR.items()]
     return dump_json({"search": "path:01_KNOWLEDGE", "showTags": False, "showAttachments": False, "hideUnresolved": True, "showOrphans": True, "colorGroups": groups, "showArrow": True, "textFadeMultiplier": -0.5, "nodeSizeMultiplier": 1.2})
 
 

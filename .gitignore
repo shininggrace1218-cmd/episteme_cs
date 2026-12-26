@@ -19,3 +19,4 @@ backups/
 episteme.workspace.json
 .DS_Store
 Thumbs.db
+dist-export/

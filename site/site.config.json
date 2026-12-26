@@ -1,0 +1,9 @@
+{
+  "name": "EPISTEME",
+  "tagline": "A mind in the making.",
+  "description": "한 사람이 무엇을 배우고, 어디서 틀리고, 어떻게 고쳐 갔는지 남기는 공개 학습 기록",
+  "base_url": "https://shininggrace1218-cmd.github.io/episteme_cs/",
+  "repo_url": "https://github.com/shininggrace1218-cmd/episteme_cs",
+  "branch": "main",
+  "language": "ko"
+}

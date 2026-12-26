@@ -1,0 +1,9 @@
+{% extends "base.html" %}
+{% block main %}
+<div class="wrap narrow"><h1>성장 기록</h1><p class="lead">AI가 초안을 쓰고 본인이 검토해 공개를 승인한 글입니다.</p>
+{% if pub.growth %}
+<div class="bar-tools"><label>찾기<input type="search" id="j-find" autocomplete="off"></label><label>종류<select id="j-kind"><option value="">전체</option>{% for k, v in GROWTH.items() %}<option value="{{ k }}">{{ v }}</option>{% endfor %}</select></label><label>달<select id="j-month"><option value="">전체</option>{% for mo in pub.growth|map(attribute='date')|map('string')|map('truncate', 7, true, '', 0)|unique %}<option>{{ mo }}</option>{% endfor %}</select></label></div><p id="j-status" role="status" class="sub"></p>
+<ul class="entries journal">{% for g in pub.growth %}<li data-kind="{{ g.kind }}" data-month="{{ (g.date|string)[:7] }}" data-text="{{ g.title }} {{ g.excerpt }}{% for c in g.concept_ids %} {{ pub.concepts[c].title }}{% endfor %}"><a href="{{ root }}{{ g.url }}"><strong>{{ g.title }}</strong></a><p>{{ g.excerpt }}</p><p class="sub">{{ g.date|day }}, {{ GROWTH[g.kind] }}</p></li>{% endfor %}</ul>
+{% else %}<p class="empty">아직 공개한 글이 없습니다. 관리 화면에서 글을 검토하고 공개를 승인하면 이곳에 실립니다.</p>{% endif %}</div>
+{% endblock %}
+{% block scripts %}<script src="{{ root }}assets/js/tree.js?v={{ asset_v }}" defer></script>{% endblock %}

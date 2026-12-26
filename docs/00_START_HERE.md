@@ -15,7 +15,8 @@ EPISTEME는 ChatGPT와 공부한 내용을 내 컴퓨터에 기록하고, 이해
    ```powershell
    .\setup.cmd
    ```
-   비공개 작업공간을 둘 폴더를 묻습니다. 저장소 **밖**의 새 폴더를 적습니다. 예: `C:\Users\내이름\Documents\EPISTEME_PRIVATE`
+   비공개 작업공간을 둘 폴더를 묻습니다. 저장소 **밖**의 새 폴더를 적습니다. 예: `C:\EPISTEME_PRIVATE`
+   `문서` 폴더는 OneDrive로 동기화될 때가 많으니, 비공개 기록을 클라우드에 올리고 싶지 않다면 다른 위치를 고르세요.
 4. **관리 화면 열기**
    ```powershell
    .\start.cmd

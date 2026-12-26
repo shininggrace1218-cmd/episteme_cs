@@ -60,6 +60,8 @@ def cmd_init(a):
     if not a.no_remember:
         ws.remember()
     say(f"비공개 작업공간을 만들었습니다: {ws.root}\n기본 개념 노트 {n}개를 넣었습니다(모두 미확인 상태).\nObsidian에서 열 폴더: {ws.root / 'vault'}")
+    if any(k in str(ws.root).lower() for k in ("onedrive", "dropbox", "google drive", "googledrive", "icloud")):
+        say("주의: 클라우드 동기화 폴더 안입니다. 비공개 기록이 그 서비스의 서버로 전달됩니다. 원하지 않으면 이 폴더를 지우고 다른 위치에 다시 만드세요.")
 
 
 def cmd_validate(a):
